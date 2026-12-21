@@ -1,0 +1,83 @@
+{
+ "examplebank.test": [
+  {
+   "fuzzer": "*original",
+   "domain": "examplebank.test",
+   "dns_a": [
+    "192.0.2.10"
+   ],
+   "dns_mx": [
+    "mx.examplebank.test"
+   ],
+   "dns_ns": [
+    "ns1.bankdns.test",
+    "ns2.bankdns.test"
+   ]
+  },
+  {
+   "fuzzer": "tld-swap",
+   "domain": "examplebank.example",
+   "dns_ns": [
+    "ns1.bankdns.test"
+   ],
+   "dns_a": [
+    "192.0.2.10"
+   ],
+   "dns_mx": [
+    "mx.examplebank.test"
+   ],
+   "whois_created": "2015-03-01"
+  },
+  {
+   "fuzzer": "dictionary",
+   "domain": "examplebank-online.test",
+   "dns_ns": [
+    "ns1.cheaphost.test"
+   ],
+   "dns_a": [
+    "203.0.113.7"
+   ],
+   "dns_mx": [
+    "mail.cheaphost.test"
+   ],
+   "whois_created": "2024-11-01",
+   "tlsh": 20
+  },
+  {
+   "fuzzer": "homoglyph",
+   "domain": "exarnplebank.test",
+   "dns_ns": [
+    "ns1.cheaphost.test"
+   ],
+   "dns_a": [
+    "203.0.113.9"
+   ],
+   "dns_mx": [
+    "mail.cheaphost.test"
+   ],
+   "mx_spy": true,
+   "whois_created": "2026-12-18",
+   "tlsh": 86
+  },
+  {
+   "fuzzer": "dictionary",
+   "domain": "examplebank-secure-login.test",
+   "dns_ns": [
+    "ns1.cheaphost.test"
+   ],
+   "dns_a": [
+    "203.0.113.9"
+   ],
+   "whois_created": "2026-12-15",
+   "tlsh": 64
+  },
+  {
+   "fuzzer": "bitsquatting",
+   "domain": "exampldbank.test",
+   "dns_ns": [
+    "ns1.parking.test"
+   ],
+   "whois_created": "2021-01-05"
+  }
+ ]
+}

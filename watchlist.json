@@ -1,0 +1,26 @@
+{
+  "source": "10 largest US consumer banks by domestic assets, Bankrate (Federal Reserve data as of June 30, 2026)",
+  "brands": [
+    {"name": "JPMorgan Chase", "domain": "chase.com"},
+    {"name": "Bank of America", "domain": "bankofamerica.com"},
+    {"name": "Wells Fargo", "domain": "wellsfargo.com"},
+    {"name": "Citibank", "domain": "citi.com"},
+    {"name": "U.S. Bank", "domain": "usbank.com"},
+    {"name": "Capital One", "domain": "capitalone.com"},
+    {"name": "Goldman Sachs", "domain": "goldmansachs.com"},
+    {"name": "PNC", "domain": "pnc.com"},
+    {"name": "Truist", "domain": "truist.com"},
+    {"name": "Morgan Stanley", "domain": "morganstanley.com"}
+  ],
+  "scan": {
+    "threads": 40,
+    "whois": true,
+    "web_similarity": true,
+    "visual_similarity": false,
+    "fuzzers": null
+  },
+  "alerts": {
+    "min_level": "medium",
+    "baseline_first_run": true
+  }
+}

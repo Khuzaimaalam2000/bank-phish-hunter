@@ -1,0 +1,2 @@
+{"brands": [{"name": "Example Bank", "domain": "examplebank.test"}],
+ "scan": {}, "alerts": {"min_level": "medium", "baseline_first_run": true}}

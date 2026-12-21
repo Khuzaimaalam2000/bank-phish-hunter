@@ -1,0 +1,58 @@
+{
+ "examplebank.test": [
+  {
+   "fuzzer": "*original",
+   "domain": "examplebank.test",
+   "dns_a": [
+    "192.0.2.10"
+   ],
+   "dns_mx": [
+    "mx.examplebank.test"
+   ],
+   "dns_ns": [
+    "ns1.bankdns.test",
+    "ns2.bankdns.test"
+   ]
+  },
+  {
+   "fuzzer": "tld-swap",
+   "domain": "examplebank.example",
+   "dns_ns": [
+    "ns1.bankdns.test"
+   ],
+   "dns_a": [
+    "192.0.2.10"
+   ],
+   "dns_mx": [
+    "mx.examplebank.test"
+   ],
+   "whois_created": "2015-03-01"
+  },
+  {
+   "fuzzer": "omission",
+   "domain": "exampleban.test",
+   "dns_ns": [
+    "ns1.parking.test"
+   ],
+   "dns_a": [
+    "198.51.100.5"
+   ],
+   "whois_created": "2019-06-10"
+  },
+  {
+   "fuzzer": "dictionary",
+   "domain": "examplebank-online.test",
+   "dns_ns": [
+    "ns1.cheaphost.test"
+   ],
+   "dns_a": [
+    "203.0.113.7"
+   ],
+   "dns_mx": [
+    "mail.cheaphost.test"
+   ],
+   "whois_created": "2024-11-01",
+   "tlsh": 20
+  }
+ ]
+}

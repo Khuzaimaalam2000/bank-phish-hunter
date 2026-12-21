@@ -1,0 +1,3 @@
+dnstwist[full]>=20250130
+certifi
+pytest
