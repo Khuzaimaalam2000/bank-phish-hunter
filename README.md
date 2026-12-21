@@ -4,7 +4,7 @@ A daily threat-intelligence monitor that finds look-alike domains of the **10 la
 
 Phishing against bank customers usually starts with a domain that looks right at a glance: `exarnplebank.com` (an `rn` posing as an `m`), `examplebank-secure-login.com`, or the real name on another TLD. This project generates thousands of those permutations with [dnstwist](https://github.com/elceef/dnstwist), finds the ones that are actually registered, tracks them over time, and alerts when a new one appears.
 
-**Live dashboard:** _add your GitHub Pages link here_ · **Stack:** Python, dnstwist, SQLite, GitHub Actions, GitHub Pages
+**Live dashboard:** [khuzaimaalam2000.github.io/bank-phish-hunter](https://khuzaimaalam2000.github.io/bank-phish-hunter/) · **Stack:** Python, dnstwist, SQLite, GitHub Actions, GitHub Pages
 
 ## How it works
 
