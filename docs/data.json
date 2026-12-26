@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T17:48:37+00:00",
+ "generated_at": "2026-12-26T16:56:32+00:00",
  "brands": [
   {
    "name": "JPMorgan Chase",
@@ -11,7 +11,7 @@
    "defensive": 0,
    "parked": 68,
    "registered_30d": 0,
-   "last_scan": "2026-12-25T17:44:18+00:00"
+   "last_scan": "2026-12-26T16:51:39+00:00"
   },
   {
    "name": "Bank of America",
@@ -19,11 +19,11 @@
    "lookalikes": 299,
    "high": 0,
    "medium": 6,
-   "with_mail": 64,
+   "with_mail": 65,
    "defensive": 2,
    "parked": 65,
    "registered_30d": 1,
-   "last_scan": "2026-12-25T17:45:03+00:00"
+   "last_scan": "2026-12-26T16:52:24+00:00"
   },
   {
    "name": "Wells Fargo",
@@ -31,11 +31,11 @@
    "lookalikes": 219,
    "high": 1,
    "medium": 5,
-   "with_mail": 53,
+   "with_mail": 52,
    "defensive": 133,
-   "parked": 52,
+   "parked": 51,
    "registered_30d": 2,
-   "last_scan": "2026-12-25T17:45:32+00:00"
+   "last_scan": "2026-12-26T16:53:05+00:00"
   },
   {
    "name": "Citibank",
@@ -47,7 +47,7 @@
    "defensive": 0,
    "parked": 37,
    "registered_30d": 1,
-   "last_scan": "2026-12-25T17:45:49+00:00"
+   "last_scan": "2026-12-26T16:53:30+00:00"
   },
   {
    "name": "U.S. Bank",
@@ -57,9 +57,9 @@
    "medium": 6,
    "with_mail": 46,
    "defensive": 2,
-   "parked": 52,
+   "parked": 53,
    "registered_30d": 4,
-   "last_scan": "2026-12-25T17:46:19+00:00"
+   "last_scan": "2026-12-26T16:54:07+00:00"
   },
   {
    "name": "Capital One",
@@ -71,7 +71,7 @@
    "defensive": 3,
    "parked": 86,
    "registered_30d": 2,
-   "last_scan": "2026-12-25T17:46:41+00:00"
+   "last_scan": "2026-12-26T16:54:48+00:00"
   },
   {
    "name": "Goldman Sachs",
@@ -79,23 +79,23 @@
    "lookalikes": 43,
    "high": 0,
    "medium": 4,
-   "with_mail": 6,
+   "with_mail": 8,
    "defensive": 26,
-   "parked": 2,
+   "parked": 3,
    "registered_30d": 1,
-   "last_scan": "2026-12-25T17:47:21+00:00"
+   "last_scan": "2026-12-26T16:55:09+00:00"
   },
   {
    "name": "PNC",
    "domain": "pnc.com",
    "lookalikes": 87,
    "high": 0,
-   "medium": 27,
+   "medium": 28,
    "with_mail": 40,
    "defensive": 0,
    "parked": 11,
    "registered_30d": 1,
-   "last_scan": "2026-12-25T17:47:40+00:00"
+   "last_scan": "2026-12-26T16:55:32+00:00"
   },
   {
    "name": "Truist",
@@ -107,7 +107,7 @@
    "defensive": 89,
    "parked": 13,
    "registered_30d": 0,
-   "last_scan": "2026-12-25T17:48:00+00:00"
+   "last_scan": "2026-12-26T16:55:56+00:00"
   },
   {
    "name": "Morgan Stanley",
@@ -119,11 +119,10 @@
    "defensive": 66,
    "parked": 7,
    "registered_30d": 2,
-   "last_scan": "2026-12-25T17:48:37+00:00"
+   "last_scan": "2026-12-26T16:56:32+00:00"
   }
  ],
  "new_per_day": {
-  "2026-11-26": 0,
   "2026-11-27": 1,
   "2026-11-28": 0,
   "2026-11-29": 0,
@@ -152,7 +151,8 @@
   "2026-12-22": 0,
   "2026-12-23": 1,
   "2026-12-24": 0,
-  "2026-12-25": 1
+  "2026-12-25": 1,
+  "2026-12-26": 0
  },
  "domains": [
   {
@@ -170,13 +170,35 @@
     "+10 resolves to a live web server",
     "+15 has a mail server, so it can send email as the brand",
     "+10 its mail server accepts email addressed to the real bank's domain",
-    "+20 registered 20 days ago",
+    "+20 registered 21 days ago",
     "+15 looks identical to the real name at a glance (homoglyph)",
     "+15 one of 3 look-alikes of this bank registered within 2 days through NameCheap, Inc. (possible coordinated campaign)"
    ],
    "tags": [
     "new",
     "batch"
+   ]
+  },
+  {
+   "brand": "morganstanley.com",
+   "domain": "morganstarnley.com",
+   "fuzzer": "homoglyph",
+   "first_seen": "2026-12-24T17:48:41+00:00",
+   "score": 70,
+   "level": "high",
+   "dns_mx": "mx1.netim.net",
+   "dns_a": "185.26.106.234",
+   "whois_created": "2026-12-23",
+   "web_similarity": 0,
+   "reasons": [
+    "+10 resolves to a live web server",
+    "+15 has a mail server, so it can send email as the brand",
+    "+10 its mail server accepts email addressed to the real bank's domain",
+    "+20 registered 3 days ago",
+    "+15 looks identical to the real name at a glance (homoglyph)"
+   ],
+   "tags": [
+    "new"
    ]
   },
   {
@@ -194,35 +216,14 @@
     "+10 resolves to a live web server",
     "+15 has a mail server, so it can send email as the brand",
     "+5 catch-all mail server could collect emails mistyped to the bank's domain",
-    "+20 registered 19 days ago",
+    "+20 registered 20 days ago",
     "+15 looks identical to the real name at a glance (homoglyph)",
-    "+0 parking page from a parking service, but registered only 19 days ago: new domains often sit parked until a phishing site is deployed"
+    "+0 parking page from a parking service, but registered only 20 days ago: new domains often sit parked until a phishing site is deployed"
    ],
    "tags": [
     "catch-all-mail",
     "new",
     "parked"
-   ]
-  },
-  {
-   "brand": "morganstanley.com",
-   "domain": "morganstarnley.com",
-   "fuzzer": "homoglyph",
-   "first_seen": "2026-12-24T17:48:41+00:00",
-   "score": 60,
-   "level": "high",
-   "dns_mx": "mx1.netim.net",
-   "dns_a": "185.26.106.234",
-   "whois_created": "2026-12-23",
-   "web_similarity": 0,
-   "reasons": [
-    "+10 resolves to a live web server",
-    "+15 has a mail server, so it can send email as the brand",
-    "+20 registered 2 days ago",
-    "+15 looks identical to the real name at a glance (homoglyph)"
-   ],
-   "tags": [
-    "new"
    ]
   },
   {
@@ -239,7 +240,7 @@
    "reasons": [
     "+10 resolves to a live web server",
     "+15 has a mail server, so it can send email as the brand",
-    "+20 registered 22 days ago",
+    "+20 registered 23 days ago",
     "+15 looks identical to the real name at a glance (homoglyph)"
    ],
    "tags": [
@@ -254,12 +255,12 @@
    "score": 60,
    "level": "high",
    "dns_mx": "",
-   "dns_a": "104.21.41.140;2606:4700:3030::ac43:bf34",
+   "dns_a": "172.64.80.1;2606:4700:130:436c:6f75:6466:6c61:7265",
    "whois_created": "2026-12-05",
    "web_similarity": 0,
    "reasons": [
     "+10 resolves to a live web server",
-    "+20 registered 20 days ago",
+    "+20 registered 21 days ago",
     "+15 looks identical to the real name at a glance (homoglyph)",
     "+15 one of 3 look-alikes of this bank registered within 2 days through NameCheap, Inc. (possible coordinated campaign)"
    ],
@@ -304,30 +305,11 @@
     "+10 resolves to a live web server",
     "+15 has a mail server, so it can send email as the brand",
     "+10 its mail server accepts email addressed to the real bank's domain",
-    "+20 registered 7 days ago"
+    "+20 registered 8 days ago"
    ],
    "tags": [
     "new"
    ]
-  },
-  {
-   "brand": "capitalone.com",
-   "domain": "capita1one.com",
-   "fuzzer": "homoglyph",
-   "first_seen": "2026-12-21T01:37:44+00:00",
-   "score": 50,
-   "level": "medium",
-   "dns_mx": "mx.zoho.com",
-   "dns_a": "54.144.38.219",
-   "whois_created": "2026-05-01",
-   "web_similarity": 0,
-   "reasons": [
-    "+10 resolves to a live web server",
-    "+15 has a mail server, so it can send email as the brand",
-    "+10 its mail server accepts email addressed to the real bank's domain",
-    "+15 looks identical to the real name at a glance (homoglyph)"
-   ],
-   "tags": []
   },
   {
    "brand": "citi.com",
@@ -377,7 +359,7 @@
    "dns_mx": "d237003.a.ess.uk.barracudanetworks.com",
    "dns_a": "15.197.225.128",
    "whois_created": "1998-07-22",
-   "web_similarity": 5,
+   "web_similarity": 8,
    "reasons": [
     "+10 resolves to a live web server",
     "+15 has a mail server, so it can send email as the brand",
@@ -394,7 +376,7 @@
    "score": 50,
    "level": "medium",
    "dns_mx": "prnc-com.mail.protection.outlook.com",
-   "dns_a": "104.21.10.192;2606:4700:3031::ac43:becb",
+   "dns_a": "172.64.80.1;2606:4700:130:436c:6f75:6466:6c61:7265",
    "whois_created": "1996-11-12",
    "web_similarity": 0,
    "reasons": [
@@ -420,8 +402,8 @@
     "+10 resolves to a live web server",
     "+15 has a mail server, so it can send email as the brand",
     "+5 catch-all mail server could collect emails mistyped to the bank's domain",
-    "+20 registered 15 days ago",
-    "+0 parking page from ParkLogic, but registered only 15 days ago: new domains often sit parked until a phishing site is deployed"
+    "+20 registered 16 days ago",
+    "+0 parking page from ParkLogic, but registered only 16 days ago: new domains often sit parked until a phishing site is deployed"
    ],
    "tags": [
     "catch-all-mail",
@@ -441,7 +423,7 @@
    "whois_created": "2026-12-05",
    "web_similarity": 0,
    "reasons": [
-    "+20 registered 20 days ago",
+    "+20 registered 21 days ago",
     "+15 looks identical to the real name at a glance (homoglyph)",
     "+15 one of 3 look-alikes of this bank registered within 2 days through NameCheap, Inc. (possible coordinated campaign)"
    ],
@@ -503,8 +485,8 @@
    "reasons": [
     "+10 resolves to a live web server",
     "+15 has a mail server, so it can send email as the brand",
-    "+20 registered 28 days ago",
-    "+0 parking page from Above, but registered only 28 days ago: new domains often sit parked until a phishing site is deployed"
+    "+20 registered 29 days ago",
+    "+0 parking page from Above, but registered only 29 days ago: new domains often sit parked until a phishing site is deployed"
    ],
    "tags": [
     "new",
@@ -525,7 +507,7 @@
    "reasons": [
     "+10 resolves to a live web server",
     "+15 has a mail server, so it can send email as the brand",
-    "+20 registered 0 days ago"
+    "+20 registered 1 days ago"
    ],
    "tags": [
     "new"
@@ -539,14 +521,14 @@
    "score": 45,
    "level": "medium",
    "dns_mx": "mx1.hostinger.com",
-   "dns_a": "104.21.82.21;2606:4700:3030::ac43:c170",
+   "dns_a": "172.64.80.1;2606:4700:130:436c:6f75:6466:6c61:7265",
    "whois_created": "2026-10-20",
    "web_similarity": 0,
    "reasons": [
     "+10 resolves to a live web server",
     "+15 has a mail server, so it can send email as the brand",
     "+10 its mail server accepts email addressed to the real bank's domain",
-    "+10 registered 66 days ago"
+    "+10 registered 67 days ago"
    ],
    "tags": []
   },
@@ -635,6 +617,24 @@
    "dns_a": "198.185.159.144",
    "whois_created": "2025-12-30",
    "web_similarity": 12,
+   "reasons": [
+    "+10 resolves to a live web server",
+    "+15 has a mail server, so it can send email as the brand",
+    "+15 looks identical to the real name at a glance (homoglyph)"
+   ],
+   "tags": []
+  },
+  {
+   "brand": "capitalone.com",
+   "domain": "capita1one.com",
+   "fuzzer": "homoglyph",
+   "first_seen": "2026-12-21T01:37:44+00:00",
+   "score": 40,
+   "level": "medium",
+   "dns_mx": "mx.zoho.com",
+   "dns_a": "54.144.38.219",
+   "whois_created": "2026-05-01",
+   "web_similarity": 0,
    "reasons": [
     "+10 resolves to a live web server",
     "+15 has a mail server, so it can send email as the brand",
@@ -758,7 +758,7 @@
    "score": 40,
    "level": "medium",
    "dns_mx": "alt1.aspmx.l.google.com",
-   "dns_a": "104.21.3.86",
+   "dns_a": "172.64.80.1",
    "whois_created": "1994-12-21",
    "web_similarity": 0,
    "reasons": [
@@ -852,7 +852,7 @@
    "whois_created": "2026-12-06",
    "web_similarity": 0,
    "reasons": [
-    "+20 registered 19 days ago",
+    "+20 registered 20 days ago",
     "+15 looks identical to the real name at a glance (homoglyph)"
    ],
    "tags": [
@@ -1103,7 +1103,7 @@
    "dns_mx": "cati-com.mail.protection.outlook.com",
    "dns_a": "20.118.48.11;2620:12a:8000::3",
    "whois_created": "1995-01-10",
-   "web_similarity": 11,
+   "web_similarity": 14,
    "reasons": [
     "+10 resolves to a live web server",
     "+15 has a mail server, so it can send email as the brand",
@@ -1173,7 +1173,7 @@
    "score": 35,
    "level": "medium",
    "dns_mx": "mx.domain.com",
-   "dns_a": "104.21.37.2;2606:4700:3030::6815:2502",
+   "dns_a": "172.64.80.1;2606:4700:130:436c:6f75:6466:6c61:7265",
    "whois_created": "2014-03-09",
    "web_similarity": 16,
    "reasons": [
@@ -1281,7 +1281,7 @@
    "score": 35,
    "level": "medium",
    "dns_mx": "mx0a-00176601.pphosted.com",
-   "dns_a": "23.48.203.140;2600:1408:ec00:b::1730:cba4",
+   "dns_a": "23.48.203.164;2600:1408:ec00:f::1730:cb24",
    "whois_created": "1994-08-19",
    "web_similarity": 0,
    "reasons": [
@@ -1299,7 +1299,7 @@
    "score": 35,
    "level": "medium",
    "dns_mx": "inbound-smtp.us-east-1.amazonaws.com",
-   "dns_a": "34.225.249.244",
+   "dns_a": "18.213.231.31",
    "whois_created": "1997-03-26",
    "web_similarity": 0,
    "reasons": [
@@ -1373,7 +1373,7 @@
    "dns_mx": "mx-vip1.lanetcie.com",
    "dns_a": "185.226.32.20",
    "whois_created": "2001-06-28",
-   "web_similarity": 11,
+   "web_similarity": 14,
    "reasons": [
     "+10 resolves to a live web server",
     "+15 has a mail server, so it can send email as the brand",
@@ -1481,7 +1481,7 @@
    "dns_mx": "giti-com.mail.protection.outlook.com",
    "dns_a": "20.205.161.144",
    "whois_created": "1995-09-19",
-   "web_similarity": 0,
+   "web_similarity": 13,
    "reasons": [
     "+10 resolves to a live web server",
     "+15 has a mail server, so it can send email as the brand",
@@ -1515,9 +1515,9 @@
    "score": 35,
    "level": "medium",
    "dns_mx": "viti-com.mail.protection.outlook.com",
-   "dns_a": "23.73.207.13;2600:1408:ec00:20::1735:23a9",
+   "dns_a": "23.33.40.139;2600:141b:1c00:d::172c:6f38",
    "whois_created": "1996-04-23",
-   "web_similarity": 3,
+   "web_similarity": 21,
    "reasons": [
     "+10 resolves to a live web server",
     "+15 has a mail server, so it can send email as the brand",
@@ -1537,7 +1537,7 @@
    "whois_created": "2026-12-17",
    "web_similarity": 0,
    "reasons": [
-    "+20 registered 8 days ago",
+    "+20 registered 9 days ago",
     "+15 looks identical to the real name at a glance (homoglyph)"
    ],
    "tags": [
@@ -1557,7 +1557,7 @@
    "web_similarity": 0,
    "reasons": [
     "+10 resolves to a live web server",
-    "+10 registered 36 days ago",
+    "+10 registered 37 days ago",
     "+15 looks identical to the real name at a glance (homoglyph)"
    ],
    "tags": []
@@ -1606,7 +1606,7 @@
    "score": 35,
    "level": "medium",
    "dns_mx": "inbound-smtp.us-west-2.amazonaws.com",
-   "dns_a": "3.254.11.199",
+   "dns_a": "52.17.35.109",
    "whois_created": "2018-06-07",
    "web_similarity": 0,
    "reasons": [
@@ -1644,7 +1644,7 @@
    "dns_mx": "mailapp.hiworks.co.kr",
    "dns_a": "121.254.178.252",
    "whois_created": "2004-07-21",
-   "web_similarity": 0,
+   "web_similarity": 23,
    "reasons": [
     "+10 resolves to a live web server",
     "+15 has a mail server, so it can send email as the brand",
@@ -1714,7 +1714,7 @@
    "score": 35,
    "level": "medium",
    "dns_mx": "escml233z.pjc.com",
-   "dns_a": "18.160.18.108;2600:9000:250b:2c00:16:9091:8200:93a1",
+   "dns_a": "13.225.196.111;2600:9000:21a2:1000:16:9091:8200:93a1",
    "whois_created": "1994-10-21",
    "web_similarity": 6,
    "reasons": [
@@ -1995,6 +1995,24 @@
    "tags": []
   },
   {
+   "brand": "pnc.com",
+   "domain": "tnc.com",
+   "fuzzer": "bitsquatting",
+   "first_seen": "2026-12-21T01:39:09+00:00",
+   "score": 35,
+   "level": "medium",
+   "dns_mx": "tnc.com",
+   "dns_a": "3.98.182.190",
+   "whois_created": "1994-08-23",
+   "web_similarity": 28,
+   "reasons": [
+    "+10 resolves to a live web server",
+    "+15 has a mail server, so it can send email as the brand",
+    "+10 its mail server accepts email addressed to the real bank's domain"
+   ],
+   "tags": []
+  },
+  {
    "brand": "truist.com",
    "domain": "tbuist.com",
    "fuzzer": "bitsquatting",
@@ -2097,7 +2115,7 @@
    "web_similarity": 0,
    "reasons": [
     "+10 resolves to a live web server",
-    "+10 registered 76 days ago",
+    "+10 registered 77 days ago",
     "+15 looks identical to the real name at a glance (homoglyph)"
    ],
    "tags": []
@@ -2151,7 +2169,7 @@
    "web_similarity": 0,
    "reasons": [
     "+10 resolves to a live web server",
-    "+10 registered 34 days ago",
+    "+10 registered 35 days ago",
     "+15 looks identical to the real name at a glance (homoglyph)"
    ],
    "tags": []
@@ -2246,25 +2264,6 @@
    "tags": []
   },
   {
-   "brand": "chase.com",
-   "domain": "chuase.com",
-   "fuzzer": "insertion",
-   "first_seen": "2026-12-21T01:23:22+00:00",
-   "score": 30,
-   "level": "low",
-   "dns_mx": "",
-   "dns_a": "203.12.200.78",
-   "whois_created": "2025-12-06",
-   "web_similarity": 58,
-   "reasons": [
-    "+10 resolves to a live web server",
-    "+20 web page is 58% similar to the real site"
-   ],
-   "tags": [
-    "copies-site"
-   ]
-  },
-  {
    "brand": "pnc.com",
    "domain": "pnc9.com",
    "fuzzer": "addition",
@@ -2277,7 +2276,7 @@
    "web_similarity": 12,
    "reasons": [
     "+10 resolves to a live web server",
-    "+20 registered 22 days ago"
+    "+20 registered 23 days ago"
    ],
    "tags": [
     "new"
@@ -2313,7 +2312,7 @@
    "web_similarity": 0,
    "reasons": [
     "+10 resolves to a live web server",
-    "+20 registered 20 days ago"
+    "+20 registered 21 days ago"
    ],
    "tags": [
     "new"
@@ -2365,7 +2364,7 @@
    "whois_created": "2026-09-29",
    "web_similarity": 0,
    "reasons": [
-    "+10 registered 87 days ago",
+    "+10 registered 88 days ago",
     "+15 one of 2 look-alikes of this bank registered within 2 days through CSC Corporate Domains, Inc. (possible coordinated campaign)"
    ],
    "tags": [
@@ -2384,7 +2383,7 @@
    "whois_created": "2026-09-29",
    "web_similarity": 0,
    "reasons": [
-    "+10 registered 87 days ago",
+    "+10 registered 88 days ago",
     "+15 one of 2 look-alikes of this bank registered within 2 days through CSC Corporate Domains, Inc. (possible coordinated campaign)"
    ],
    "tags": [
@@ -2488,7 +2487,7 @@
    "whois_created": "2026-10-05",
    "web_similarity": 0,
    "reasons": [
-    "+10 registered 81 days ago",
+    "+10 registered 82 days ago",
     "+15 looks identical to the real name at a glance (homoglyph)"
    ],
    "tags": []
@@ -2501,7 +2500,7 @@
    "score": 25,
    "level": "low",
    "dns_mx": "",
-   "dns_a": "104.21.50.187;2606:4700:3031::ac43:a588",
+   "dns_a": "172.64.80.1;2606:4700:130:436c:6f75:6466:6c61:7265",
    "whois_created": "2020-10-25",
    "web_similarity": 17,
    "reasons": [
@@ -2554,7 +2553,7 @@
    "dns_mx": "mailstore1.secureserver.net",
    "dns_a": "15.197.225.128",
    "whois_created": "1998-03-25",
-   "web_similarity": 0,
+   "web_similarity": 13,
    "reasons": [
     "+10 resolves to a live web server",
     "+15 has a mail server, so it can send email as the brand"
@@ -2605,7 +2604,7 @@
    "dns_mx": "0.0.0.0",
    "dns_a": "52.4.48.236",
    "whois_created": "1998-11-20",
-   "web_similarity": 4,
+   "web_similarity": 0,
    "reasons": [
     "+10 resolves to a live web server",
     "+15 has a mail server, so it can send email as the brand"
@@ -2824,7 +2823,7 @@
    "score": 25,
    "level": "low",
    "dns_mx": "mailstore1.secureserver.net",
-   "dns_a": "104.21.82.19;2606:4700:3032::ac43:c16e",
+   "dns_a": "172.64.80.1;2606:4700:130:436c:6f75:6466:6c61:7265",
    "whois_created": "2026-02-24",
    "web_similarity": 0,
    "reasons": [
@@ -2841,7 +2840,7 @@
    "score": 25,
    "level": "low",
    "dns_mx": "alt1.aspmx.l.google.com",
-   "dns_a": "3.171.85.101",
+   "dns_a": "13.225.196.115",
    "whois_created": "2004-05-08",
    "web_similarity": 0,
    "reasons": [
@@ -2928,7 +2927,7 @@
    "dns_mx": "alt1.aspmx.l.google.com",
    "dns_a": "192.0.78.24",
    "whois_created": "1999-01-29",
-   "web_similarity": 19,
+   "web_similarity": 17,
    "reasons": [
     "+10 resolves to a live web server",
     "+15 has a mail server, so it can send email as the brand"
@@ -2960,7 +2959,7 @@
    "score": 25,
    "level": "low",
    "dns_mx": "route1.mx.cloudflare.net",
-   "dns_a": "104.21.79.76;2606:4700:3033::6815:4f4c",
+   "dns_a": "172.64.80.1;2606:4700:130:436c:6f75:6466:6c61:7265",
    "whois_created": "1998-03-29",
    "web_similarity": 15,
    "reasons": [
@@ -3147,7 +3146,7 @@
    "score": 25,
    "level": "low",
    "dns_mx": "route1.mx.cloudflare.net",
-   "dns_a": "104.21.58.237;2606:4700:3031::6815:3aed",
+   "dns_a": "172.64.80.1;2606:4700:130:436c:6f75:6466:6c61:7265",
    "whois_created": "1993-12-02",
    "web_similarity": 0,
    "reasons": [
@@ -3198,7 +3197,7 @@
    "score": 25,
    "level": "low",
    "dns_mx": "alt1.aspmx.l.google.com",
-   "dns_a": "104.21.43.137;2606:4700:3031::6815:2b89",
+   "dns_a": "172.64.80.1;2606:4700:130:436c:6f75:6466:6c61:7265",
    "whois_created": "2000-06-14",
    "web_similarity": 0,
    "reasons": [
@@ -3566,14 +3565,14 @@
   },
   {
    "brand": "bankofamerica.com",
-   "domain": "bankofammerica.com",
+   "domain": "bankofamnerica.com",
    "fuzzer": "homoglyph",
    "first_seen": "2026-12-21T01:35:25+00:00",
    "score": 20,
    "level": "low",
    "dns_mx": "park-mx.above.com",
-   "dns_a": "103.224.182.240",
-   "whois_created": "2002-10-08",
+   "dns_a": "103.224.182.241",
+   "whois_created": "2004-10-11",
    "web_similarity": 0,
    "reasons": [
     "+10 resolves to a live web server",
@@ -3581,29 +3580,6 @@
     "+5 catch-all mail server could collect emails mistyped to the bank's domain",
     "+15 looks identical to the real name at a glance (homoglyph)",
     "-25 parked or listed for sale (Above)"
-   ],
-   "tags": [
-    "catch-all-mail",
-    "parked"
-   ]
-  },
-  {
-   "brand": "bankofamerica.com",
-   "domain": "bankofarmerica.com",
-   "fuzzer": "homoglyph",
-   "first_seen": "2026-12-21T01:35:25+00:00",
-   "score": 20,
-   "level": "low",
-   "dns_mx": "mx156.hostedmxserver.com",
-   "dns_a": "162.4.84.215",
-   "whois_created": "2007-06-06",
-   "web_similarity": 0,
-   "reasons": [
-    "+10 resolves to a live web server",
-    "+15 has a mail server, so it can send email as the brand",
-    "+5 catch-all mail server could collect emails mistyped to the bank's domain",
-    "+15 looks identical to the real name at a glance (homoglyph)",
-    "-25 parked or listed for sale (ParkLogic)"
    ],
    "tags": [
     "catch-all-mail",
@@ -3623,9 +3599,32 @@
    "web_similarity": 0,
    "reasons": [
     "+10 resolves to a live web server",
-    "+10 registered 51 days ago"
+    "+10 registered 52 days ago"
    ],
    "tags": []
+  },
+  {
+   "brand": "capitalone.com",
+   "domain": "capitaione.com",
+   "fuzzer": "homoglyph",
+   "first_seen": "2026-12-21T01:37:44+00:00",
+   "score": 20,
+   "level": "low",
+   "dns_mx": "park-mx.above.com",
+   "dns_a": "103.224.182.241",
+   "whois_created": "2004-02-22",
+   "web_similarity": 0,
+   "reasons": [
+    "+10 resolves to a live web server",
+    "+15 has a mail server, so it can send email as the brand",
+    "+5 catch-all mail server could collect emails mistyped to the bank's domain",
+    "+15 looks identical to the real name at a glance (homoglyph)",
+    "-25 parked or listed for sale (Above)"
+   ],
+   "tags": [
+    "catch-all-mail",
+    "parked"
+   ]
   },
   {
    "brand": "capitalone.com",
@@ -3640,7 +3639,7 @@
    "web_similarity": 0,
    "reasons": [
     "+10 resolves to a live web server",
-    "+10 registered 45 days ago"
+    "+10 registered 46 days ago"
    ],
    "tags": []
   },
@@ -3652,12 +3651,12 @@
    "score": 20,
    "level": "low",
    "dns_mx": "",
-   "dns_a": "104.21.77.175;2606:4700:3033::ac43:d29e",
+   "dns_a": "172.64.80.1;2606:4700:130:436c:6f75:6466:6c61:7265",
    "whois_created": "2026-11-12",
    "web_similarity": 0,
    "reasons": [
     "+10 resolves to a live web server",
-    "+10 registered 43 days ago"
+    "+10 registered 44 days ago"
    ],
    "tags": []
   },
@@ -3685,44 +3684,27 @@
    ]
   },
   {
-   "brand": "truist.com",
-   "domain": "tru1st.com",
+   "brand": "usbank.com",
+   "domain": "usbannk.com",
    "fuzzer": "homoglyph",
-   "first_seen": "2026-12-21T01:39:32+00:00",
+   "first_seen": "2026-12-21T01:37:06+00:00",
    "score": 20,
    "level": "low",
-   "dns_mx": "mail.h-email.net",
-   "dns_a": "104.247.81.99",
-   "whois_created": "2014-03-30",
+   "dns_mx": "park-mx.above.com",
+   "dns_a": "103.224.182.246",
+   "whois_created": "2005-02-15",
    "web_similarity": 0,
    "reasons": [
     "+10 resolves to a live web server",
     "+15 has a mail server, so it can send email as the brand",
     "+5 catch-all mail server could collect emails mistyped to the bank's domain",
     "+15 looks identical to the real name at a glance (homoglyph)",
-    "-25 parked or listed for sale (ParkingCrew)"
+    "-25 parked or listed for sale (Above)"
    ],
    "tags": [
     "catch-all-mail",
     "parked"
    ]
-  },
-  {
-   "brand": "usbank.com",
-   "domain": "usbanka.com",
-   "fuzzer": "addition",
-   "first_seen": "2026-12-21T01:37:06+00:00",
-   "score": 20,
-   "level": "low",
-   "dns_mx": "",
-   "dns_a": "154.204.205.176",
-   "whois_created": "2026-09-26",
-   "web_similarity": 0,
-   "reasons": [
-    "+10 resolves to a live web server",
-    "+10 registered 90 days ago"
-   ],
-   "tags": []
   },
   {
    "brand": "bankofamerica.com",
@@ -3787,7 +3769,7 @@
     "+10 resolves to a live web server",
     "+15 has a mail server, so it can send email as the brand",
     "+5 catch-all mail server could collect emails mistyped to the bank's domain",
-    "+10 registered 59 days ago",
+    "+10 registered 60 days ago",
     "-25 parked or listed for sale (NameBright)"
    ],
    "tags": [
@@ -3797,14 +3779,14 @@
   },
   {
    "brand": "bankofamerica.com",
-   "domain": "bankofamnerica.com",
+   "domain": "bankofammerica.com",
    "fuzzer": "homoglyph",
    "first_seen": "2026-12-21T01:35:25+00:00",
    "score": 15,
    "level": "low",
    "dns_mx": "park-mx.above.com",
-   "dns_a": "103.224.182.241",
-   "whois_created": "2004-10-11",
+   "dns_a": "103.224.182.240",
+   "whois_created": "2002-10-08",
    "web_similarity": 0,
    "reasons": [
     "+10 resolves to a live web server",
@@ -3832,6 +3814,27 @@
     "+15 has a mail server, so it can send email as the brand",
     "+15 looks identical to the real name at a glance (homoglyph)",
     "-25 parked or listed for sale (Above)"
+   ],
+   "tags": [
+    "parked"
+   ]
+  },
+  {
+   "brand": "bankofamerica.com",
+   "domain": "bankofarmerica.com",
+   "fuzzer": "homoglyph",
+   "first_seen": "2026-12-21T01:35:25+00:00",
+   "score": 15,
+   "level": "low",
+   "dns_mx": "mx156.hostedmxserver.com",
+   "dns_a": "162.4.84.215",
+   "whois_created": "2007-06-06",
+   "web_similarity": 0,
+   "reasons": [
+    "+10 resolves to a live web server",
+    "+15 has a mail server, so it can send email as the brand",
+    "+15 looks identical to the real name at a glance (homoglyph)",
+    "-25 parked or listed for sale (ParkLogic)"
    ],
    "tags": [
     "parked"
@@ -4143,27 +4146,6 @@
   },
   {
    "brand": "capitalone.com",
-   "domain": "capitaione.com",
-   "fuzzer": "homoglyph",
-   "first_seen": "2026-12-21T01:37:44+00:00",
-   "score": 15,
-   "level": "low",
-   "dns_mx": "park-mx.above.com",
-   "dns_a": "103.224.182.241",
-   "whois_created": "2004-02-22",
-   "web_similarity": 0,
-   "reasons": [
-    "+10 resolves to a live web server",
-    "+15 has a mail server, so it can send email as the brand",
-    "+15 looks identical to the real name at a glance (homoglyph)",
-    "-25 parked or listed for sale (Above)"
-   ],
-   "tags": [
-    "parked"
-   ]
-  },
-  {
-   "brand": "capitalone.com",
    "domain": "capital0ne.com",
    "fuzzer": "homoglyph",
    "first_seen": "2026-12-21T01:37:44+00:00",
@@ -4180,6 +4162,29 @@
   },
   {
    "brand": "capitalone.com",
+   "domain": "capitalonew.com",
+   "fuzzer": "addition",
+   "first_seen": "2026-12-21T01:37:44+00:00",
+   "score": 15,
+   "level": "low",
+   "dns_mx": "park-mx.above.com",
+   "dns_a": "103.224.182.249",
+   "whois_created": "2026-09-27",
+   "web_similarity": 0,
+   "reasons": [
+    "+10 resolves to a live web server",
+    "+15 has a mail server, so it can send email as the brand",
+    "+5 catch-all mail server could collect emails mistyped to the bank's domain",
+    "+10 registered 90 days ago",
+    "-25 parked or listed for sale (Above)"
+   ],
+   "tags": [
+    "catch-all-mail",
+    "parked"
+   ]
+  },
+  {
+   "brand": "capitalone.com",
    "domain": "capitalonne.com",
    "fuzzer": "homoglyph",
    "first_seen": "2026-12-21T01:37:44+00:00",
@@ -4193,6 +4198,29 @@
     "+15 looks identical to the real name at a glance (homoglyph)"
    ],
    "tags": []
+  },
+  {
+   "brand": "capitalone.com",
+   "domain": "cxapitalone.com",
+   "fuzzer": "insertion",
+   "first_seen": "2026-12-21T01:37:44+00:00",
+   "score": 15,
+   "level": "low",
+   "dns_mx": "mx156.hostedmxserver.com",
+   "dns_a": "162.4.84.236",
+   "whois_created": "2026-10-03",
+   "web_similarity": 0,
+   "reasons": [
+    "+10 resolves to a live web server",
+    "+15 has a mail server, so it can send email as the brand",
+    "+5 catch-all mail server could collect emails mistyped to the bank's domain",
+    "+10 registered 84 days ago",
+    "-25 parked or listed for sale (ParkLogic)"
+   ],
+   "tags": [
+    "catch-all-mail",
+    "parked"
+   ]
   },
   {
    "brand": "chase.com",
@@ -4369,7 +4397,7 @@
     "+10 resolves to a live web server",
     "+15 has a mail server, so it can send email as the brand",
     "+5 catch-all mail server could collect emails mistyped to the bank's domain",
-    "+10 registered 62 days ago",
+    "+10 registered 63 days ago",
     "-25 parked or listed for sale (Above)"
    ],
    "tags": [
@@ -4426,20 +4454,25 @@
    "tags": []
   },
   {
-   "brand": "pnc.com",
-   "domain": "tnc.com",
-   "fuzzer": "bitsquatting",
-   "first_seen": "2026-12-21T01:39:09+00:00",
+   "brand": "truist.com",
+   "domain": "tru1st.com",
+   "fuzzer": "homoglyph",
+   "first_seen": "2026-12-21T01:39:32+00:00",
    "score": 15,
    "level": "low",
-   "dns_mx": "tnc.com",
-   "dns_a": "",
-   "whois_created": "1994-08-23",
+   "dns_mx": "mail.h-email.net",
+   "dns_a": "104.247.81.99",
+   "whois_created": "2014-03-30",
    "web_similarity": 0,
    "reasons": [
-    "+15 has a mail server, so it can send email as the brand"
+    "+10 resolves to a live web server",
+    "+15 has a mail server, so it can send email as the brand",
+    "+15 looks identical to the real name at a glance (homoglyph)",
+    "-25 parked or listed for sale (ParkingCrew)"
    ],
-   "tags": []
+   "tags": [
+    "parked"
+   ]
   },
   {
    "brand": "truist.com",
@@ -4528,22 +4561,24 @@
   },
   {
    "brand": "usbank.com",
-   "domain": "usbannk.com",
-   "fuzzer": "homoglyph",
+   "domain": "usbankcom.com",
+   "fuzzer": "various",
    "first_seen": "2026-12-21T01:37:06+00:00",
    "score": 15,
    "level": "low",
    "dns_mx": "park-mx.above.com",
-   "dns_a": "103.224.182.246",
-   "whois_created": "2005-02-15",
+   "dns_a": "103.224.182.249",
+   "whois_created": "2026-11-03",
    "web_similarity": 0,
    "reasons": [
     "+10 resolves to a live web server",
     "+15 has a mail server, so it can send email as the brand",
-    "+15 looks identical to the real name at a glance (homoglyph)",
+    "+5 catch-all mail server could collect emails mistyped to the bank's domain",
+    "+10 registered 53 days ago",
     "-25 parked or listed for sale (Above)"
    ],
    "tags": [
+    "catch-all-mail",
     "parked"
    ]
   },
@@ -4626,7 +4661,7 @@
     "+10 resolves to a live web server",
     "+15 has a mail server, so it can send email as the brand",
     "+5 catch-all mail server could collect emails mistyped to the bank's domain",
-    "+10 registered 33 days ago",
+    "+10 registered 34 days ago",
     "-25 parked or listed for sale (Above)"
    ],
    "tags": [
@@ -4706,7 +4741,7 @@
    "score": 10,
    "level": "low",
    "dns_mx": "",
-   "dns_a": "199.193.114.103",
+   "dns_a": "45.82.67.96",
    "whois_created": "2001-03-26",
    "web_similarity": 0,
    "reasons": [
@@ -4802,9 +4837,9 @@
    "score": 10,
    "level": "low",
    "dns_mx": "",
-   "dns_a": "85.17.5.65",
+   "dns_a": "172.98.192.101",
    "whois_created": "2017-12-29",
-   "web_similarity": 0,
+   "web_similarity": 5,
    "reasons": [
     "+10 resolves to a live web server"
    ],
@@ -4850,7 +4885,7 @@
    "score": 10,
    "level": "low",
    "dns_mx": "",
-   "dns_a": "104.21.76.249",
+   "dns_a": "172.64.80.1",
    "whois_created": "2019-01-04",
    "web_similarity": 0,
    "reasons": [
@@ -4982,7 +5017,7 @@
    "whois_created": "2026-10-12",
    "web_similarity": 0,
    "reasons": [
-    "+10 registered 74 days ago"
+    "+10 registered 75 days ago"
    ],
    "tags": []
   },
@@ -4996,6 +5031,22 @@
    "dns_mx": "",
    "dns_a": "15.197.225.128",
    "whois_created": "2008-02-22",
+   "web_similarity": 0,
+   "reasons": [
+    "+10 resolves to a live web server"
+   ],
+   "tags": []
+  },
+  {
+   "brand": "bankofamerica.com",
+   "domain": "bankofamdrica.com",
+   "fuzzer": "bitsquatting",
+   "first_seen": "2026-12-21T01:35:25+00:00",
+   "score": 10,
+   "level": "low",
+   "dns_mx": "",
+   "dns_a": "212.92.104.3",
+   "whois_created": "2011-02-21",
    "web_similarity": 0,
    "reasons": [
     "+10 resolves to a live web server"
@@ -5026,7 +5077,7 @@
    "score": 10,
    "level": "low",
    "dns_mx": "",
-   "dns_a": "172.98.192.99",
+   "dns_a": "85.17.5.76",
    "whois_created": "2006-12-02",
    "web_similarity": 0,
    "reasons": [
@@ -5060,7 +5111,7 @@
    "dns_mx": "",
    "dns_a": "103.224.182.245",
    "whois_created": "2023-02-21",
-   "web_similarity": 0,
+   "web_similarity": 2,
    "reasons": [
     "+10 resolves to a live web server"
    ],
@@ -5586,7 +5637,7 @@
    "score": 10,
    "level": "low",
    "dns_mx": "",
-   "dns_a": "78.157.209.173",
+   "dns_a": "78.157.209.172",
    "whois_created": "2018-12-21",
    "web_similarity": 0,
    "reasons": [
@@ -5650,9 +5701,9 @@
    "score": 10,
    "level": "low",
    "dns_mx": "",
-   "dns_a": "212.92.105.227",
+   "dns_a": "212.92.105.232",
    "whois_created": "2004-02-06",
-   "web_similarity": 19,
+   "web_similarity": 5,
    "reasons": [
     "+10 resolves to a live web server"
    ],
@@ -5682,9 +5733,9 @@
    "score": 10,
    "level": "low",
    "dns_mx": "",
-   "dns_a": "212.92.105.234",
+   "dns_a": "23.92.212.229",
    "whois_created": "2016-05-29",
-   "web_similarity": 2,
+   "web_similarity": 6,
    "reasons": [
     "+10 resolves to a live web server"
    ],
@@ -5874,9 +5925,9 @@
    "score": 10,
    "level": "low",
    "dns_mx": "",
-   "dns_a": "212.92.105.231",
+   "dns_a": "212.92.105.234",
    "whois_created": "2004-09-24",
-   "web_similarity": 0,
+   "web_similarity": 4,
    "reasons": [
     "+10 resolves to a live web server"
    ],
@@ -5890,7 +5941,7 @@
    "score": 10,
    "level": "low",
    "dns_mx": "",
-   "dns_a": "69.162.80.54",
+   "dns_a": "69.162.80.59",
    "whois_created": "2009-07-21",
    "web_similarity": 0,
    "reasons": [
@@ -5924,7 +5975,7 @@
    "dns_mx": "",
    "dns_a": "212.7.194.71",
    "whois_created": "2005-11-27",
-   "web_similarity": 6,
+   "web_similarity": 0,
    "reasons": [
     "+10 resolves to a live web server"
    ],
@@ -5970,9 +6021,9 @@
    "score": 10,
    "level": "low",
    "dns_mx": "",
-   "dns_a": "212.92.105.235",
+   "dns_a": "23.92.212.227",
    "whois_created": "2004-03-25",
-   "web_similarity": 8,
+   "web_similarity": 0,
    "reasons": [
     "+10 resolves to a live web server"
    ],
@@ -5986,7 +6037,7 @@
    "score": 10,
    "level": "low",
    "dns_mx": "",
-   "dns_a": "23.92.212.230",
+   "dns_a": "23.92.212.227",
    "whois_created": "2005-11-27",
    "web_similarity": 0,
    "reasons": [
@@ -6004,7 +6055,7 @@
    "dns_mx": "",
    "dns_a": "157.90.33.73",
    "whois_created": "2019-01-28",
-   "web_similarity": 28,
+   "web_similarity": 26,
    "reasons": [
     "+10 resolves to a live web server"
    ],
@@ -6034,7 +6085,7 @@
    "score": 10,
    "level": "low",
    "dns_mx": "",
-   "dns_a": "77.247.179.89",
+   "dns_a": "77.247.179.88",
    "whois_created": "2024-03-25",
    "web_similarity": 0,
    "reasons": [
@@ -6050,7 +6101,7 @@
    "score": 10,
    "level": "low",
    "dns_mx": "",
-   "dns_a": "212.92.105.232",
+   "dns_a": "23.92.212.227",
    "whois_created": "2006-06-03",
    "web_similarity": 0,
    "reasons": [
@@ -6092,13 +6143,29 @@
   },
   {
    "brand": "bankofamerica.com",
+   "domain": "bqnkofamerica.com",
+   "fuzzer": "bitsquatting",
+   "first_seen": "2026-12-21T01:35:25+00:00",
+   "score": 10,
+   "level": "low",
+   "dns_mx": "",
+   "dns_a": "192.157.56.141",
+   "whois_created": "2006-06-03",
+   "web_similarity": 0,
+   "reasons": [
+    "+10 resolves to a live web server"
+   ],
+   "tags": []
+  },
+  {
+   "brand": "bankofamerica.com",
    "domain": "bsnkofamerica.com",
    "fuzzer": "replacement",
    "first_seen": "2026-12-21T01:35:25+00:00",
    "score": 10,
    "level": "low",
    "dns_mx": "",
-   "dns_a": "172.98.192.102",
+   "dns_a": "172.98.192.99",
    "whois_created": "2011-10-27",
    "web_similarity": 0,
    "reasons": [
@@ -6114,9 +6181,9 @@
    "score": 10,
    "level": "low",
    "dns_mx": "",
-   "dns_a": "199.193.114.102",
+   "dns_a": "199.193.114.100",
    "whois_created": "2006-06-03",
-   "web_similarity": 25,
+   "web_similarity": 0,
    "reasons": [
     "+10 resolves to a live web server"
    ],
@@ -6130,9 +6197,9 @@
    "score": 10,
    "level": "low",
    "dns_mx": "",
-   "dns_a": "216.245.197.43",
+   "dns_a": "77.247.179.89",
    "whois_created": "2019-01-31",
-   "web_similarity": 0,
+   "web_similarity": 1,
    "reasons": [
     "+10 resolves to a live web server"
    ],
@@ -6194,9 +6261,9 @@
    "score": 10,
    "level": "low",
    "dns_mx": "",
-   "dns_a": "23.92.212.164",
+   "dns_a": "78.41.207.27",
    "whois_created": "2000-07-21",
-   "web_similarity": 0,
+   "web_similarity": 6,
    "reasons": [
     "+10 resolves to a live web server"
    ],
@@ -6210,7 +6277,7 @@
    "score": 10,
    "level": "low",
    "dns_mx": "",
-   "dns_a": "172.98.192.43",
+   "dns_a": "212.32.254.36",
    "whois_created": "2005-11-26",
    "web_similarity": 0,
    "reasons": [
@@ -6226,9 +6293,9 @@
    "score": 10,
    "level": "low",
    "dns_mx": "",
-   "dns_a": "212.7.194.67",
+   "dns_a": "69.162.80.54",
    "whois_created": "2005-11-27",
-   "web_similarity": 16,
+   "web_similarity": 14,
    "reasons": [
     "+10 resolves to a live web server"
    ],
@@ -6292,7 +6359,7 @@
    "dns_mx": "",
    "dns_a": "52.4.48.236",
    "whois_created": "1998-04-17",
-   "web_similarity": 0,
+   "web_similarity": 5,
    "reasons": [
     "+10 resolves to a live web server"
    ],
@@ -6306,7 +6373,7 @@
    "score": 10,
    "level": "low",
    "dns_mx": "",
-   "dns_a": "77.247.182.251",
+   "dns_a": "77.247.182.244",
    "whois_created": "2018-02-20",
    "web_similarity": 0,
    "reasons": [
@@ -6338,9 +6405,9 @@
    "score": 10,
    "level": "low",
    "dns_mx": "",
-   "dns_a": "23.92.212.227",
+   "dns_a": "23.92.212.229",
    "whois_created": "2013-09-23",
-   "web_similarity": 5,
+   "web_similarity": 18,
    "reasons": [
     "+10 resolves to a live web server"
    ],
@@ -6434,9 +6501,9 @@
    "score": 10,
    "level": "low",
    "dns_mx": "",
-   "dns_a": "77.247.182.250",
+   "dns_a": "216.245.213.74",
    "whois_created": "2018-11-02",
-   "web_similarity": 14,
+   "web_similarity": 0,
    "reasons": [
     "+10 resolves to a live web server"
    ],
@@ -6466,9 +6533,9 @@
    "score": 10,
    "level": "low",
    "dns_mx": "",
-   "dns_a": "69.162.80.60",
+   "dns_a": "212.7.194.53",
    "whois_created": "2004-12-06",
-   "web_similarity": 9,
+   "web_similarity": 13,
    "reasons": [
     "+10 resolves to a live web server"
    ],
@@ -6489,27 +6556,6 @@
     "+10 resolves to a live web server"
    ],
    "tags": []
-  },
-  {
-   "brand": "capitalone.com",
-   "domain": "capitalonew.com",
-   "fuzzer": "addition",
-   "first_seen": "2026-12-21T01:37:44+00:00",
-   "score": 10,
-   "level": "low",
-   "dns_mx": "park-mx.above.com",
-   "dns_a": "103.224.182.249",
-   "whois_created": "2026-09-27",
-   "web_similarity": 0,
-   "reasons": [
-    "+10 resolves to a live web server",
-    "+15 has a mail server, so it can send email as the brand",
-    "+10 registered 89 days ago",
-    "-25 parked or listed for sale (Above)"
-   ],
-   "tags": [
-    "parked"
-   ]
   },
   {
    "brand": "capitalone.com",
@@ -6567,9 +6613,9 @@
    "score": 10,
    "level": "low",
    "dns_mx": "",
-   "dns_a": "212.7.194.53",
+   "dns_a": "69.162.80.60",
    "whois_created": "2005-10-12",
-   "web_similarity": 17,
+   "web_similarity": 0,
    "reasons": [
     "+10 resolves to a live web server"
    ],
@@ -6599,9 +6645,9 @@
    "score": 10,
    "level": "low",
    "dns_mx": "",
-   "dns_a": "64.31.3.236",
+   "dns_a": "212.92.104.2",
    "whois_created": "2005-10-19",
-   "web_similarity": 0,
+   "web_similarity": 13,
    "reasons": [
     "+10 resolves to a live web server"
    ],
@@ -6615,9 +6661,9 @@
    "score": 10,
    "level": "low",
    "dns_mx": "",
-   "dns_a": "37.48.77.81",
+   "dns_a": "192.157.56.140",
    "whois_created": "2010-05-16",
-   "web_similarity": 0,
+   "web_similarity": 8,
    "reasons": [
     "+10 resolves to a live web server"
    ],
@@ -6809,7 +6855,7 @@
    "dns_mx": "",
    "dns_a": "85.17.5.66",
    "whois_created": "2004-10-12",
-   "web_similarity": 12,
+   "web_similarity": 0,
    "reasons": [
     "+10 resolves to a live web server"
    ],
@@ -6823,34 +6869,13 @@
    "score": 10,
    "level": "low",
    "dns_mx": "",
-   "dns_a": "23.92.212.227",
+   "dns_a": "23.92.212.230",
    "whois_created": "2002-11-07",
-   "web_similarity": 0,
+   "web_similarity": 11,
    "reasons": [
     "+10 resolves to a live web server"
    ],
    "tags": []
-  },
-  {
-   "brand": "capitalone.com",
-   "domain": "cxapitalone.com",
-   "fuzzer": "insertion",
-   "first_seen": "2026-12-21T01:37:44+00:00",
-   "score": 10,
-   "level": "low",
-   "dns_mx": "mx156.hostedmxserver.com",
-   "dns_a": "162.4.84.236",
-   "whois_created": "2026-10-03",
-   "web_similarity": 0,
-   "reasons": [
-    "+10 resolves to a live web server",
-    "+15 has a mail server, so it can send email as the brand",
-    "+10 registered 83 days ago",
-    "-25 parked or listed for sale (ParkLogic)"
-   ],
-   "tags": [
-    "parked"
-   ]
   },
   {
    "brand": "capitalone.com",
@@ -6862,7 +6887,7 @@
    "dns_mx": "",
    "dns_a": "23.92.212.227",
    "whois_created": "2010-09-08",
-   "web_similarity": 16,
+   "web_similarity": 14,
    "reasons": [
     "+10 resolves to a live web server"
    ],
@@ -6876,7 +6901,7 @@
    "score": 10,
    "level": "low",
    "dns_mx": "",
-   "dns_a": "104.21.69.122;2606:4700:3033::6815:457a",
+   "dns_a": "172.64.80.1;2606:4700:130:436c:6f75:6466:6c61:7265",
    "whois_created": "1998-03-05",
    "web_similarity": 28,
    "reasons": [
@@ -6928,7 +6953,7 @@
    "whois_created": "2026-11-04",
    "web_similarity": 0,
    "reasons": [
-    "+10 registered 51 days ago"
+    "+10 registered 52 days ago"
    ],
    "tags": []
   },
@@ -6956,7 +6981,7 @@
    "score": 10,
    "level": "low",
    "dns_mx": "",
-   "dns_a": "212.92.105.227",
+   "dns_a": "212.92.105.226",
    "whois_created": "2017-10-29",
    "web_similarity": 0,
    "reasons": [
@@ -7036,7 +7061,7 @@
    "score": 10,
    "level": "low",
    "dns_mx": "",
-   "dns_a": "104.21.20.235;2606:4700:3030::ac43:c2c3",
+   "dns_a": "172.64.80.1;2606:4700:130:436c:6f75:6466:6c61:7265",
    "whois_created": "1999-10-19",
    "web_similarity": 48,
    "reasons": [
@@ -7052,7 +7077,7 @@
    "score": 10,
    "level": "low",
    "dns_mx": "",
-   "dns_a": "45.82.67.97",
+   "dns_a": "45.82.67.143",
    "whois_created": "2003-01-21",
    "web_similarity": 0,
    "reasons": [
@@ -7068,7 +7093,7 @@
    "score": 10,
    "level": "low",
    "dns_mx": "",
-   "dns_a": "212.7.194.71",
+   "dns_a": "69.162.80.53",
    "whois_created": "2004-06-15",
    "web_similarity": 0,
    "reasons": [
@@ -7148,7 +7173,7 @@
    "score": 10,
    "level": "low",
    "dns_mx": "",
-   "dns_a": "104.21.91.239;2606:4700:3033::6815:5bef",
+   "dns_a": "172.64.80.1;2606:4700:130:436c:6f75:6466:6c61:7265",
    "whois_created": "2004-09-16",
    "web_similarity": 0,
    "reasons": [
@@ -7206,13 +7231,29 @@
   },
   {
    "brand": "chase.com",
+   "domain": "chuase.com",
+   "fuzzer": "insertion",
+   "first_seen": "2026-12-21T01:23:22+00:00",
+   "score": 10,
+   "level": "low",
+   "dns_mx": "",
+   "dns_a": "203.12.200.78",
+   "whois_created": "2025-12-06",
+   "web_similarity": 0,
+   "reasons": [
+    "+10 resolves to a live web server"
+   ],
+   "tags": []
+  },
+  {
+   "brand": "chase.com",
    "domain": "cjase.com",
    "fuzzer": "bitsquatting",
    "first_seen": "2026-12-21T01:23:22+00:00",
    "score": 10,
    "level": "low",
    "dns_mx": "",
-   "dns_a": "63.141.242.46",
+   "dns_a": "63.141.242.43",
    "whois_created": "2002-10-16",
    "web_similarity": 0,
    "reasons": [
@@ -7228,7 +7269,7 @@
    "score": 10,
    "level": "low",
    "dns_mx": "",
-   "dns_a": "23.82.16.57",
+   "dns_a": "78.157.209.173",
    "whois_created": "2004-12-23",
    "web_similarity": 19,
    "reasons": [
@@ -7292,7 +7333,7 @@
    "score": 10,
    "level": "low",
    "dns_mx": "",
-   "dns_a": "5.79.75.212",
+   "dns_a": "192.157.56.139",
    "whois_created": "2007-12-05",
    "web_similarity": 0,
    "reasons": [
@@ -7324,9 +7365,9 @@
    "score": 10,
    "level": "low",
    "dns_mx": "",
-   "dns_a": "85.17.5.65",
+   "dns_a": "172.98.192.102",
    "whois_created": "2011-03-29",
-   "web_similarity": 23,
+   "web_similarity": 0,
    "reasons": [
     "+10 resolves to a live web server"
    ],
@@ -7388,9 +7429,9 @@
    "score": 10,
    "level": "low",
    "dns_mx": "",
-   "dns_a": "172.98.192.99",
+   "dns_a": "85.17.5.76",
    "whois_created": "2014-01-27",
-   "web_similarity": 22,
+   "web_similarity": 21,
    "reasons": [
     "+10 resolves to a live web server"
    ],
@@ -7484,7 +7525,7 @@
    "score": 10,
    "level": "low",
    "dns_mx": "",
-   "dns_a": "104.21.41.209;2606:4700:3032::6815:29d1",
+   "dns_a": "172.64.80.1;2606:4700:130:436c:6f75:6466:6c61:7265",
    "whois_created": "2015-11-09",
    "web_similarity": 0,
    "reasons": [
@@ -7500,7 +7541,7 @@
    "score": 10,
    "level": "low",
    "dns_mx": "",
-   "dns_a": "172.98.192.102",
+   "dns_a": "172.98.192.99",
    "whois_created": "2002-08-01",
    "web_similarity": 0,
    "reasons": [
@@ -7548,7 +7589,7 @@
    "score": 10,
    "level": "low",
    "dns_mx": "",
-   "dns_a": "104.21.45.179;2606:4700:3032::ac43:d9b8",
+   "dns_a": "172.64.80.1;2606:4700:130:436c:6f75:6466:6c61:7265",
    "whois_created": "2001-04-17",
    "web_similarity": 0,
    "reasons": [
@@ -7598,7 +7639,7 @@
    "dns_mx": "",
    "dns_a": "54.215.31.113",
    "whois_created": "2022-12-23",
-   "web_similarity": 8,
+   "web_similarity": 0,
    "reasons": [
     "+10 resolves to a live web server"
    ],
@@ -7653,6 +7694,22 @@
    "tags": []
   },
   {
+   "brand": "citi.com",
+   "domain": "kiti.com",
+   "fuzzer": "bitsquatting",
+   "first_seen": "2026-12-21T01:23:40+00:00",
+   "score": 10,
+   "level": "low",
+   "dns_mx": "",
+   "dns_a": "82.113.145.122",
+   "whois_created": "2000-01-17",
+   "web_similarity": 0,
+   "reasons": [
+    "+10 resolves to a live web server"
+   ],
+   "tags": []
+  },
+  {
    "brand": "goldmansachs.com",
    "domain": "coldmansachs.com",
    "fuzzer": "bitsquatting",
@@ -7662,22 +7719,6 @@
    "dns_mx": "",
    "dns_a": "37.128.147.12",
    "whois_created": "2012-12-13",
-   "web_similarity": 0,
-   "reasons": [
-    "+10 resolves to a live web server"
-   ],
-   "tags": []
-  },
-  {
-   "brand": "goldmansachs.com",
-   "domain": "goldmansacs.com",
-   "fuzzer": "omission",
-   "first_seen": "2026-12-21T01:38:37+00:00",
-   "score": 10,
-   "level": "low",
-   "dns_mx": "",
-   "dns_a": "212.7.194.67",
-   "whois_created": "2004-09-25",
    "web_similarity": 0,
    "reasons": [
     "+10 resolves to a live web server"
@@ -7964,7 +8005,7 @@
    "score": 10,
    "level": "low",
    "dns_mx": "",
-   "dns_a": "104.21.33.41;2606:4700:3031::ac43:9e96",
+   "dns_a": "172.64.80.1;2606:4700:130:436c:6f75:6466:6c61:7265",
    "whois_created": "2026-09-17",
    "web_similarity": 0,
    "reasons": [
@@ -8046,7 +8087,7 @@
    "dns_mx": "",
    "dns_a": "44.195.229.203",
    "whois_created": "2000-02-11",
-   "web_similarity": 31,
+   "web_similarity": 40,
    "reasons": [
     "+10 resolves to a live web server"
    ],
@@ -8140,7 +8181,7 @@
    "score": 10,
    "level": "low",
    "dns_mx": "",
-   "dns_a": "38.207.133.24",
+   "dns_a": "103.238.226.248",
    "whois_created": "2013-10-17",
    "web_similarity": 5,
    "reasons": [
@@ -8220,7 +8261,7 @@
    "score": 10,
    "level": "low",
    "dns_mx": "",
-   "dns_a": "38.207.133.24",
+   "dns_a": "103.238.226.248",
    "whois_created": "1995-03-03",
    "web_similarity": 19,
    "reasons": [
@@ -8572,7 +8613,7 @@
    "score": 10,
    "level": "low",
    "dns_mx": "",
-   "dns_a": "104.21.30.56",
+   "dns_a": "172.64.80.1",
    "whois_created": "1998-08-07",
    "web_similarity": 0,
    "reasons": [
@@ -8588,7 +8629,7 @@
    "score": 10,
    "level": "low",
    "dns_mx": "",
-   "dns_a": "208.115.249.235",
+   "dns_a": "212.92.104.3",
    "whois_created": "2014-06-06",
    "web_similarity": 0,
    "reasons": [
@@ -8652,7 +8693,7 @@
    "score": 10,
    "level": "low",
    "dns_mx": "",
-   "dns_a": "45.82.67.195",
+   "dns_a": "45.82.67.240",
    "whois_created": "2013-09-08",
    "web_similarity": 0,
    "reasons": [
@@ -8668,8 +8709,24 @@
    "score": 10,
    "level": "low",
    "dns_mx": "",
-   "dns_a": "212.92.105.227",
+   "dns_a": "212.92.105.226",
    "whois_created": "2009-11-04",
+   "web_similarity": 0,
+   "reasons": [
+    "+10 resolves to a live web server"
+   ],
+   "tags": []
+  },
+  {
+   "brand": "usbank.com",
+   "domain": "usbanka.com",
+   "fuzzer": "addition",
+   "first_seen": "2026-12-21T01:37:06+00:00",
+   "score": 10,
+   "level": "low",
+   "dns_mx": "",
+   "dns_a": "154.204.205.176",
+   "whois_created": "2026-09-26",
    "web_similarity": 0,
    "reasons": [
     "+10 resolves to a live web server"
@@ -8694,34 +8751,13 @@
   },
   {
    "brand": "usbank.com",
-   "domain": "usbankcom.com",
-   "fuzzer": "various",
-   "first_seen": "2026-12-21T01:37:06+00:00",
-   "score": 10,
-   "level": "low",
-   "dns_mx": "park-mx.above.com",
-   "dns_a": "103.224.182.249",
-   "whois_created": "2026-11-03",
-   "web_similarity": 0,
-   "reasons": [
-    "+10 resolves to a live web server",
-    "+15 has a mail server, so it can send email as the brand",
-    "+10 registered 52 days ago",
-    "-25 parked or listed for sale (Above)"
-   ],
-   "tags": [
-    "parked"
-   ]
-  },
-  {
-   "brand": "usbank.com",
    "domain": "usbanki.com",
    "fuzzer": "addition",
    "first_seen": "2026-12-21T01:37:06+00:00",
    "score": 10,
    "level": "low",
    "dns_mx": "",
-   "dns_a": "69.162.80.62",
+   "dns_a": "69.162.80.61",
    "whois_created": "2004-09-26",
    "web_similarity": 0,
    "reasons": [
@@ -8737,7 +8773,7 @@
    "score": 10,
    "level": "low",
    "dns_mx": "",
-   "dns_a": "212.92.105.210",
+   "dns_a": "212.92.105.217",
    "whois_created": "2006-04-10",
    "web_similarity": 0,
    "reasons": [
@@ -8753,7 +8789,7 @@
    "score": 10,
    "level": "low",
    "dns_mx": "",
-   "dns_a": "199.193.114.103",
+   "dns_a": "45.82.67.96",
    "whois_created": "2011-10-29",
    "web_similarity": 0,
    "reasons": [
@@ -8785,7 +8821,7 @@
    "score": 10,
    "level": "low",
    "dns_mx": "",
-   "dns_a": "212.92.104.11",
+   "dns_a": "212.92.104.9",
    "whois_created": "2013-09-08",
    "web_similarity": 0,
    "reasons": [
@@ -8801,7 +8837,7 @@
    "score": 10,
    "level": "low",
    "dns_mx": "",
-   "dns_a": "104.21.68.15;2606:4700:3030::6815:440f",
+   "dns_a": "172.64.80.1;2606:4700:130:436c:6f75:6466:6c61:7265",
    "whois_created": "2016-01-18",
    "web_similarity": 0,
    "reasons": [
@@ -8833,7 +8869,7 @@
    "score": 10,
    "level": "low",
    "dns_mx": "",
-   "dns_a": "37.48.77.81",
+   "dns_a": "192.157.56.141",
    "whois_created": "2017-07-27",
    "web_similarity": 0,
    "reasons": [
@@ -8865,7 +8901,7 @@
    "score": 10,
    "level": "low",
    "dns_mx": "",
-   "dns_a": "45.82.67.97",
+   "dns_a": "45.82.67.240",
    "whois_created": "2010-10-06",
    "web_similarity": 0,
    "reasons": [
@@ -8923,29 +8959,13 @@
   },
   {
    "brand": "usbank.com",
-   "domain": "ushbank.com",
-   "fuzzer": "insertion",
-   "first_seen": "2026-12-21T01:37:06+00:00",
-   "score": 10,
-   "level": "low",
-   "dns_mx": "",
-   "dns_a": "13.223.25.84;2600:1f18:4ae:c605:dd5d:b838:5816:d7fb",
-   "whois_created": "2024-05-15",
-   "web_similarity": 0,
-   "reasons": [
-    "+10 resolves to a live web server"
-   ],
-   "tags": []
-  },
-  {
-   "brand": "usbank.com",
    "domain": "usnank.com",
    "fuzzer": "replacement",
    "first_seen": "2026-12-21T01:37:06+00:00",
    "score": 10,
    "level": "low",
    "dns_mx": "",
-   "dns_a": "77.247.182.242",
+   "dns_a": "216.245.213.77",
    "whois_created": "2006-06-03",
    "web_similarity": 0,
    "reasons": [
@@ -9009,7 +9029,7 @@
    "score": 10,
    "level": "low",
    "dns_mx": "",
-   "dns_a": "45.82.67.97",
+   "dns_a": "199.193.114.100",
    "whois_created": "2014-09-08",
    "web_similarity": 0,
    "reasons": [
@@ -9041,7 +9061,7 @@
    "score": 10,
    "level": "low",
    "dns_mx": "",
-   "dns_a": "212.32.254.36",
+   "dns_a": "172.98.192.44",
    "whois_created": "2009-09-05",
    "web_similarity": 0,
    "reasons": [
@@ -9057,9 +9077,9 @@
    "score": 10,
    "level": "low",
    "dns_mx": "",
-   "dns_a": "64.31.3.234",
+   "dns_a": "212.92.104.10",
    "whois_created": "2015-05-03",
-   "web_similarity": 0,
+   "web_similarity": 5,
    "reasons": [
     "+10 resolves to a live web server"
    ],
@@ -9073,7 +9093,7 @@
    "score": 10,
    "level": "low",
    "dns_mx": "",
-   "dns_a": "199.193.114.101",
+   "dns_a": "199.193.114.103",
    "whois_created": "2008-12-08",
    "web_similarity": 0,
    "reasons": [
@@ -9089,7 +9109,7 @@
    "score": 10,
    "level": "low",
    "dns_mx": "",
-   "dns_a": "23.92.212.230",
+   "dns_a": "23.92.212.229",
    "whois_created": "2005-11-09",
    "web_similarity": 0,
    "reasons": [
@@ -9127,7 +9147,7 @@
    "reasons": [
     "+10 resolves to a live web server",
     "+15 has a mail server, so it can send email as the brand",
-    "+10 registered 32 days ago",
+    "+10 registered 33 days ago",
     "-25 parked or listed for sale (Above)"
    ],
    "tags": [
@@ -9174,9 +9194,41 @@
    "score": 10,
    "level": "low",
    "dns_mx": "",
-   "dns_a": "77.247.182.248",
+   "dns_a": "216.245.213.73",
    "whois_created": "2018-03-16",
-   "web_similarity": 13,
+   "web_similarity": 0,
+   "reasons": [
+    "+10 resolves to a live web server"
+   ],
+   "tags": []
+  },
+  {
+   "brand": "wellsfargo.com",
+   "domain": "wellsfarbo.com",
+   "fuzzer": "replacement",
+   "first_seen": "2026-12-21T01:23:54+00:00",
+   "score": 10,
+   "level": "low",
+   "dns_mx": "",
+   "dns_a": "192.157.56.141",
+   "whois_created": "2006-07-22",
+   "web_similarity": 11,
+   "reasons": [
+    "+10 resolves to a live web server"
+   ],
+   "tags": []
+  },
+  {
+   "brand": "wellsfargo.com",
+   "domain": "wellsfarco.com",
+   "fuzzer": "bitsquatting",
+   "first_seen": "2026-12-21T01:23:54+00:00",
+   "score": 10,
+   "level": "low",
+   "dns_mx": "",
+   "dns_a": "54.215.31.113",
+   "whois_created": "2014-12-25",
+   "web_similarity": 0,
    "reasons": [
     "+10 resolves to a live web server"
    ],
@@ -9206,7 +9258,7 @@
    "score": 10,
    "level": "low",
    "dns_mx": "",
-   "dns_a": "216.245.197.43",
+   "dns_a": "77.247.179.83",
    "whois_created": "2022-12-11",
    "web_similarity": 0,
    "reasons": [
@@ -9238,7 +9290,7 @@
    "score": 10,
    "level": "low",
    "dns_mx": "",
-   "dns_a": "104.21.23.154",
+   "dns_a": "172.64.80.1",
    "whois_created": "2019-01-04",
    "web_similarity": 0,
    "reasons": [
@@ -9286,7 +9338,7 @@
    "score": 10,
    "level": "low",
    "dns_mx": "",
-   "dns_a": "77.247.182.251",
+   "dns_a": "216.245.213.75",
    "whois_created": "2019-01-07",
    "web_similarity": 0,
    "reasons": [
@@ -9302,7 +9354,7 @@
    "score": 10,
    "level": "low",
    "dns_mx": "",
-   "dns_a": "69.162.80.61",
+   "dns_a": "69.162.80.58",
    "whois_created": "2007-11-20",
    "web_similarity": 0,
    "reasons": [
@@ -9348,6 +9400,50 @@
     "+15 has a mail server, so it can send email as the brand",
     "+5 catch-all mail server could collect emails mistyped to the bank's domain",
     "-25 parked or listed for sale (ParkingCrew)"
+   ],
+   "tags": [
+    "catch-all-mail",
+    "parked"
+   ]
+  },
+  {
+   "brand": "bankofamerica.com",
+   "domain": "banjkofamerica.com",
+   "fuzzer": "insertion",
+   "first_seen": "2026-12-21T01:35:25+00:00",
+   "score": 5,
+   "level": "low",
+   "dns_mx": "park-mx.above.com",
+   "dns_a": "103.224.182.252",
+   "whois_created": "2012-07-13",
+   "web_similarity": 0,
+   "reasons": [
+    "+10 resolves to a live web server",
+    "+15 has a mail server, so it can send email as the brand",
+    "+5 catch-all mail server could collect emails mistyped to the bank's domain",
+    "-25 parked or listed for sale (Above)"
+   ],
+   "tags": [
+    "catch-all-mail",
+    "parked"
+   ]
+  },
+  {
+   "brand": "bankofamerica.com",
+   "domain": "bankafamerica.com",
+   "fuzzer": "vowel-swap",
+   "first_seen": "2026-12-21T01:35:25+00:00",
+   "score": 5,
+   "level": "low",
+   "dns_mx": "park-mx.above.com",
+   "dns_a": "103.224.182.241",
+   "whois_created": "2004-09-24",
+   "web_similarity": 0,
+   "reasons": [
+    "+10 resolves to a live web server",
+    "+15 has a mail server, so it can send email as the brand",
+    "+5 catch-all mail server could collect emails mistyped to the bank's domain",
+    "-25 parked or listed for sale (Above)"
    ],
    "tags": [
     "catch-all-mail",
@@ -9422,28 +9518,6 @@
   },
   {
    "brand": "bankofamerica.com",
-   "domain": "bankodfamerica.com",
-   "fuzzer": "insertion",
-   "first_seen": "2026-12-21T01:35:25+00:00",
-   "score": 5,
-   "level": "low",
-   "dns_mx": "park-mx.above.com",
-   "dns_a": "103.224.182.241",
-   "whois_created": "2004-10-11",
-   "web_similarity": 0,
-   "reasons": [
-    "+10 resolves to a live web server",
-    "+15 has a mail server, so it can send email as the brand",
-    "+5 catch-all mail server could collect emails mistyped to the bank's domain",
-    "-25 parked or listed for sale (Above)"
-   ],
-   "tags": [
-    "catch-all-mail",
-    "parked"
-   ]
-  },
-  {
-   "brand": "bankofamerica.com",
    "domain": "bankofaemrica.com",
    "fuzzer": "transposition",
    "first_seen": "2026-12-21T01:35:25+00:00",
@@ -9466,20 +9540,20 @@
   },
   {
    "brand": "bankofamerica.com",
-   "domain": "bankofamarica.com",
-   "fuzzer": "bitsquatting",
+   "domain": "bankofam.erica.com",
+   "fuzzer": "subdomain",
    "first_seen": "2026-12-21T01:35:25+00:00",
    "score": 5,
    "level": "low",
-   "dns_mx": "park-mx.above.com",
-   "dns_a": "103.224.182.247",
-   "whois_created": "2003-09-26",
+   "dns_mx": "mail.h-email.net",
+   "dns_a": "104.247.81.99",
+   "whois_created": "2003-04-02",
    "web_similarity": 0,
    "reasons": [
     "+10 resolves to a live web server",
     "+15 has a mail server, so it can send email as the brand",
     "+5 catch-all mail server could collect emails mistyped to the bank's domain",
-    "-25 parked or listed for sale (Above)"
+    "-25 parked or listed for sale (ParkingCrew)"
    ],
    "tags": [
     "catch-all-mail",
@@ -9488,14 +9562,14 @@
   },
   {
    "brand": "bankofamerica.com",
-   "domain": "bankofamedica.com",
-   "fuzzer": "replacement",
+   "domain": "bankofamarica.com",
+   "fuzzer": "bitsquatting",
    "first_seen": "2026-12-21T01:35:25+00:00",
    "score": 5,
    "level": "low",
    "dns_mx": "park-mx.above.com",
-   "dns_a": "103.224.182.239",
-   "whois_created": "2018-05-24",
+   "dns_a": "103.224.182.247",
+   "whois_created": "2003-09-26",
    "web_similarity": 0,
    "reasons": [
     "+10 resolves to a live web server",
@@ -9540,7 +9614,7 @@
    "dns_mx": "park-mx.above.com",
    "dns_a": "103.224.182.239",
    "whois_created": "2009-07-22",
-   "web_similarity": 0,
+   "web_similarity": 2,
    "reasons": [
     "+10 resolves to a live web server",
     "+15 has a mail server, so it can send email as the brand",
@@ -9598,20 +9672,42 @@
   },
   {
    "brand": "bankofamerica.com",
-   "domain": "bankofamericaq.com",
+   "domain": "bankofamericao.com",
    "fuzzer": "addition",
    "first_seen": "2026-12-21T01:35:25+00:00",
    "score": 5,
    "level": "low",
    "dns_mx": "park-mx.above.com",
-   "dns_a": "103.224.182.241",
-   "whois_created": "2004-09-24",
+   "dns_a": "103.224.182.239",
+   "whois_created": "2009-03-25",
    "web_similarity": 0,
    "reasons": [
     "+10 resolves to a live web server",
     "+15 has a mail server, so it can send email as the brand",
     "+5 catch-all mail server could collect emails mistyped to the bank's domain",
     "-25 parked or listed for sale (Above)"
+   ],
+   "tags": [
+    "catch-all-mail",
+    "parked"
+   ]
+  },
+  {
+   "brand": "bankofamerica.com",
+   "domain": "bankofamericfa.com",
+   "fuzzer": "insertion",
+   "first_seen": "2026-12-21T01:35:25+00:00",
+   "score": 5,
+   "level": "low",
+   "dns_mx": "mail.mailerhost.net",
+   "dns_a": "45.33.83.100;2600:3c03::f03c:95ff:fe00:29ca",
+   "whois_created": "2006-06-28",
+   "web_similarity": 0,
+   "reasons": [
+    "+10 resolves to a live web server",
+    "+15 has a mail server, so it can send email as the brand",
+    "+5 catch-all mail server could collect emails mistyped to the bank's domain",
+    "-25 parked or listed for sale (GiantPanda)"
    ],
    "tags": [
     "catch-all-mail",
@@ -9628,7 +9724,7 @@
    "dns_mx": "park-mx.above.com",
    "dns_a": "103.224.182.252",
    "whois_created": "2006-03-10",
-   "web_similarity": 2,
+   "web_similarity": 0,
    "reasons": [
     "+10 resolves to a live web server",
     "+15 has a mail server, so it can send email as the brand",
@@ -9656,6 +9752,28 @@
     "+15 has a mail server, so it can send email as the brand",
     "+5 catch-all mail server could collect emails mistyped to the bank's domain",
     "-25 parked or listed for sale (ParkingCrew)"
+   ],
+   "tags": [
+    "catch-all-mail",
+    "parked"
+   ]
+  },
+  {
+   "brand": "bankofamerica.com",
+   "domain": "bankofamerikca.com",
+   "fuzzer": "insertion",
+   "first_seen": "2026-12-21T01:35:25+00:00",
+   "score": 5,
+   "level": "low",
+   "dns_mx": "park-mx.above.com",
+   "dns_a": "103.224.182.241",
+   "whois_created": "2013-12-31",
+   "web_similarity": 2,
+   "reasons": [
+    "+10 resolves to a live web server",
+    "+15 has a mail server, so it can send email as the brand",
+    "+5 catch-all mail server could collect emails mistyped to the bank's domain",
+    "-25 parked or listed for sale (Above)"
    ],
    "tags": [
     "catch-all-mail",
@@ -9700,6 +9818,28 @@
     "+15 has a mail server, so it can send email as the brand",
     "+5 catch-all mail server could collect emails mistyped to the bank's domain",
     "-25 parked or listed for sale (ParkingCrew)"
+   ],
+   "tags": [
+    "catch-all-mail",
+    "parked"
+   ]
+  },
+  {
+   "brand": "bankofamerica.com",
+   "domain": "bankofameriuca.com",
+   "fuzzer": "insertion",
+   "first_seen": "2026-12-21T01:35:25+00:00",
+   "score": 5,
+   "level": "low",
+   "dns_mx": "park-mx.above.com",
+   "dns_a": "103.224.182.252",
+   "whois_created": "2006-03-10",
+   "web_similarity": 0,
+   "reasons": [
+    "+10 resolves to a live web server",
+    "+15 has a mail server, so it can send email as the brand",
+    "+5 catch-all mail server could collect emails mistyped to the bank's domain",
+    "-25 parked or listed for sale (Above)"
    ],
    "tags": [
     "catch-all-mail",
@@ -9774,14 +9914,14 @@
   },
   {
    "brand": "bankofamerica.com",
-   "domain": "bankofdamerica.com",
-   "fuzzer": "insertion",
+   "domain": "bankofamwrica.com",
+   "fuzzer": "replacement",
    "first_seen": "2026-12-21T01:35:25+00:00",
    "score": 5,
    "level": "low",
    "dns_mx": "park-mx.above.com",
-   "dns_a": "103.224.182.243",
-   "whois_created": "2012-08-27",
+   "dns_a": "103.224.182.239",
+   "whois_created": "2006-03-12",
    "web_similarity": 0,
    "reasons": [
     "+10 resolves to a live web server",
@@ -9796,20 +9936,42 @@
   },
   {
    "brand": "bankofamerica.com",
-   "domain": "bankoifamerica.com",
-   "fuzzer": "insertion",
+   "domain": "bankofsmerica.com",
+   "fuzzer": "replacement",
    "first_seen": "2026-12-21T01:35:25+00:00",
    "score": 5,
    "level": "low",
-   "dns_mx": "mail.mailerhost.net",
-   "dns_a": "45.33.83.100;2600:3c03::f03c:95ff:fe00:29ca",
-   "whois_created": "2017-01-29",
+   "dns_mx": "mail.h-email.net",
+   "dns_a": "104.247.81.99",
+   "whois_created": "2006-06-03",
    "web_similarity": 0,
    "reasons": [
     "+10 resolves to a live web server",
     "+15 has a mail server, so it can send email as the brand",
     "+5 catch-all mail server could collect emails mistyped to the bank's domain",
-    "-25 parked or listed for sale (GiantPanda)"
+    "-25 parked or listed for sale (ParkingCrew)"
+   ],
+   "tags": [
+    "catch-all-mail",
+    "parked"
+   ]
+  },
+  {
+   "brand": "bankofamerica.com",
+   "domain": "bankogfamerica.com",
+   "fuzzer": "insertion",
+   "first_seen": "2026-12-21T01:35:25+00:00",
+   "score": 5,
+   "level": "low",
+   "dns_mx": "park-mx.above.com",
+   "dns_a": "103.224.182.252",
+   "whois_created": "2006-03-10",
+   "web_similarity": 0,
+   "reasons": [
+    "+10 resolves to a live web server",
+    "+15 has a mail server, so it can send email as the brand",
+    "+5 catch-all mail server could collect emails mistyped to the bank's domain",
+    "-25 parked or listed for sale (Above)"
    ],
    "tags": [
     "catch-all-mail",
@@ -9824,9 +9986,9 @@
    "score": 5,
    "level": "low",
    "dns_mx": "mail.h-email.net",
-   "dns_a": "69.162.80.53",
+   "dns_a": "69.162.80.59",
    "whois_created": "1999-12-29",
-   "web_similarity": 0,
+   "web_similarity": 3,
    "reasons": [
     "+10 resolves to a live web server",
     "+15 has a mail server, so it can send email as the brand",
@@ -9840,20 +10002,20 @@
   },
   {
    "brand": "bankofamerica.com",
-   "domain": "banlkofamerica.com",
+   "domain": "banmkofamerica.com",
    "fuzzer": "insertion",
    "first_seen": "2026-12-21T01:35:25+00:00",
    "score": 5,
    "level": "low",
-   "dns_mx": "mail.mailerhost.net",
-   "dns_a": "45.33.83.100;2600:3c03::f03c:95ff:fe00:29ca",
-   "whois_created": "2017-12-29",
+   "dns_mx": "park-mx.above.com",
+   "dns_a": "103.224.182.252",
+   "whois_created": "2006-03-10",
    "web_similarity": 0,
    "reasons": [
     "+10 resolves to a live web server",
     "+15 has a mail server, so it can send email as the brand",
     "+5 catch-all mail server could collect emails mistyped to the bank's domain",
-    "-25 parked or listed for sale (GiantPanda)"
+    "-25 parked or listed for sale (Above)"
    ],
    "tags": [
     "catch-all-mail",
@@ -9862,14 +10024,36 @@
   },
   {
    "brand": "bankofamerica.com",
-   "domain": "bnakofamerica.com",
-   "fuzzer": "transposition",
+   "domain": "banokofamerica.com",
+   "fuzzer": "insertion",
+   "first_seen": "2026-12-21T01:35:25+00:00",
+   "score": 5,
+   "level": "low",
+   "dns_mx": "mail.h-email.net",
+   "dns_a": "104.247.81.99",
+   "whois_created": "2017-12-29",
+   "web_similarity": 0,
+   "reasons": [
+    "+10 resolves to a live web server",
+    "+15 has a mail server, so it can send email as the brand",
+    "+5 catch-all mail server could collect emails mistyped to the bank's domain",
+    "-25 parked or listed for sale (ParkingCrew)"
+   ],
+   "tags": [
+    "catch-all-mail",
+    "parked"
+   ]
+  },
+  {
+   "brand": "bankofamerica.com",
+   "domain": "bvankofamerica.com",
+   "fuzzer": "insertion",
    "first_seen": "2026-12-21T01:35:25+00:00",
    "score": 5,
    "level": "low",
    "dns_mx": "park-mx.above.com",
    "dns_a": "103.224.182.241",
-   "whois_created": "2002-03-21",
+   "whois_created": "2019-08-21",
    "web_similarity": 0,
    "reasons": [
     "+10 resolves to a live web server",
@@ -9890,9 +10074,9 @@
    "score": 5,
    "level": "low",
    "dns_mx": "mail.h-email.net",
-   "dns_a": "45.82.67.240",
+   "dns_a": "199.193.114.103",
    "whois_created": "2013-11-06",
-   "web_similarity": 4,
+   "web_similarity": 6,
    "reasons": [
     "+10 resolves to a live web server",
     "+15 has a mail server, so it can send email as the brand",
@@ -9920,50 +10104,6 @@
     "+15 has a mail server, so it can send email as the brand",
     "+5 catch-all mail server could collect emails mistyped to the bank's domain",
     "-25 parked or listed for sale (Above)"
-   ],
-   "tags": [
-    "catch-all-mail",
-    "parked"
-   ]
-  },
-  {
-   "brand": "capitalone.com",
-   "domain": "caapitalone.com",
-   "fuzzer": "repetition",
-   "first_seen": "2026-12-21T01:37:44+00:00",
-   "score": 5,
-   "level": "low",
-   "dns_mx": "park-mx.above.com",
-   "dns_a": "103.224.182.240",
-   "whois_created": "2002-10-08",
-   "web_similarity": 0,
-   "reasons": [
-    "+10 resolves to a live web server",
-    "+15 has a mail server, so it can send email as the brand",
-    "+5 catch-all mail server could collect emails mistyped to the bank's domain",
-    "-25 parked or listed for sale (Above)"
-   ],
-   "tags": [
-    "catch-all-mail",
-    "parked"
-   ]
-  },
-  {
-   "brand": "capitalone.com",
-   "domain": "caiptalone.com",
-   "fuzzer": "transposition",
-   "first_seen": "2026-12-21T01:37:44+00:00",
-   "score": 5,
-   "level": "low",
-   "dns_mx": "mail.mailerhost.net",
-   "dns_a": "45.33.83.100;2600:3c03::f03c:95ff:fe00:29ca",
-   "whois_created": "2017-03-14",
-   "web_similarity": 0,
-   "reasons": [
-    "+10 resolves to a live web server",
-    "+15 has a mail server, so it can send email as the brand",
-    "+5 catch-all mail server could collect emails mistyped to the bank's domain",
-    "-25 parked or listed for sale (GiantPanda)"
    ],
    "tags": [
     "catch-all-mail",
@@ -10008,6 +10148,28 @@
     "+15 has a mail server, so it can send email as the brand",
     "+5 catch-all mail server could collect emails mistyped to the bank's domain",
     "-25 parked or listed for sale (ParkingCrew)"
+   ],
+   "tags": [
+    "catch-all-mail",
+    "parked"
+   ]
+  },
+  {
+   "brand": "capitalone.com",
+   "domain": "calpitalone.com",
+   "fuzzer": "insertion",
+   "first_seen": "2026-12-21T01:37:44+00:00",
+   "score": 5,
+   "level": "low",
+   "dns_mx": "park-mx.above.com",
+   "dns_a": "103.224.182.253",
+   "whois_created": "2006-07-08",
+   "web_similarity": 0,
+   "reasons": [
+    "+10 resolves to a live web server",
+    "+15 has a mail server, so it can send email as the brand",
+    "+5 catch-all mail server could collect emails mistyped to the bank's domain",
+    "-25 parked or listed for sale (Above)"
    ],
    "tags": [
     "catch-all-mail",
@@ -10110,7 +10272,7 @@
    "score": 5,
    "level": "low",
    "dns_mx": "mail.h-email.net",
-   "dns_a": "78.157.209.172",
+   "dns_a": "78.157.209.173",
    "whois_created": "2004-09-24",
    "web_similarity": 0,
    "reasons": [
@@ -10324,28 +10486,6 @@
   },
   {
    "brand": "capitalone.com",
-   "domain": "capitalonec.com",
-   "fuzzer": "addition",
-   "first_seen": "2026-12-21T01:37:44+00:00",
-   "score": 5,
-   "level": "low",
-   "dns_mx": "park-mx.above.com",
-   "dns_a": "103.224.182.239",
-   "whois_created": "2009-01-24",
-   "web_similarity": 0,
-   "reasons": [
-    "+10 resolves to a live web server",
-    "+15 has a mail server, so it can send email as the brand",
-    "+5 catch-all mail server could collect emails mistyped to the bank's domain",
-    "-25 parked or listed for sale (Above)"
-   ],
-   "tags": [
-    "catch-all-mail",
-    "parked"
-   ]
-  },
-  {
-   "brand": "capitalone.com",
    "domain": "capitalonej.com",
    "fuzzer": "addition",
    "first_seen": "2026-12-21T01:37:44+00:00",
@@ -10368,13 +10508,35 @@
   },
   {
    "brand": "capitalone.com",
+   "domain": "capitalonen.com",
+   "fuzzer": "addition",
+   "first_seen": "2026-12-21T01:37:44+00:00",
+   "score": 5,
+   "level": "low",
+   "dns_mx": "park-mx.above.com",
+   "dns_a": "103.224.182.251",
+   "whois_created": "2014-12-03",
+   "web_similarity": 0,
+   "reasons": [
+    "+10 resolves to a live web server",
+    "+15 has a mail server, so it can send email as the brand",
+    "+5 catch-all mail server could collect emails mistyped to the bank's domain",
+    "-25 parked or listed for sale (Above)"
+   ],
+   "tags": [
+    "catch-all-mail",
+    "parked"
+   ]
+  },
+  {
+   "brand": "capitalone.com",
    "domain": "capitaloner.com",
    "fuzzer": "addition",
    "first_seen": "2026-12-21T01:37:44+00:00",
    "score": 5,
    "level": "low",
    "dns_mx": "mail.h-email.net",
-   "dns_a": "199.193.114.102",
+   "dns_a": "45.82.67.96",
    "whois_created": "2004-08-11",
    "web_similarity": 0,
    "reasons": [
@@ -10398,28 +10560,6 @@
    "dns_mx": "park-mx.above.com",
    "dns_a": "103.224.182.239",
    "whois_created": "2010-02-21",
-   "web_similarity": 0,
-   "reasons": [
-    "+10 resolves to a live web server",
-    "+15 has a mail server, so it can send email as the brand",
-    "+5 catch-all mail server could collect emails mistyped to the bank's domain",
-    "-25 parked or listed for sale (Above)"
-   ],
-   "tags": [
-    "catch-all-mail",
-    "parked"
-   ]
-  },
-  {
-   "brand": "capitalone.com",
-   "domain": "capitalonme.com",
-   "fuzzer": "insertion",
-   "first_seen": "2026-12-21T01:37:44+00:00",
-   "score": 5,
-   "level": "low",
-   "dns_mx": "park-mx.above.com",
-   "dns_a": "103.224.182.250",
-   "whois_created": "2011-01-21",
    "web_similarity": 0,
    "reasons": [
     "+10 resolves to a live web server",
@@ -10478,14 +10618,14 @@
   },
   {
    "brand": "capitalone.com",
-   "domain": "capitaqlone.com",
-   "fuzzer": "insertion",
+   "domain": "capitalons.com",
+   "fuzzer": "replacement",
    "first_seen": "2026-12-21T01:37:44+00:00",
    "score": 5,
    "level": "low",
    "dns_mx": "park-mx.above.com",
-   "dns_a": "103.224.182.247",
-   "whois_created": "2009-12-01",
+   "dns_a": "103.224.182.252",
+   "whois_created": "2026-01-24",
    "web_similarity": 0,
    "reasons": [
     "+10 resolves to a live web server",
@@ -10500,14 +10640,14 @@
   },
   {
    "brand": "capitalone.com",
-   "domain": "capitaslone.com",
+   "domain": "capitalpone.com",
    "fuzzer": "insertion",
    "first_seen": "2026-12-21T01:37:44+00:00",
    "score": 5,
    "level": "low",
    "dns_mx": "park-mx.above.com",
    "dns_a": "103.224.182.241",
-   "whois_created": "2019-06-15",
+   "whois_created": "2005-07-10",
    "web_similarity": 0,
    "reasons": [
     "+10 resolves to a live web server",
@@ -10522,14 +10662,58 @@
   },
   {
    "brand": "capitalone.com",
-   "domain": "capitelone.com",
-   "fuzzer": "bitsquatting",
+   "domain": "capitaolne.com",
+   "fuzzer": "transposition",
    "first_seen": "2026-12-21T01:37:44+00:00",
    "score": 5,
    "level": "low",
    "dns_mx": "park-mx.above.com",
-   "dns_a": "103.224.182.246",
-   "whois_created": "2004-01-05",
+   "dns_a": "103.224.182.241",
+   "whois_created": "2021-08-23",
+   "web_similarity": 0,
+   "reasons": [
+    "+10 resolves to a live web server",
+    "+15 has a mail server, so it can send email as the brand",
+    "+5 catch-all mail server could collect emails mistyped to the bank's domain",
+    "-25 parked or listed for sale (Above)"
+   ],
+   "tags": [
+    "catch-all-mail",
+    "parked"
+   ]
+  },
+  {
+   "brand": "capitalone.com",
+   "domain": "capitaoone.com",
+   "fuzzer": "replacement",
+   "first_seen": "2026-12-21T01:37:44+00:00",
+   "score": 5,
+   "level": "low",
+   "dns_mx": "park-mx.above.com",
+   "dns_a": "103.224.182.241",
+   "whois_created": "2013-09-23",
+   "web_similarity": 0,
+   "reasons": [
+    "+10 resolves to a live web server",
+    "+15 has a mail server, so it can send email as the brand",
+    "+5 catch-all mail server could collect emails mistyped to the bank's domain",
+    "-25 parked or listed for sale (Above)"
+   ],
+   "tags": [
+    "catch-all-mail",
+    "parked"
+   ]
+  },
+  {
+   "brand": "capitalone.com",
+   "domain": "capitgalone.com",
+   "fuzzer": "insertion",
+   "first_seen": "2026-12-21T01:37:44+00:00",
+   "score": 5,
+   "level": "low",
+   "dns_mx": "park-mx.above.com",
+   "dns_a": "103.224.182.247",
+   "whois_created": "2007-10-10",
    "web_similarity": 0,
    "reasons": [
     "+10 resolves to a live web server",
@@ -10566,80 +10750,14 @@
   },
   {
    "brand": "capitalone.com",
-   "domain": "capitralone.com",
-   "fuzzer": "insertion",
-   "first_seen": "2026-12-21T01:37:44+00:00",
-   "score": 5,
-   "level": "low",
-   "dns_mx": "mail.h-email.net",
-   "dns_a": "104.247.81.99",
-   "whois_created": "2008-06-22",
-   "web_similarity": 0,
-   "reasons": [
-    "+10 resolves to a live web server",
-    "+15 has a mail server, so it can send email as the brand",
-    "+5 catch-all mail server could collect emails mistyped to the bank's domain",
-    "-25 parked or listed for sale (ParkingCrew)"
-   ],
-   "tags": [
-    "catch-all-mail",
-    "parked"
-   ]
-  },
-  {
-   "brand": "capitalone.com",
-   "domain": "capitwlone.com",
-   "fuzzer": "replacement",
-   "first_seen": "2026-12-21T01:37:44+00:00",
-   "score": 5,
-   "level": "low",
-   "dns_mx": "park-mx.above.com",
-   "dns_a": "103.224.182.252",
-   "whois_created": "2026-01-24",
-   "web_similarity": 0,
-   "reasons": [
-    "+10 resolves to a live web server",
-    "+15 has a mail server, so it can send email as the brand",
-    "+5 catch-all mail server could collect emails mistyped to the bank's domain",
-    "-25 parked or listed for sale (Above)"
-   ],
-   "tags": [
-    "catch-all-mail",
-    "parked"
-   ]
-  },
-  {
-   "brand": "capitalone.com",
-   "domain": "capiutalone.com",
-   "fuzzer": "insertion",
-   "first_seen": "2026-12-21T01:37:44+00:00",
-   "score": 5,
-   "level": "low",
-   "dns_mx": "park-mx.above.com",
-   "dns_a": "103.224.182.241",
-   "whois_created": "2021-04-10",
-   "web_similarity": 0,
-   "reasons": [
-    "+10 resolves to a live web server",
-    "+15 has a mail server, so it can send email as the brand",
-    "+5 catch-all mail server could collect emails mistyped to the bank's domain",
-    "-25 parked or listed for sale (Above)"
-   ],
-   "tags": [
-    "catch-all-mail",
-    "parked"
-   ]
-  },
-  {
-   "brand": "capitalone.com",
-   "domain": "cappitalone.com",
-   "fuzzer": "repetition",
+   "domain": "capitqlone.com",
+   "fuzzer": "bitsquatting",
    "first_seen": "2026-12-21T01:37:44+00:00",
    "score": 5,
    "level": "low",
    "dns_mx": "mx156.hostedmxserver.com",
-   "dns_a": "162.4.84.215",
-   "whois_created": "2000-07-21",
+   "dns_a": "162.4.84.236",
+   "whois_created": "2008-11-24",
    "web_similarity": 0,
    "reasons": [
     "+10 resolves to a live web server",
@@ -10654,13 +10772,79 @@
   },
   {
    "brand": "capitalone.com",
+   "domain": "capiytalone.com",
+   "fuzzer": "insertion",
+   "first_seen": "2026-12-21T01:37:44+00:00",
+   "score": 5,
+   "level": "low",
+   "dns_mx": "park-mx.above.com",
+   "dns_a": "103.224.182.239",
+   "whois_created": "2009-09-17",
+   "web_similarity": 0,
+   "reasons": [
+    "+10 resolves to a live web server",
+    "+15 has a mail server, so it can send email as the brand",
+    "+5 catch-all mail server could collect emails mistyped to the bank's domain",
+    "-25 parked or listed for sale (Above)"
+   ],
+   "tags": [
+    "catch-all-mail",
+    "parked"
+   ]
+  },
+  {
+   "brand": "capitalone.com",
+   "domain": "capoitalone.com",
+   "fuzzer": "insertion",
+   "first_seen": "2026-12-21T01:37:44+00:00",
+   "score": 5,
+   "level": "low",
+   "dns_mx": "park-mx.above.com",
+   "dns_a": "103.224.182.253",
+   "whois_created": "2008-01-05",
+   "web_similarity": 0,
+   "reasons": [
+    "+10 resolves to a live web server",
+    "+15 has a mail server, so it can send email as the brand",
+    "+5 catch-all mail server could collect emails mistyped to the bank's domain",
+    "-25 parked or listed for sale (Above)"
+   ],
+   "tags": [
+    "catch-all-mail",
+    "parked"
+   ]
+  },
+  {
+   "brand": "capitalone.com",
+   "domain": "caputalone.com",
+   "fuzzer": "replacement",
+   "first_seen": "2026-12-21T01:37:44+00:00",
+   "score": 5,
+   "level": "low",
+   "dns_mx": "park-mx.above.com",
+   "dns_a": "103.224.182.246",
+   "whois_created": "2004-10-09",
+   "web_similarity": 0,
+   "reasons": [
+    "+10 resolves to a live web server",
+    "+15 has a mail server, so it can send email as the brand",
+    "+5 catch-all mail server could collect emails mistyped to the bank's domain",
+    "-25 parked or listed for sale (Above)"
+   ],
+   "tags": [
+    "catch-all-mail",
+    "parked"
+   ]
+  },
+  {
+   "brand": "capitalone.com",
    "domain": "caritalone.com",
    "fuzzer": "bitsquatting",
    "first_seen": "2026-12-21T01:37:44+00:00",
    "score": 5,
    "level": "low",
    "dns_mx": "mail.h-email.net",
-   "dns_a": "199.193.114.102",
+   "dns_a": "45.82.67.240",
    "whois_created": "2007-05-19",
    "web_similarity": 15,
    "reasons": [
@@ -10668,6 +10852,50 @@
     "+15 has a mail server, so it can send email as the brand",
     "+5 catch-all mail server could collect emails mistyped to the bank's domain",
     "-25 parked or listed for sale (a parking mail catch-all)"
+   ],
+   "tags": [
+    "catch-all-mail",
+    "parked"
+   ]
+  },
+  {
+   "brand": "capitalone.com",
+   "domain": "caspitalone.com",
+   "fuzzer": "insertion",
+   "first_seen": "2026-12-21T01:37:44+00:00",
+   "score": 5,
+   "level": "low",
+   "dns_mx": "park-mx.above.com",
+   "dns_a": "103.224.182.249",
+   "whois_created": "2026-09-16",
+   "web_similarity": 0,
+   "reasons": [
+    "+10 resolves to a live web server",
+    "+15 has a mail server, so it can send email as the brand",
+    "+5 catch-all mail server could collect emails mistyped to the bank's domain",
+    "-25 parked or listed for sale (Above)"
+   ],
+   "tags": [
+    "catch-all-mail",
+    "parked"
+   ]
+  },
+  {
+   "brand": "capitalone.com",
+   "domain": "ccapitalone.com",
+   "fuzzer": "repetition",
+   "first_seen": "2026-12-21T01:37:44+00:00",
+   "score": 5,
+   "level": "low",
+   "dns_mx": "park-mx.above.com",
+   "dns_a": "103.224.182.244",
+   "whois_created": "2000-07-21",
+   "web_similarity": 0,
+   "reasons": [
+    "+10 resolves to a live web server",
+    "+15 has a mail server, so it can send email as the brand",
+    "+5 catch-all mail server could collect emails mistyped to the bank's domain",
+    "-25 parked or listed for sale (Above)"
    ],
    "tags": [
     "catch-all-mail",
@@ -10720,14 +10948,14 @@
   },
   {
    "brand": "capitalone.com",
-   "domain": "cqpitalone.com",
-   "fuzzer": "bitsquatting",
+   "domain": "cspitalone.com",
+   "fuzzer": "replacement",
    "first_seen": "2026-12-21T01:37:44+00:00",
    "score": 5,
    "level": "low",
    "dns_mx": "park-mx.above.com",
-   "dns_a": "103.224.182.251",
-   "whois_created": "2009-02-15",
+   "dns_a": "103.224.182.253",
+   "whois_created": "2006-06-20",
    "web_similarity": 0,
    "reasons": [
     "+10 resolves to a live web server",
@@ -10764,14 +10992,36 @@
   },
   {
    "brand": "capitalone.com",
-   "domain": "vcapitalone.com",
+   "domain": "xapitalone.com",
+   "fuzzer": "replacement",
+   "first_seen": "2026-12-21T01:37:44+00:00",
+   "score": 5,
+   "level": "low",
+   "dns_mx": "mail.h-email.net",
+   "dns_a": "104.247.81.99",
+   "whois_created": "2006-06-20",
+   "web_similarity": 0,
+   "reasons": [
+    "+10 resolves to a live web server",
+    "+15 has a mail server, so it can send email as the brand",
+    "+5 catch-all mail server could collect emails mistyped to the bank's domain",
+    "-25 parked or listed for sale (ParkingCrew)"
+   ],
+   "tags": [
+    "catch-all-mail",
+    "parked"
+   ]
+  },
+  {
+   "brand": "capitalone.com",
+   "domain": "xcapitalone.com",
    "fuzzer": "insertion",
    "first_seen": "2026-12-21T01:37:44+00:00",
    "score": 5,
    "level": "low",
    "dns_mx": "park-mx.above.com",
-   "dns_a": "103.224.182.241",
-   "whois_created": "2018-12-08",
+   "dns_a": "103.224.182.239",
+   "whois_created": "2009-03-30",
    "web_similarity": 0,
    "reasons": [
     "+10 resolves to a live web server",
@@ -11006,28 +11256,6 @@
   },
   {
    "brand": "chase.com",
-   "domain": "chasae.com",
-   "fuzzer": "insertion",
-   "first_seen": "2026-12-21T01:23:22+00:00",
-   "score": 5,
-   "level": "low",
-   "dns_mx": "park-mx.above.com",
-   "dns_a": "103.224.182.241",
-   "whois_created": "2004-10-12",
-   "web_similarity": 0,
-   "reasons": [
-    "+10 resolves to a live web server",
-    "+15 has a mail server, so it can send email as the brand",
-    "+5 catch-all mail server could collect emails mistyped to the bank's domain",
-    "-25 parked or listed for sale (Above)"
-   ],
-   "tags": [
-    "catch-all-mail",
-    "parked"
-   ]
-  },
-  {
-   "brand": "chase.com",
    "domain": "chasde.com",
    "fuzzer": "insertion",
    "first_seen": "2026-12-21T01:23:22+00:00",
@@ -11037,28 +11265,6 @@
    "dns_a": "103.224.182.241",
    "whois_created": "2005-07-16",
    "web_similarity": 0,
-   "reasons": [
-    "+10 resolves to a live web server",
-    "+15 has a mail server, so it can send email as the brand",
-    "+5 catch-all mail server could collect emails mistyped to the bank's domain",
-    "-25 parked or listed for sale (Above)"
-   ],
-   "tags": [
-    "catch-all-mail",
-    "parked"
-   ]
-  },
-  {
-   "brand": "chase.com",
-   "domain": "chaseb.com",
-   "fuzzer": "addition",
-   "first_seen": "2026-12-21T01:23:22+00:00",
-   "score": 5,
-   "level": "low",
-   "dns_mx": "park-mx.above.com",
-   "dns_a": "103.224.182.239",
-   "whois_created": "2009-07-21",
-   "web_similarity": 31,
    "reasons": [
     "+10 resolves to a live web server",
     "+15 has a mail server, so it can send email as the brand",
@@ -11100,9 +11306,9 @@
    "score": 5,
    "level": "low",
    "dns_mx": "mail.h-email.net",
-   "dns_a": "78.41.207.25",
+   "dns_a": "78.41.207.23",
    "whois_created": "2004-09-25",
-   "web_similarity": 6,
+   "web_similarity": 0,
    "reasons": [
     "+10 resolves to a live web server",
     "+15 has a mail server, so it can send email as the brand",
@@ -11160,28 +11366,6 @@
   },
   {
    "brand": "chase.com",
-   "domain": "chawse.com",
-   "fuzzer": "insertion",
-   "first_seen": "2026-12-21T01:23:22+00:00",
-   "score": 5,
-   "level": "low",
-   "dns_mx": "park-mx.above.com",
-   "dns_a": "103.224.182.240",
-   "whois_created": "2018-06-07",
-   "web_similarity": 0,
-   "reasons": [
-    "+10 resolves to a live web server",
-    "+15 has a mail server, so it can send email as the brand",
-    "+5 catch-all mail server could collect emails mistyped to the bank's domain",
-    "-25 parked or listed for sale (Above)"
-   ],
-   "tags": [
-    "catch-all-mail",
-    "parked"
-   ]
-  },
-  {
-   "brand": "chase.com",
    "domain": "chaxe.com",
    "fuzzer": "replacement",
    "first_seen": "2026-12-21T01:23:22+00:00",
@@ -11196,28 +11380,6 @@
     "+15 has a mail server, so it can send email as the brand",
     "+5 catch-all mail server could collect emails mistyped to the bank's domain",
     "-25 parked or listed for sale (ParkLogic)"
-   ],
-   "tags": [
-    "catch-all-mail",
-    "parked"
-   ]
-  },
-  {
-   "brand": "chase.com",
-   "domain": "chaxse.com",
-   "fuzzer": "insertion",
-   "first_seen": "2026-12-21T01:23:22+00:00",
-   "score": 5,
-   "level": "low",
-   "dns_mx": "park-mx.above.com",
-   "dns_a": "103.224.182.252",
-   "whois_created": "2025-12-19",
-   "web_similarity": 31,
-   "reasons": [
-    "+10 resolves to a live web server",
-    "+15 has a mail server, so it can send email as the brand",
-    "+5 catch-all mail server could collect emails mistyped to the bank's domain",
-    "-25 parked or listed for sale (Above)"
    ],
    "tags": [
     "catch-all-mail",
@@ -11270,28 +11432,6 @@
   },
   {
    "brand": "chase.com",
-   "domain": "chhase.com",
-   "fuzzer": "repetition",
-   "first_seen": "2026-12-21T01:23:22+00:00",
-   "score": 5,
-   "level": "low",
-   "dns_mx": "park-mx.above.com",
-   "dns_a": "103.224.182.249",
-   "whois_created": "2004-04-30",
-   "web_similarity": 0,
-   "reasons": [
-    "+10 resolves to a live web server",
-    "+15 has a mail server, so it can send email as the brand",
-    "+5 catch-all mail server could collect emails mistyped to the bank's domain",
-    "-25 parked or listed for sale (Above)"
-   ],
-   "tags": [
-    "catch-all-mail",
-    "parked"
-   ]
-  },
-  {
-   "brand": "chase.com",
    "domain": "chise.com",
    "fuzzer": "bitsquatting",
    "first_seen": "2026-12-21T01:23:22+00:00",
@@ -11306,6 +11446,28 @@
     "+15 has a mail server, so it can send email as the brand",
     "+5 catch-all mail server could collect emails mistyped to the bank's domain",
     "-25 parked or listed for sale (ParkLogic)"
+   ],
+   "tags": [
+    "catch-all-mail",
+    "parked"
+   ]
+  },
+  {
+   "brand": "chase.com",
+   "domain": "chjase.com",
+   "fuzzer": "insertion",
+   "first_seen": "2026-12-21T01:23:22+00:00",
+   "score": 5,
+   "level": "low",
+   "dns_mx": "park-mx.above.com",
+   "dns_a": "103.224.182.239",
+   "whois_created": "2007-08-10",
+   "web_similarity": 31,
+   "reasons": [
+    "+10 resolves to a live web server",
+    "+15 has a mail server, so it can send email as the brand",
+    "+5 catch-all mail server could collect emails mistyped to the bank's domain",
+    "-25 parked or listed for sale (Above)"
    ],
    "tags": [
     "catch-all-mail",
@@ -11336,50 +11498,6 @@
   },
   {
    "brand": "chase.com",
-   "domain": "chqse.com",
-   "fuzzer": "bitsquatting",
-   "first_seen": "2026-12-21T01:23:22+00:00",
-   "score": 5,
-   "level": "low",
-   "dns_mx": "park-mx.above.com",
-   "dns_a": "103.224.182.252",
-   "whois_created": "2007-03-26",
-   "web_similarity": 31,
-   "reasons": [
-    "+10 resolves to a live web server",
-    "+15 has a mail server, so it can send email as the brand",
-    "+5 catch-all mail server could collect emails mistyped to the bank's domain",
-    "-25 parked or listed for sale (Above)"
-   ],
-   "tags": [
-    "catch-all-mail",
-    "parked"
-   ]
-  },
-  {
-   "brand": "chase.com",
-   "domain": "chsse.com",
-   "fuzzer": "replacement",
-   "first_seen": "2026-12-21T01:23:22+00:00",
-   "score": 5,
-   "level": "low",
-   "dns_mx": "park-mx.above.com",
-   "dns_a": "103.224.182.249",
-   "whois_created": "2004-05-04",
-   "web_similarity": 31,
-   "reasons": [
-    "+10 resolves to a live web server",
-    "+15 has a mail server, so it can send email as the brand",
-    "+5 catch-all mail server could collect emails mistyped to the bank's domain",
-    "-25 parked or listed for sale (Above)"
-   ],
-   "tags": [
-    "catch-all-mail",
-    "parked"
-   ]
-  },
-  {
-   "brand": "chase.com",
    "domain": "chyase.com",
    "fuzzer": "insertion",
    "first_seen": "2026-12-21T01:23:22+00:00",
@@ -11388,7 +11506,7 @@
    "dns_mx": "park-mx.above.com",
    "dns_a": "103.224.182.240",
    "whois_created": "2021-10-12",
-   "web_similarity": 0,
+   "web_similarity": 31,
    "reasons": [
     "+10 resolves to a live web server",
     "+15 has a mail server, so it can send email as the brand",
@@ -11424,37 +11542,15 @@
   },
   {
    "brand": "chase.com",
-   "domain": "cnase.com",
-   "fuzzer": "replacement",
-   "first_seen": "2026-12-21T01:23:22+00:00",
-   "score": 5,
-   "level": "low",
-   "dns_mx": "mx156.hostedmxserver.com",
-   "dns_a": "162.4.84.215",
-   "whois_created": "2005-05-06",
-   "web_similarity": 0,
-   "reasons": [
-    "+10 resolves to a live web server",
-    "+15 has a mail server, so it can send email as the brand",
-    "+5 catch-all mail server could collect emails mistyped to the bank's domain",
-    "-25 parked or listed for sale (ParkLogic)"
-   ],
-   "tags": [
-    "catch-all-mail",
-    "parked"
-   ]
-  },
-  {
-   "brand": "chase.com",
    "domain": "cnhase.com",
    "fuzzer": "insertion",
    "first_seen": "2026-12-21T01:23:22+00:00",
    "score": 5,
    "level": "low",
    "dns_mx": "mail.h-email.net",
-   "dns_a": "78.41.207.28",
+   "dns_a": "78.41.207.37",
    "whois_created": "2013-11-06",
-   "web_similarity": 5,
+   "web_similarity": 6,
    "reasons": [
     "+10 resolves to a live web server",
     "+15 has a mail server, so it can send email as the brand",
@@ -11490,50 +11586,6 @@
   },
   {
    "brand": "chase.com",
-   "domain": "fchase.com",
-   "fuzzer": "insertion",
-   "first_seen": "2026-12-21T01:23:22+00:00",
-   "score": 5,
-   "level": "low",
-   "dns_mx": "mx156.hostedmxserver.com",
-   "dns_a": "162.4.84.215",
-   "whois_created": "2009-03-06",
-   "web_similarity": 0,
-   "reasons": [
-    "+10 resolves to a live web server",
-    "+15 has a mail server, so it can send email as the brand",
-    "+5 catch-all mail server could collect emails mistyped to the bank's domain",
-    "-25 parked or listed for sale (ParkLogic)"
-   ],
-   "tags": [
-    "catch-all-mail",
-    "parked"
-   ]
-  },
-  {
-   "brand": "chase.com",
-   "domain": "shase.com",
-   "fuzzer": "bitsquatting",
-   "first_seen": "2026-12-21T01:23:22+00:00",
-   "score": 5,
-   "level": "low",
-   "dns_mx": "park-mx.above.com",
-   "dns_a": "103.224.182.241",
-   "whois_created": "2002-09-19",
-   "web_similarity": 0,
-   "reasons": [
-    "+10 resolves to a live web server",
-    "+15 has a mail server, so it can send email as the brand",
-    "+5 catch-all mail server could collect emails mistyped to the bank's domain",
-    "-25 parked or listed for sale (Above)"
-   ],
-   "tags": [
-    "catch-all-mail",
-    "parked"
-   ]
-  },
-  {
-   "brand": "chase.com",
    "domain": "xhase.com",
    "fuzzer": "replacement",
    "first_seen": "2026-12-21T01:23:22+00:00",
@@ -11542,50 +11594,6 @@
    "dns_mx": "mx156.hostedmxserver.com",
    "dns_a": "162.4.84.215",
    "whois_created": "2002-07-18",
-   "web_similarity": 0,
-   "reasons": [
-    "+10 resolves to a live web server",
-    "+15 has a mail server, so it can send email as the brand",
-    "+5 catch-all mail server could collect emails mistyped to the bank's domain",
-    "-25 parked or listed for sale (ParkLogic)"
-   ],
-   "tags": [
-    "catch-all-mail",
-    "parked"
-   ]
-  },
-  {
-   "brand": "citi.com",
-   "domain": "ciit.com",
-   "fuzzer": "transposition",
-   "first_seen": "2026-12-21T01:23:40+00:00",
-   "score": 5,
-   "level": "low",
-   "dns_mx": "mail.mailerhost.net",
-   "dns_a": "45.33.83.100;2600:3c03::f03c:95ff:fe00:29ca",
-   "whois_created": "2002-08-16",
-   "web_similarity": 0,
-   "reasons": [
-    "+10 resolves to a live web server",
-    "+15 has a mail server, so it can send email as the brand",
-    "+5 catch-all mail server could collect emails mistyped to the bank's domain",
-    "-25 parked or listed for sale (GiantPanda)"
-   ],
-   "tags": [
-    "catch-all-mail",
-    "parked"
-   ]
-  },
-  {
-   "brand": "citi.com",
-   "domain": "citil.com",
-   "fuzzer": "addition",
-   "first_seen": "2026-12-21T01:23:40+00:00",
-   "score": 5,
-   "level": "low",
-   "dns_mx": "mx156.hostedmxserver.com",
-   "dns_a": "162.4.84.215",
-   "whois_created": "2002-09-03",
    "web_similarity": 0,
    "reasons": [
     "+10 resolves to a live web server",
@@ -11622,20 +11630,86 @@
   },
   {
    "brand": "citi.com",
-   "domain": "cizi.com",
-   "fuzzer": "replacement",
+   "domain": "cxiti.com",
+   "fuzzer": "insertion",
    "first_seen": "2026-12-21T01:23:40+00:00",
    "score": 5,
    "level": "low",
-   "dns_mx": "mail.mailerhost.net",
-   "dns_a": "45.33.83.100;2600:3c03::f03c:95ff:fe00:29ca",
-   "whois_created": "2000-10-31",
+   "dns_mx": "park-mx.above.com",
+   "dns_a": "103.224.182.252",
+   "whois_created": "2026-09-08",
    "web_similarity": 0,
    "reasons": [
     "+10 resolves to a live web server",
     "+15 has a mail server, so it can send email as the brand",
     "+5 catch-all mail server could collect emails mistyped to the bank's domain",
-    "-25 parked or listed for sale (GiantPanda)"
+    "-25 parked or listed for sale (Above)"
+   ],
+   "tags": [
+    "catch-all-mail",
+    "parked"
+   ]
+  },
+  {
+   "brand": "citi.com",
+   "domain": "vciti.com",
+   "fuzzer": "insertion",
+   "first_seen": "2026-12-21T01:23:40+00:00",
+   "score": 5,
+   "level": "low",
+   "dns_mx": "park-mx.above.com",
+   "dns_a": "103.224.182.251",
+   "whois_created": "2016-09-09",
+   "web_similarity": 0,
+   "reasons": [
+    "+10 resolves to a live web server",
+    "+15 has a mail server, so it can send email as the brand",
+    "+5 catch-all mail server could collect emails mistyped to the bank's domain",
+    "-25 parked or listed for sale (Above)"
+   ],
+   "tags": [
+    "catch-all-mail",
+    "parked"
+   ]
+  },
+  {
+   "brand": "goldmansachs.com",
+   "domain": "goldmans.achs.com",
+   "fuzzer": "subdomain",
+   "first_seen": "2026-12-21T01:38:37+00:00",
+   "score": 5,
+   "level": "low",
+   "dns_mx": "park-mx.above.com",
+   "dns_a": "103.224.182.242",
+   "whois_created": "2003-07-11",
+   "web_similarity": 0,
+   "reasons": [
+    "+10 resolves to a live web server",
+    "+15 has a mail server, so it can send email as the brand",
+    "+5 catch-all mail server could collect emails mistyped to the bank's domain",
+    "-25 parked or listed for sale (Above)"
+   ],
+   "tags": [
+    "catch-all-mail",
+    "parked"
+   ]
+  },
+  {
+   "brand": "goldmansachs.com",
+   "domain": "goldmansacs.com",
+   "fuzzer": "omission",
+   "first_seen": "2026-12-21T01:38:37+00:00",
+   "score": 5,
+   "level": "low",
+   "dns_mx": "mail.h-email.net",
+   "dns_a": "212.7.194.68",
+   "whois_created": "2004-09-25",
+   "web_similarity": 3,
+   "reasons": [
+    "+10 resolves to a live web server",
+    "+15 has a mail server, so it can send email as the brand",
+    "+5 catch-all mail server could collect emails mistyped to the bank's domain",
+    "-25 parked or listed for sale (a parking mail catch-all)"
    ],
    "tags": [
     "catch-all-mail",
@@ -11644,14 +11718,14 @@
   },
   {
    "brand": "morganstanley.com",
-   "domain": "m.organstanley.com",
-   "fuzzer": "subdomain",
+   "domain": "morgansyanley.com",
+   "fuzzer": "replacement",
    "first_seen": "2026-12-21T01:40:52+00:00",
    "score": 5,
    "level": "low",
    "dns_mx": "park-mx.above.com",
    "dns_a": "103.224.182.252",
-   "whois_created": "2020-11-26",
+   "whois_created": "2019-05-16",
    "web_similarity": 0,
    "reasons": [
     "+10 resolves to a live web server",
@@ -11688,36 +11762,14 @@
   },
   {
    "brand": "morganstanley.com",
-   "domain": "organstanley.com",
-   "fuzzer": "omission",
+   "domain": "mroganstanley.com",
+   "fuzzer": "transposition",
    "first_seen": "2026-12-21T01:40:52+00:00",
    "score": 5,
    "level": "low",
    "dns_mx": "park-mx.above.com",
-   "dns_a": "103.224.182.252",
-   "whois_created": "2020-11-26",
-   "web_similarity": 0,
-   "reasons": [
-    "+10 resolves to a live web server",
-    "+15 has a mail server, so it can send email as the brand",
-    "+5 catch-all mail server could collect emails mistyped to the bank's domain",
-    "-25 parked or listed for sale (Above)"
-   ],
-   "tags": [
-    "catch-all-mail",
-    "parked"
-   ]
-  },
-  {
-   "brand": "pnc.com",
-   "domain": "phc.com",
-   "fuzzer": "replacement",
-   "first_seen": "2026-12-21T01:39:09+00:00",
-   "score": 5,
-   "level": "low",
-   "dns_mx": "park-mx.above.com",
-   "dns_a": "103.224.182.247",
-   "whois_created": "1992-07-24",
+   "dns_a": "103.224.182.239",
+   "whois_created": "2020-01-20",
    "web_similarity": 0,
    "reasons": [
     "+10 resolves to a live web server",
@@ -11762,7 +11814,7 @@
    "dns_mx": "mx156.hostedmxserver.com",
    "dns_a": "162.4.84.236",
    "whois_created": "1999-02-14",
-   "web_similarity": 1,
+   "web_similarity": 2,
    "reasons": [
     "+10 resolves to a live web server",
     "+15 has a mail server, so it can send email as the brand",
@@ -11798,20 +11850,20 @@
   },
   {
    "brand": "truist.com",
-   "domain": "triust.com",
+   "domain": "truits.com",
    "fuzzer": "transposition",
    "first_seen": "2026-12-21T01:39:32+00:00",
    "score": 5,
    "level": "low",
-   "dns_mx": "park-mx.above.com",
-   "dns_a": "103.224.182.244",
-   "whois_created": "2019-05-28",
+   "dns_mx": "mail.mailerhost.net",
+   "dns_a": "45.33.83.100;2600:3c03::f03c:95ff:fe00:29ca",
+   "whois_created": "2019-06-30",
    "web_similarity": 0,
    "reasons": [
     "+10 resolves to a live web server",
     "+15 has a mail server, so it can send email as the brand",
     "+5 catch-all mail server could collect emails mistyped to the bank's domain",
-    "-25 parked or listed for sale (Above)"
+    "-25 parked or listed for sale (GiantPanda)"
    ],
    "tags": [
     "catch-all-mail",
@@ -11826,9 +11878,9 @@
    "score": 5,
    "level": "low",
    "dns_mx": "mail.h-email.net",
-   "dns_a": "63.141.242.44",
+   "dns_a": "63.141.242.45",
    "whois_created": "2024-07-24",
-   "web_similarity": 0,
+   "web_similarity": 10,
    "reasons": [
     "+10 resolves to a live web server",
     "+15 has a mail server, so it can send email as the brand",
@@ -11870,14 +11922,36 @@
    "score": 5,
    "level": "low",
    "dns_mx": "mail.h-email.net",
-   "dns_a": "63.141.242.45",
+   "dns_a": "63.141.242.44",
    "whois_created": "2024-07-08",
-   "web_similarity": 3,
+   "web_similarity": 0,
    "reasons": [
     "+10 resolves to a live web server",
     "+15 has a mail server, so it can send email as the brand",
     "+5 catch-all mail server could collect emails mistyped to the bank's domain",
     "-25 parked or listed for sale (a parking mail catch-all)"
+   ],
+   "tags": [
+    "catch-all-mail",
+    "parked"
+   ]
+  },
+  {
+   "brand": "usbank.com",
+   "domain": "udbank.com",
+   "fuzzer": "replacement",
+   "first_seen": "2026-12-21T01:37:06+00:00",
+   "score": 5,
+   "level": "low",
+   "dns_mx": "mail.h-email.net",
+   "dns_a": "104.247.81.99",
+   "whois_created": "2007-06-05",
+   "web_similarity": 0,
+   "reasons": [
+    "+10 resolves to a live web server",
+    "+15 has a mail server, so it can send email as the brand",
+    "+5 catch-all mail server could collect emails mistyped to the bank's domain",
+    "-25 parked or listed for sale (ParkingCrew)"
    ],
    "tags": [
     "catch-all-mail",
@@ -11952,6 +12026,28 @@
   },
   {
    "brand": "usbank.com",
+   "domain": "usbaank.com",
+   "fuzzer": "repetition",
+   "first_seen": "2026-12-21T01:37:06+00:00",
+   "score": 5,
+   "level": "low",
+   "dns_mx": "park-mx.above.com",
+   "dns_a": "103.224.182.246",
+   "whois_created": "2005-02-15",
+   "web_similarity": 0,
+   "reasons": [
+    "+10 resolves to a live web server",
+    "+15 has a mail server, so it can send email as the brand",
+    "+5 catch-all mail server could collect emails mistyped to the bank's domain",
+    "-25 parked or listed for sale (Above)"
+   ],
+   "tags": [
+    "catch-all-mail",
+    "parked"
+   ]
+  },
+  {
+   "brand": "usbank.com",
    "domain": "usbabnk.com",
    "fuzzer": "insertion",
    "first_seen": "2026-12-21T01:37:06+00:00",
@@ -11960,6 +12056,28 @@
    "dns_mx": "park-mx.above.com",
    "dns_a": "103.224.182.239",
    "whois_created": "2007-05-05",
+   "web_similarity": 0,
+   "reasons": [
+    "+10 resolves to a live web server",
+    "+15 has a mail server, so it can send email as the brand",
+    "+5 catch-all mail server could collect emails mistyped to the bank's domain",
+    "-25 parked or listed for sale (Above)"
+   ],
+   "tags": [
+    "catch-all-mail",
+    "parked"
+   ]
+  },
+  {
+   "brand": "usbank.com",
+   "domain": "usbahk.com",
+   "fuzzer": "replacement",
+   "first_seen": "2026-12-21T01:37:06+00:00",
+   "score": 5,
+   "level": "low",
+   "dns_mx": "park-mx.above.com",
+   "dns_a": "103.224.182.247",
+   "whois_created": "2024-09-11",
    "web_similarity": 0,
    "reasons": [
     "+10 resolves to a live web server",
@@ -11996,36 +12114,14 @@
   },
   {
    "brand": "usbank.com",
-   "domain": "usbankd.com",
-   "fuzzer": "addition",
-   "first_seen": "2026-12-21T01:37:06+00:00",
-   "score": 5,
-   "level": "low",
-   "dns_mx": "mail.h-email.net",
-   "dns_a": "23.92.212.165",
-   "whois_created": "2013-11-08",
-   "web_similarity": 0,
-   "reasons": [
-    "+10 resolves to a live web server",
-    "+15 has a mail server, so it can send email as the brand",
-    "+5 catch-all mail server could collect emails mistyped to the bank's domain",
-    "-25 parked or listed for sale (Torres DNS)"
-   ],
-   "tags": [
-    "catch-all-mail",
-    "parked"
-   ]
-  },
-  {
-   "brand": "usbank.com",
-   "domain": "usbanke.com",
+   "domain": "usbankk.com",
    "fuzzer": "addition",
    "first_seen": "2026-12-21T01:37:06+00:00",
    "score": 5,
    "level": "low",
    "dns_mx": "park-mx.above.com",
-   "dns_a": "103.224.182.243",
-   "whois_created": "2012-09-19",
+   "dns_a": "103.224.182.252",
+   "whois_created": "2007-03-29",
    "web_similarity": 0,
    "reasons": [
     "+10 resolves to a live web server",
@@ -12062,35 +12158,13 @@
   },
   {
    "brand": "usbank.com",
-   "domain": "usbaqnk.com",
-   "fuzzer": "insertion",
-   "first_seen": "2026-12-21T01:37:06+00:00",
-   "score": 5,
-   "level": "low",
-   "dns_mx": "mail.h-email.net",
-   "dns_a": "77.247.182.247",
-   "whois_created": "2020-02-21",
-   "web_similarity": 0,
-   "reasons": [
-    "+10 resolves to a live web server",
-    "+15 has a mail server, so it can send email as the brand",
-    "+5 catch-all mail server could collect emails mistyped to the bank's domain",
-    "-25 parked or listed for sale (a parking mail catch-all)"
-   ],
-   "tags": [
-    "catch-all-mail",
-    "parked"
-   ]
-  },
-  {
-   "brand": "usbank.com",
    "domain": "usbnank.com",
    "fuzzer": "insertion",
    "first_seen": "2026-12-21T01:37:06+00:00",
    "score": 5,
    "level": "low",
    "dns_mx": "mail.h-email.net",
-   "dns_a": "78.41.207.22",
+   "dns_a": "78.41.207.18",
    "whois_created": "2013-11-08",
    "web_similarity": 0,
    "reasons": [
@@ -12134,7 +12208,7 @@
    "score": 5,
    "level": "low",
    "dns_mx": "mail.h-email.net",
-   "dns_a": "216.245.213.76",
+   "dns_a": "77.247.182.243",
    "whois_created": "2005-03-26",
    "web_similarity": 0,
    "reasons": [
@@ -12178,7 +12252,7 @@
    "score": 5,
    "level": "low",
    "dns_mx": "mail.h-email.net",
-   "dns_a": "199.193.114.101",
+   "dns_a": "199.193.114.100",
    "whois_created": "2006-03-27",
    "web_similarity": 0,
    "reasons": [
@@ -12216,28 +12290,6 @@
   },
   {
    "brand": "usbank.com",
-   "domain": "usvank.com",
-   "fuzzer": "replacement",
-   "first_seen": "2026-12-21T01:37:06+00:00",
-   "score": 5,
-   "level": "low",
-   "dns_mx": "park-mx.above.com",
-   "dns_a": "103.224.182.244",
-   "whois_created": "2026-08-25",
-   "web_similarity": 0,
-   "reasons": [
-    "+10 resolves to a live web server",
-    "+15 has a mail server, so it can send email as the brand",
-    "+5 catch-all mail server could collect emails mistyped to the bank's domain",
-    "-25 parked or listed for sale (Above)"
-   ],
-   "tags": [
-    "catch-all-mail",
-    "parked"
-   ]
-  },
-  {
-   "brand": "usbank.com",
    "domain": "uswbank.com",
    "fuzzer": "insertion",
    "first_seen": "2026-12-21T01:37:06+00:00",
@@ -12260,6 +12312,28 @@
   },
   {
    "brand": "usbank.com",
+   "domain": "uusbank.com",
+   "fuzzer": "repetition",
+   "first_seen": "2026-12-21T01:37:06+00:00",
+   "score": 5,
+   "level": "low",
+   "dns_mx": "park-mx.above.com",
+   "dns_a": "103.224.182.246",
+   "whois_created": "2006-12-03",
+   "web_similarity": 0,
+   "reasons": [
+    "+10 resolves to a live web server",
+    "+15 has a mail server, so it can send email as the brand",
+    "+5 catch-all mail server could collect emails mistyped to the bank's domain",
+    "-25 parked or listed for sale (Above)"
+   ],
+   "tags": [
+    "catch-all-mail",
+    "parked"
+   ]
+  },
+  {
+   "brand": "usbank.com",
    "domain": "uysbank.com",
    "fuzzer": "insertion",
    "first_seen": "2026-12-21T01:37:06+00:00",
@@ -12268,50 +12342,6 @@
    "dns_mx": "park-mx.above.com",
    "dns_a": "103.224.182.239",
    "whois_created": "2009-09-06",
-   "web_similarity": 0,
-   "reasons": [
-    "+10 resolves to a live web server",
-    "+15 has a mail server, so it can send email as the brand",
-    "+5 catch-all mail server could collect emails mistyped to the bank's domain",
-    "-25 parked or listed for sale (Above)"
-   ],
-   "tags": [
-    "catch-all-mail",
-    "parked"
-   ]
-  },
-  {
-   "brand": "wellsfargo.com",
-   "domain": "qellsfargo.com",
-   "fuzzer": "replacement",
-   "first_seen": "2026-12-21T01:23:54+00:00",
-   "score": 5,
-   "level": "low",
-   "dns_mx": "park-mx.above.com",
-   "dns_a": "103.224.182.252",
-   "whois_created": "2026-08-28",
-   "web_similarity": 0,
-   "reasons": [
-    "+10 resolves to a live web server",
-    "+15 has a mail server, so it can send email as the brand",
-    "+5 catch-all mail server could collect emails mistyped to the bank's domain",
-    "-25 parked or listed for sale (Above)"
-   ],
-   "tags": [
-    "catch-all-mail",
-    "parked"
-   ]
-  },
-  {
-   "brand": "wellsfargo.com",
-   "domain": "w3ellsfargo.com",
-   "fuzzer": "insertion",
-   "first_seen": "2026-12-21T01:23:54+00:00",
-   "score": 5,
-   "level": "low",
-   "dns_mx": "park-mx.above.com",
-   "dns_a": "103.224.182.239",
-   "whois_created": "2008-02-13",
    "web_similarity": 0,
    "reasons": [
     "+10 resolves to a live web server",
@@ -12370,14 +12400,58 @@
   },
   {
    "brand": "wellsfargo.com",
-   "domain": "welklsfargo.com",
+   "domain": "wedllsfargo.com",
    "fuzzer": "insertion",
    "first_seen": "2026-12-21T01:23:54+00:00",
    "score": 5,
    "level": "low",
    "dns_mx": "park-mx.above.com",
    "dns_a": "103.224.182.239",
-   "whois_created": "2009-08-29",
+   "whois_created": "2009-10-08",
+   "web_similarity": 0,
+   "reasons": [
+    "+10 resolves to a live web server",
+    "+15 has a mail server, so it can send email as the brand",
+    "+5 catch-all mail server could collect emails mistyped to the bank's domain",
+    "-25 parked or listed for sale (Above)"
+   ],
+   "tags": [
+    "catch-all-mail",
+    "parked"
+   ]
+  },
+  {
+   "brand": "wellsfargo.com",
+   "domain": "weklsfargo.com",
+   "fuzzer": "replacement",
+   "first_seen": "2026-12-21T01:23:54+00:00",
+   "score": 5,
+   "level": "low",
+   "dns_mx": "park-mx.above.com",
+   "dns_a": "103.224.182.241",
+   "whois_created": "2010-09-08",
+   "web_similarity": 0,
+   "reasons": [
+    "+10 resolves to a live web server",
+    "+15 has a mail server, so it can send email as the brand",
+    "+5 catch-all mail server could collect emails mistyped to the bank's domain",
+    "-25 parked or listed for sale (Above)"
+   ],
+   "tags": [
+    "catch-all-mail",
+    "parked"
+   ]
+  },
+  {
+   "brand": "wellsfargo.com",
+   "domain": "well.sfargo.com",
+   "fuzzer": "subdomain",
+   "first_seen": "2026-12-21T01:23:54+00:00",
+   "score": 5,
+   "level": "low",
+   "dns_mx": "park-mx.above.com",
+   "dns_a": "103.224.182.247",
+   "whois_created": "2003-03-12",
    "web_similarity": 0,
    "reasons": [
     "+10 resolves to a live web server",
@@ -12420,7 +12494,7 @@
    "score": 5,
    "level": "low",
    "dns_mx": "mail.h-email.net",
-   "dns_a": "77.247.182.245",
+   "dns_a": "216.245.213.74",
    "whois_created": "2020-04-23",
    "web_similarity": 0,
    "reasons": [
@@ -12458,6 +12532,72 @@
   },
   {
    "brand": "wellsfargo.com",
+   "domain": "wellsfafgo.com",
+   "fuzzer": "replacement",
+   "first_seen": "2026-12-21T01:23:54+00:00",
+   "score": 5,
+   "level": "low",
+   "dns_mx": "park-mx.above.com",
+   "dns_a": "103.224.182.253",
+   "whois_created": "2005-11-27",
+   "web_similarity": 0,
+   "reasons": [
+    "+10 resolves to a live web server",
+    "+15 has a mail server, so it can send email as the brand",
+    "+5 catch-all mail server could collect emails mistyped to the bank's domain",
+    "-25 parked or listed for sale (Above)"
+   ],
+   "tags": [
+    "catch-all-mail",
+    "parked"
+   ]
+  },
+  {
+   "brand": "wellsfargo.com",
+   "domain": "wellsfar5go.com",
+   "fuzzer": "insertion",
+   "first_seen": "2026-12-21T01:23:54+00:00",
+   "score": 5,
+   "level": "low",
+   "dns_mx": "mail.h-email.net",
+   "dns_a": "185.150.189.123",
+   "whois_created": "2023-01-31",
+   "web_similarity": 0,
+   "reasons": [
+    "+10 resolves to a live web server",
+    "+15 has a mail server, so it can send email as the brand",
+    "+5 catch-all mail server could collect emails mistyped to the bank's domain",
+    "-25 parked or listed for sale (a parking mail catch-all)"
+   ],
+   "tags": [
+    "catch-all-mail",
+    "parked"
+   ]
+  },
+  {
+   "brand": "wellsfargo.com",
+   "domain": "wellsfargho.com",
+   "fuzzer": "insertion",
+   "first_seen": "2026-12-21T01:23:54+00:00",
+   "score": 5,
+   "level": "low",
+   "dns_mx": "park-mx.above.com",
+   "dns_a": "103.224.182.239",
+   "whois_created": "2009-03-02",
+   "web_similarity": 0,
+   "reasons": [
+    "+10 resolves to a live web server",
+    "+15 has a mail server, so it can send email as the brand",
+    "+5 catch-all mail server could collect emails mistyped to the bank's domain",
+    "-25 parked or listed for sale (Above)"
+   ],
+   "tags": [
+    "catch-all-mail",
+    "parked"
+   ]
+  },
+  {
+   "brand": "wellsfargo.com",
    "domain": "wellsfargi.com",
    "fuzzer": "replacement",
    "first_seen": "2026-12-21T01:23:54+00:00",
@@ -12472,6 +12612,28 @@
     "+15 has a mail server, so it can send email as the brand",
     "+5 catch-all mail server could collect emails mistyped to the bank's domain",
     "-25 parked or listed for sale (ParkingCrew)"
+   ],
+   "tags": [
+    "catch-all-mail",
+    "parked"
+   ]
+  },
+  {
+   "brand": "wellsfargo.com",
+   "domain": "wellsfargoa.com",
+   "fuzzer": "addition",
+   "first_seen": "2026-12-21T01:23:54+00:00",
+   "score": 5,
+   "level": "low",
+   "dns_mx": "park-mx.above.com",
+   "dns_a": "103.224.182.239",
+   "whois_created": "2009-03-29",
+   "web_similarity": 0,
+   "reasons": [
+    "+10 resolves to a live web server",
+    "+15 has a mail server, so it can send email as the brand",
+    "+5 catch-all mail server could collect emails mistyped to the bank's domain",
+    "-25 parked or listed for sale (Above)"
    ],
    "tags": [
     "catch-all-mail",
@@ -12510,6 +12672,28 @@
    "dns_mx": "park-mx.above.com",
    "dns_a": "103.224.182.253",
    "whois_created": "2009-08-01",
+   "web_similarity": 0,
+   "reasons": [
+    "+10 resolves to a live web server",
+    "+15 has a mail server, so it can send email as the brand",
+    "+5 catch-all mail server could collect emails mistyped to the bank's domain",
+    "-25 parked or listed for sale (Above)"
+   ],
+   "tags": [
+    "catch-all-mail",
+    "parked"
+   ]
+  },
+  {
+   "brand": "wellsfargo.com",
+   "domain": "wellsfarsgo.com",
+   "fuzzer": "plural",
+   "first_seen": "2026-12-21T01:23:54+00:00",
+   "score": 5,
+   "level": "low",
+   "dns_mx": "park-mx.above.com",
+   "dns_a": "103.224.182.253",
+   "whois_created": "2022-04-30",
    "web_similarity": 0,
    "reasons": [
     "+10 resolves to a live web server",
@@ -12612,13 +12796,35 @@
   },
   {
    "brand": "wellsfargo.com",
+   "domain": "wellsfsargo.com",
+   "fuzzer": "insertion",
+   "first_seen": "2026-12-21T01:23:54+00:00",
+   "score": 5,
+   "level": "low",
+   "dns_mx": "mail.h-email.net",
+   "dns_a": "216.245.213.77",
+   "whois_created": "2008-11-22",
+   "web_similarity": 0,
+   "reasons": [
+    "+10 resolves to a live web server",
+    "+15 has a mail server, so it can send email as the brand",
+    "+5 catch-all mail server could collect emails mistyped to the bank's domain",
+    "-25 parked or listed for sale (a parking mail catch-all)"
+   ],
+   "tags": [
+    "catch-all-mail",
+    "parked"
+   ]
+  },
+  {
+   "brand": "wellsfargo.com",
    "domain": "wellsfwrgo.com",
    "fuzzer": "replacement",
    "first_seen": "2026-12-21T01:23:54+00:00",
    "score": 5,
    "level": "low",
    "dns_mx": "mail.h-email.net",
-   "dns_a": "45.82.67.143",
+   "dns_a": "199.193.114.101",
    "whois_created": "2011-03-23",
    "web_similarity": 0,
    "reasons": [
@@ -12634,20 +12840,20 @@
   },
   {
    "brand": "wellsfargo.com",
-   "domain": "wellsrargo.com",
+   "domain": "wellsfzrgo.com",
    "fuzzer": "replacement",
    "first_seen": "2026-12-21T01:23:54+00:00",
    "score": 5,
    "level": "low",
-   "dns_mx": "mail.mailerhost.net",
-   "dns_a": "45.33.83.100;2600:3c03::f03c:95ff:fe00:29ca",
-   "whois_created": "2005-11-19",
+   "dns_mx": "park-mx.above.com",
+   "dns_a": "103.224.182.244",
+   "whois_created": "2016-12-24",
    "web_similarity": 0,
    "reasons": [
     "+10 resolves to a live web server",
     "+15 has a mail server, so it can send email as the brand",
     "+5 catch-all mail server could collect emails mistyped to the bank's domain",
-    "-25 parked or listed for sale (GiantPanda)"
+    "-25 parked or listed for sale (Above)"
    ],
    "tags": [
     "catch-all-mail",
@@ -12678,15 +12884,37 @@
   },
   {
    "brand": "wellsfargo.com",
-   "domain": "wellswfargo.com",
+   "domain": "wellwsfargo.com",
+   "fuzzer": "insertion",
+   "first_seen": "2026-12-21T01:23:54+00:00",
+   "score": 5,
+   "level": "low",
+   "dns_mx": "park-mx.above.com",
+   "dns_a": "103.224.182.239",
+   "whois_created": "2009-07-22",
+   "web_similarity": 0,
+   "reasons": [
+    "+10 resolves to a live web server",
+    "+15 has a mail server, so it can send email as the brand",
+    "+5 catch-all mail server could collect emails mistyped to the bank's domain",
+    "-25 parked or listed for sale (Above)"
+   ],
+   "tags": [
+    "catch-all-mail",
+    "parked"
+   ]
+  },
+  {
+   "brand": "wellsfargo.com",
+   "domain": "wrellsfargo.com",
    "fuzzer": "insertion",
    "first_seen": "2026-12-21T01:23:54+00:00",
    "score": 5,
    "level": "low",
    "dns_mx": "mail.h-email.net",
-   "dns_a": "212.92.105.235",
-   "whois_created": "2010-01-25",
-   "web_similarity": 11,
+   "dns_a": "23.92.212.228",
+   "whois_created": "2005-02-19",
+   "web_similarity": 14,
    "reasons": [
     "+10 resolves to a live web server",
     "+15 has a mail server, so it can send email as the brand",
@@ -12769,12 +12997,13 @@
    "first_seen": "2026-12-21T01:35:25+00:00",
    "score": 0,
    "level": "low",
-   "dns_mx": "",
+   "dns_mx": "park-mx.above.com",
    "dns_a": "103.224.182.238",
    "whois_created": "2004-08-02",
-   "web_similarity": 2,
+   "web_similarity": 0,
    "reasons": [
     "+10 resolves to a live web server",
+    "+15 has a mail server, so it can send email as the brand",
     "-25 parked or listed for sale (Above)"
    ],
    "tags": [
@@ -12940,32 +13169,12 @@
    "score": 0,
    "level": "low",
    "dns_mx": "",
-   "dns_a": "23.92.212.163",
+   "dns_a": "78.41.207.12",
    "whois_created": "2007-05-05",
    "web_similarity": 0,
    "reasons": [
     "+10 resolves to a live web server",
     "-25 parked or listed for sale (Torres DNS)"
-   ],
-   "tags": [
-    "parked"
-   ]
-  },
-  {
-   "brand": "bankofamerica.com",
-   "domain": "banjkofamerica.com",
-   "fuzzer": "insertion",
-   "first_seen": "2026-12-21T01:35:25+00:00",
-   "score": 0,
-   "level": "low",
-   "dns_mx": "park-mx.above.com",
-   "dns_a": "103.224.182.252",
-   "whois_created": "2012-07-13",
-   "web_similarity": 0,
-   "reasons": [
-    "+10 resolves to a live web server",
-    "+15 has a mail server, so it can send email as the brand",
-    "-25 parked or listed for sale (Above)"
    ],
    "tags": [
     "parked"
@@ -13047,26 +13256,6 @@
   },
   {
    "brand": "bankofamerica.com",
-   "domain": "bankafamerica.com",
-   "fuzzer": "vowel-swap",
-   "first_seen": "2026-12-21T01:35:25+00:00",
-   "score": 0,
-   "level": "low",
-   "dns_mx": "park-mx.above.com",
-   "dns_a": "103.224.182.241",
-   "whois_created": "2004-09-24",
-   "web_similarity": 0,
-   "reasons": [
-    "+10 resolves to a live web server",
-    "+15 has a mail server, so it can send email as the brand",
-    "-25 parked or listed for sale (Above)"
-   ],
-   "tags": [
-    "parked"
-   ]
-  },
-  {
-   "brand": "bankofamerica.com",
    "domain": "bankefamerica.com",
    "fuzzer": "vowel-swap",
    "first_seen": "2026-12-21T01:35:25+00:00",
@@ -13127,6 +13316,26 @@
   },
   {
    "brand": "bankofamerica.com",
+   "domain": "bankodfamerica.com",
+   "fuzzer": "insertion",
+   "first_seen": "2026-12-21T01:35:25+00:00",
+   "score": 0,
+   "level": "low",
+   "dns_mx": "park-mx.above.com",
+   "dns_a": "103.224.182.241",
+   "whois_created": "2004-10-11",
+   "web_similarity": 0,
+   "reasons": [
+    "+10 resolves to a live web server",
+    "+15 has a mail server, so it can send email as the brand",
+    "-25 parked or listed for sale (Above)"
+   ],
+   "tags": [
+    "parked"
+   ]
+  },
+  {
+   "brand": "bankofamerica.com",
    "domain": "bankof-america.com",
    "fuzzer": "hyphenation",
    "first_seen": "2026-12-21T01:35:25+00:00",
@@ -13183,26 +13392,6 @@
   },
   {
    "brand": "bankofamerica.com",
-   "domain": "bankofam.erica.com",
-   "fuzzer": "subdomain",
-   "first_seen": "2026-12-21T01:35:25+00:00",
-   "score": 0,
-   "level": "low",
-   "dns_mx": "mail.h-email.net",
-   "dns_a": "104.247.81.99",
-   "whois_created": "2003-04-02",
-   "web_similarity": 0,
-   "reasons": [
-    "+10 resolves to a live web server",
-    "+15 has a mail server, so it can send email as the brand",
-    "-25 parked or listed for sale (ParkingCrew)"
-   ],
-   "tags": [
-    "parked"
-   ]
-  },
-  {
-   "brand": "bankofamerica.com",
    "domain": "bankofam3rica.com",
    "fuzzer": "replacement",
    "first_seen": "2026-12-21T01:35:25+00:00",
@@ -13225,20 +13414,6 @@
    "dns_mx": "",
    "dns_a": "",
    "whois_created": "2026-02-04",
-   "web_similarity": 0,
-   "reasons": [],
-   "tags": []
-  },
-  {
-   "brand": "bankofamerica.com",
-   "domain": "bankofamdrica.com",
-   "fuzzer": "bitsquatting",
-   "first_seen": "2026-12-21T01:35:25+00:00",
-   "score": 0,
-   "level": "low",
-   "dns_mx": "",
-   "dns_a": "",
-   "whois_created": "2011-02-21",
    "web_similarity": 0,
    "reasons": [],
    "tags": []
@@ -13317,6 +13492,26 @@
    "web_similarity": 0,
    "reasons": [],
    "tags": []
+  },
+  {
+   "brand": "bankofamerica.com",
+   "domain": "bankofamedica.com",
+   "fuzzer": "replacement",
+   "first_seen": "2026-12-21T01:35:25+00:00",
+   "score": 0,
+   "level": "low",
+   "dns_mx": "park-mx.above.com",
+   "dns_a": "103.224.182.239",
+   "whois_created": "2018-05-24",
+   "web_similarity": 0,
+   "reasons": [
+    "+10 resolves to a live web server",
+    "+15 has a mail server, so it can send email as the brand",
+    "-25 parked or listed for sale (Above)"
+   ],
+   "tags": [
+    "parked"
+   ]
   },
   {
    "brand": "bankofamerica.com",
@@ -13519,9 +13714,9 @@
    "score": 0,
    "level": "low",
    "dns_mx": "",
-   "dns_a": "78.41.207.21",
+   "dns_a": "78.41.207.28",
    "whois_created": "2002-08-04",
-   "web_similarity": 6,
+   "web_similarity": 5,
    "reasons": [
     "+10 resolves to a live web server",
     "-25 parked or listed for sale (Torres DNS)"
@@ -13616,15 +13811,15 @@
   },
   {
    "brand": "bankofamerica.com",
-   "domain": "bankofamericao.com",
+   "domain": "bankofamericaq.com",
    "fuzzer": "addition",
    "first_seen": "2026-12-21T01:35:25+00:00",
    "score": 0,
    "level": "low",
    "dns_mx": "park-mx.above.com",
-   "dns_a": "103.224.182.239",
-   "whois_created": "2009-03-25",
-   "web_similarity": 2,
+   "dns_a": "103.224.182.241",
+   "whois_created": "2004-09-24",
+   "web_similarity": 0,
    "reasons": [
     "+10 resolves to a live web server",
     "+15 has a mail server, so it can send email as the brand",
@@ -13703,26 +13898,6 @@
    "web_similarity": 0,
    "reasons": [],
    "tags": []
-  },
-  {
-   "brand": "bankofamerica.com",
-   "domain": "bankofamericfa.com",
-   "fuzzer": "insertion",
-   "first_seen": "2026-12-21T01:35:25+00:00",
-   "score": 0,
-   "level": "low",
-   "dns_mx": "mail.mailerhost.net",
-   "dns_a": "45.33.83.100;2600:3c03::f03c:95ff:fe00:29ca",
-   "whois_created": "2006-06-28",
-   "web_similarity": 0,
-   "reasons": [
-    "+10 resolves to a live web server",
-    "+15 has a mail server, so it can send email as the brand",
-    "-25 parked or listed for sale (GiantPanda)"
-   ],
-   "tags": [
-    "parked"
-   ]
   },
   {
    "brand": "bankofamerica.com",
@@ -13824,26 +13999,6 @@
   },
   {
    "brand": "bankofamerica.com",
-   "domain": "bankofamerikca.com",
-   "fuzzer": "insertion",
-   "first_seen": "2026-12-21T01:35:25+00:00",
-   "score": 0,
-   "level": "low",
-   "dns_mx": "park-mx.above.com",
-   "dns_a": "103.224.182.241",
-   "whois_created": "2013-12-31",
-   "web_similarity": 0,
-   "reasons": [
-    "+10 resolves to a live web server",
-    "+15 has a mail server, so it can send email as the brand",
-    "-25 parked or listed for sale (Above)"
-   ],
-   "tags": [
-    "parked"
-   ]
-  },
-  {
-   "brand": "bankofamerica.com",
    "domain": "bankofamerisca.com",
    "fuzzer": "plural",
    "first_seen": "2026-12-21T01:35:25+00:00",
@@ -13855,26 +14010,6 @@
    "web_similarity": 0,
    "reasons": [],
    "tags": []
-  },
-  {
-   "brand": "bankofamerica.com",
-   "domain": "bankofameriuca.com",
-   "fuzzer": "insertion",
-   "first_seen": "2026-12-21T01:35:25+00:00",
-   "score": 0,
-   "level": "low",
-   "dns_mx": "park-mx.above.com",
-   "dns_a": "103.224.182.252",
-   "whois_created": "2006-03-10",
-   "web_similarity": 0,
-   "reasons": [
-    "+10 resolves to a live web server",
-    "+15 has a mail server, so it can send email as the brand",
-    "-25 parked or listed for sale (Above)"
-   ],
-   "tags": [
-    "parked"
-   ]
   },
   {
    "brand": "bankofamerica.com",
@@ -13974,7 +14109,7 @@
    "score": 0,
    "level": "low",
    "dns_mx": "",
-   "dns_a": "78.41.207.24",
+   "dns_a": "78.41.207.12",
    "whois_created": "2017-01-16",
    "web_similarity": 0,
    "reasons": [
@@ -14133,26 +14268,6 @@
   },
   {
    "brand": "bankofamerica.com",
-   "domain": "bankofamwrica.com",
-   "fuzzer": "replacement",
-   "first_seen": "2026-12-21T01:35:25+00:00",
-   "score": 0,
-   "level": "low",
-   "dns_mx": "park-mx.above.com",
-   "dns_a": "103.224.182.239",
-   "whois_created": "2006-03-12",
-   "web_similarity": 0,
-   "reasons": [
-    "+10 resolves to a live web server",
-    "+15 has a mail server, so it can send email as the brand",
-    "-25 parked or listed for sale (Above)"
-   ],
-   "tags": [
-    "parked"
-   ]
-  },
-  {
-   "brand": "bankofamerica.com",
    "domain": "bankofaperica.com",
    "fuzzer": "replacement",
    "first_seen": "2026-12-21T01:35:25+00:00",
@@ -14173,9 +14288,9 @@
    "score": 0,
    "level": "low",
    "dns_mx": "",
-   "dns_a": "23.92.212.166",
+   "dns_a": "78.41.207.12",
    "whois_created": "2008-07-27",
-   "web_similarity": 0,
+   "web_similarity": 3,
    "reasons": [
     "+10 resolves to a live web server",
     "-25 parked or listed for sale (Torres DNS)"
@@ -14192,7 +14307,7 @@
    "score": 0,
    "level": "low",
    "dns_mx": "",
-   "dns_a": "78.41.207.22",
+   "dns_a": "78.41.207.11",
    "whois_created": "2008-04-18",
    "web_similarity": 0,
    "reasons": [
@@ -14219,14 +14334,14 @@
   },
   {
    "brand": "bankofamerica.com",
-   "domain": "bankoframerica.com",
+   "domain": "bankofdamerica.com",
    "fuzzer": "insertion",
    "first_seen": "2026-12-21T01:35:25+00:00",
    "score": 0,
    "level": "low",
    "dns_mx": "park-mx.above.com",
-   "dns_a": "103.224.182.241",
-   "whois_created": "2014-11-13",
+   "dns_a": "103.224.182.243",
+   "whois_created": "2012-08-27",
    "web_similarity": 0,
    "reasons": [
     "+10 resolves to a live web server",
@@ -14239,19 +14354,19 @@
   },
   {
    "brand": "bankofamerica.com",
-   "domain": "bankofsmerica.com",
-   "fuzzer": "replacement",
+   "domain": "bankoframerica.com",
+   "fuzzer": "insertion",
    "first_seen": "2026-12-21T01:35:25+00:00",
    "score": 0,
    "level": "low",
-   "dns_mx": "mail.h-email.net",
-   "dns_a": "104.247.81.99",
-   "whois_created": "2006-06-03",
-   "web_similarity": 0,
+   "dns_mx": "park-mx.above.com",
+   "dns_a": "103.224.182.241",
+   "whois_created": "2014-11-13",
+   "web_similarity": 2,
    "reasons": [
     "+10 resolves to a live web server",
     "+15 has a mail server, so it can send email as the brand",
-    "-25 parked or listed for sale (ParkingCrew)"
+    "-25 parked or listed for sale (Above)"
    ],
    "tags": [
     "parked"
@@ -14329,19 +14444,19 @@
   },
   {
    "brand": "bankofamerica.com",
-   "domain": "bankogfamerica.com",
+   "domain": "bankoifamerica.com",
    "fuzzer": "insertion",
    "first_seen": "2026-12-21T01:35:25+00:00",
    "score": 0,
    "level": "low",
-   "dns_mx": "park-mx.above.com",
-   "dns_a": "103.224.182.252",
-   "whois_created": "2006-03-10",
+   "dns_mx": "mail.mailerhost.net",
+   "dns_a": "45.33.83.100;2600:3c03::f03c:95ff:fe00:29ca",
+   "whois_created": "2017-01-29",
    "web_similarity": 0,
    "reasons": [
     "+10 resolves to a live web server",
     "+15 has a mail server, so it can send email as the brand",
-    "-25 parked or listed for sale (Above)"
+    "-25 parked or listed for sale (GiantPanda)"
    ],
    "tags": [
     "parked"
@@ -14419,19 +14534,19 @@
   },
   {
    "brand": "bankofamerica.com",
-   "domain": "banmkofamerica.com",
+   "domain": "banlkofamerica.com",
    "fuzzer": "insertion",
    "first_seen": "2026-12-21T01:35:25+00:00",
    "score": 0,
    "level": "low",
-   "dns_mx": "park-mx.above.com",
-   "dns_a": "103.224.182.252",
-   "whois_created": "2006-03-10",
-   "web_similarity": 2,
+   "dns_mx": "mail.mailerhost.net",
+   "dns_a": "45.33.83.100;2600:3c03::f03c:95ff:fe00:29ca",
+   "whois_created": "2017-12-29",
+   "web_similarity": 0,
    "reasons": [
     "+10 resolves to a live web server",
     "+15 has a mail server, so it can send email as the brand",
-    "-25 parked or listed for sale (Above)"
+    "-25 parked or listed for sale (GiantPanda)"
    ],
    "tags": [
     "parked"
@@ -14459,32 +14574,13 @@
    "score": 0,
    "level": "low",
    "dns_mx": "",
-   "dns_a": "",
+   "dns_a": "78.41.207.22",
    "whois_created": "2008-04-18",
    "web_similarity": 0,
    "reasons": [
+    "+10 resolves to a live web server",
     "+15 looks identical to the real name at a glance (homoglyph)",
     "-25 parked or listed for sale (Torres DNS)"
-   ],
-   "tags": [
-    "parked"
-   ]
-  },
-  {
-   "brand": "bankofamerica.com",
-   "domain": "banokofamerica.com",
-   "fuzzer": "insertion",
-   "first_seen": "2026-12-21T01:35:25+00:00",
-   "score": 0,
-   "level": "low",
-   "dns_mx": "mail.h-email.net",
-   "dns_a": "104.247.81.99",
-   "whois_created": "2017-12-29",
-   "web_similarity": 0,
-   "reasons": [
-    "+10 resolves to a live web server",
-    "+15 has a mail server, so it can send email as the brand",
-    "-25 parked or listed for sale (ParkingCrew)"
    ],
    "tags": [
     "parked"
@@ -14560,7 +14656,7 @@
    "score": 0,
    "level": "low",
    "dns_mx": "",
-   "dns_a": "78.41.207.23",
+   "dns_a": "78.41.207.22",
    "whois_created": "2005-07-11",
    "web_similarity": 6,
    "reasons": [
@@ -14601,6 +14697,26 @@
   },
   {
    "brand": "bankofamerica.com",
+   "domain": "bnakofamerica.com",
+   "fuzzer": "transposition",
+   "first_seen": "2026-12-21T01:35:25+00:00",
+   "score": 0,
+   "level": "low",
+   "dns_mx": "park-mx.above.com",
+   "dns_a": "103.224.182.241",
+   "whois_created": "2002-03-21",
+   "web_similarity": 2,
+   "reasons": [
+    "+10 resolves to a live web server",
+    "+15 has a mail server, so it can send email as the brand",
+    "-25 parked or listed for sale (Above)"
+   ],
+   "tags": [
+    "parked"
+   ]
+  },
+  {
+   "brand": "bankofamerica.com",
    "domain": "bqankofamerica.com",
    "fuzzer": "insertion",
    "first_seen": "2026-12-21T01:35:25+00:00",
@@ -14612,39 +14728,6 @@
    "web_similarity": 0,
    "reasons": [],
    "tags": []
-  },
-  {
-   "brand": "bankofamerica.com",
-   "domain": "bqnkofamerica.com",
-   "fuzzer": "bitsquatting",
-   "first_seen": "2026-12-21T01:35:25+00:00",
-   "score": 0,
-   "level": "low",
-   "dns_mx": "",
-   "dns_a": "",
-   "whois_created": "2006-06-03",
-   "web_similarity": 0,
-   "reasons": [],
-   "tags": []
-  },
-  {
-   "brand": "bankofamerica.com",
-   "domain": "bvankofamerica.com",
-   "fuzzer": "insertion",
-   "first_seen": "2026-12-21T01:35:25+00:00",
-   "score": 0,
-   "level": "low",
-   "dns_mx": "park-mx.above.com",
-   "dns_a": "",
-   "whois_created": "2019-08-21",
-   "web_similarity": 0,
-   "reasons": [
-    "+15 has a mail server, so it can send email as the brand",
-    "-25 parked or listed for sale (Above)"
-   ],
-   "tags": [
-    "parked"
-   ]
   },
   {
    "brand": "bankofamerica.com",
@@ -14763,9 +14846,9 @@
    "score": 0,
    "level": "low",
    "dns_mx": "",
-   "dns_a": "78.41.207.39",
+   "dns_a": "78.41.207.27",
    "whois_created": "2000-07-21",
-   "web_similarity": 5,
+   "web_similarity": 0,
    "reasons": [
     "+10 resolves to a live web server",
     "-25 parked or listed for sale (Torres DNS)"
@@ -14776,19 +14859,39 @@
   },
   {
    "brand": "capitalone.com",
-   "domain": "calpitalone.com",
-   "fuzzer": "insertion",
+   "domain": "caapitalone.com",
+   "fuzzer": "repetition",
    "first_seen": "2026-12-21T01:37:44+00:00",
    "score": 0,
    "level": "low",
    "dns_mx": "park-mx.above.com",
-   "dns_a": "103.224.182.253",
-   "whois_created": "2006-07-08",
+   "dns_a": "103.224.182.240",
+   "whois_created": "2002-10-08",
    "web_similarity": 0,
    "reasons": [
     "+10 resolves to a live web server",
     "+15 has a mail server, so it can send email as the brand",
     "-25 parked or listed for sale (Above)"
+   ],
+   "tags": [
+    "parked"
+   ]
+  },
+  {
+   "brand": "capitalone.com",
+   "domain": "caiptalone.com",
+   "fuzzer": "transposition",
+   "first_seen": "2026-12-21T01:37:44+00:00",
+   "score": 0,
+   "level": "low",
+   "dns_mx": "mail.mailerhost.net",
+   "dns_a": "45.33.83.100;2600:3c03::f03c:95ff:fe00:29ca",
+   "whois_created": "2017-03-14",
+   "web_similarity": 0,
+   "reasons": [
+    "+10 resolves to a live web server",
+    "+15 has a mail server, so it can send email as the brand",
+    "-25 parked or listed for sale (GiantPanda)"
    ],
    "tags": [
     "parked"
@@ -14802,9 +14905,9 @@
    "score": 0,
    "level": "low",
    "dns_mx": "",
-   "dns_a": "78.41.207.20",
+   "dns_a": "78.41.207.25",
    "whois_created": "2007-08-31",
-   "web_similarity": 15,
+   "web_similarity": 8,
    "reasons": [
     "+10 resolves to a live web server",
     "-25 parked or listed for sale (Torres DNS)"
@@ -15062,6 +15165,26 @@
   },
   {
    "brand": "capitalone.com",
+   "domain": "capitalonec.com",
+   "fuzzer": "addition",
+   "first_seen": "2026-12-21T01:37:44+00:00",
+   "score": 0,
+   "level": "low",
+   "dns_mx": "park-mx.above.com",
+   "dns_a": "103.224.182.239",
+   "whois_created": "2009-01-24",
+   "web_similarity": 0,
+   "reasons": [
+    "+10 resolves to a live web server",
+    "+15 has a mail server, so it can send email as the brand",
+    "-25 parked or listed for sale (Above)"
+   ],
+   "tags": [
+    "parked"
+   ]
+  },
+  {
+   "brand": "capitalone.com",
    "domain": "capitalonecom.com",
    "fuzzer": "various",
    "first_seen": "2026-12-21T01:37:44+00:00",
@@ -15146,26 +15269,6 @@
   },
   {
    "brand": "capitalone.com",
-   "domain": "capitalonen.com",
-   "fuzzer": "addition",
-   "first_seen": "2026-12-21T01:37:44+00:00",
-   "score": 0,
-   "level": "low",
-   "dns_mx": "park-mx.above.com",
-   "dns_a": "103.224.182.251",
-   "whois_created": "2014-12-03",
-   "web_similarity": 0,
-   "reasons": [
-    "+10 resolves to a live web server",
-    "+15 has a mail server, so it can send email as the brand",
-    "-25 parked or listed for sale (Above)"
-   ],
-   "tags": [
-    "parked"
-   ]
-  },
-  {
-   "brand": "capitalone.com",
    "domain": "capitaloneo.com",
    "fuzzer": "addition",
    "first_seen": "2026-12-21T01:37:44+00:00",
@@ -15228,9 +15331,9 @@
    "score": 0,
    "level": "low",
    "dns_mx": "",
-   "dns_a": "78.41.207.37",
+   "dns_a": "78.41.207.21",
    "whois_created": "2007-01-23",
-   "web_similarity": 11,
+   "web_similarity": 8,
    "reasons": [
     "+10 resolves to a live web server",
     "-25 parked or listed for sale (Torres DNS)"
@@ -15261,14 +15364,14 @@
   },
   {
    "brand": "capitalone.com",
-   "domain": "capitalons.com",
-   "fuzzer": "replacement",
+   "domain": "capitalonme.com",
+   "fuzzer": "insertion",
    "first_seen": "2026-12-21T01:37:44+00:00",
    "score": 0,
    "level": "low",
    "dns_mx": "park-mx.above.com",
-   "dns_a": "103.224.182.252",
-   "whois_created": "2026-01-24",
+   "dns_a": "103.224.182.250",
+   "whois_created": "2011-01-21",
    "web_similarity": 0,
    "reasons": [
     "+10 resolves to a live web server",
@@ -15321,26 +15424,6 @@
   },
   {
    "brand": "capitalone.com",
-   "domain": "capitalpone.com",
-   "fuzzer": "insertion",
-   "first_seen": "2026-12-21T01:37:44+00:00",
-   "score": 0,
-   "level": "low",
-   "dns_mx": "park-mx.above.com",
-   "dns_a": "103.224.182.241",
-   "whois_created": "2005-07-10",
-   "web_similarity": 0,
-   "reasons": [
-    "+10 resolves to a live web server",
-    "+15 has a mail server, so it can send email as the brand",
-    "-25 parked or listed for sale (Above)"
-   ],
-   "tags": [
-    "parked"
-   ]
-  },
-  {
-   "brand": "capitalone.com",
    "domain": "capitalsone.com",
    "fuzzer": "plural",
    "first_seen": "2026-12-21T01:37:44+00:00",
@@ -15369,26 +15452,6 @@
   },
   {
    "brand": "capitalone.com",
-   "domain": "capitaolne.com",
-   "fuzzer": "transposition",
-   "first_seen": "2026-12-21T01:37:44+00:00",
-   "score": 0,
-   "level": "low",
-   "dns_mx": "park-mx.above.com",
-   "dns_a": "103.224.182.241",
-   "whois_created": "2021-08-23",
-   "web_similarity": 0,
-   "reasons": [
-    "+10 resolves to a live web server",
-    "+15 has a mail server, so it can send email as the brand",
-    "-25 parked or listed for sale (Above)"
-   ],
-   "tags": [
-    "parked"
-   ]
-  },
-  {
-   "brand": "capitalone.com",
    "domain": "capitaolone.com",
    "fuzzer": "insertion",
    "first_seen": "2026-12-21T01:37:44+00:00",
@@ -15400,26 +15463,6 @@
    "web_similarity": 0,
    "reasons": [],
    "tags": []
-  },
-  {
-   "brand": "capitalone.com",
-   "domain": "capitaoone.com",
-   "fuzzer": "replacement",
-   "first_seen": "2026-12-21T01:37:44+00:00",
-   "score": 0,
-   "level": "low",
-   "dns_mx": "park-mx.above.com",
-   "dns_a": "103.224.182.241",
-   "whois_created": "2013-09-23",
-   "web_similarity": 0,
-   "reasons": [
-    "+10 resolves to a live web server",
-    "+15 has a mail server, so it can send email as the brand",
-    "-25 parked or listed for sale (Above)"
-   ],
-   "tags": [
-    "parked"
-   ]
   },
   {
    "brand": "capitalone.com",
@@ -15442,14 +15485,54 @@
   },
   {
    "brand": "capitalone.com",
-   "domain": "capitgalone.com",
+   "domain": "capitaqlone.com",
    "fuzzer": "insertion",
    "first_seen": "2026-12-21T01:37:44+00:00",
    "score": 0,
    "level": "low",
    "dns_mx": "park-mx.above.com",
    "dns_a": "103.224.182.247",
-   "whois_created": "2007-10-10",
+   "whois_created": "2009-12-01",
+   "web_similarity": 0,
+   "reasons": [
+    "+10 resolves to a live web server",
+    "+15 has a mail server, so it can send email as the brand",
+    "-25 parked or listed for sale (Above)"
+   ],
+   "tags": [
+    "parked"
+   ]
+  },
+  {
+   "brand": "capitalone.com",
+   "domain": "capitaslone.com",
+   "fuzzer": "insertion",
+   "first_seen": "2026-12-21T01:37:44+00:00",
+   "score": 0,
+   "level": "low",
+   "dns_mx": "park-mx.above.com",
+   "dns_a": "103.224.182.241",
+   "whois_created": "2019-06-15",
+   "web_similarity": 0,
+   "reasons": [
+    "+10 resolves to a live web server",
+    "+15 has a mail server, so it can send email as the brand",
+    "-25 parked or listed for sale (Above)"
+   ],
+   "tags": [
+    "parked"
+   ]
+  },
+  {
+   "brand": "capitalone.com",
+   "domain": "capitelone.com",
+   "fuzzer": "bitsquatting",
+   "first_seen": "2026-12-21T01:37:44+00:00",
+   "score": 0,
+   "level": "low",
+   "dns_mx": "park-mx.above.com",
+   "dns_a": "103.224.182.246",
+   "whois_created": "2004-01-05",
    "web_similarity": 0,
    "reasons": [
     "+10 resolves to a live web server",
@@ -15480,19 +15563,19 @@
   },
   {
    "brand": "capitalone.com",
-   "domain": "capitqlone.com",
-   "fuzzer": "bitsquatting",
+   "domain": "capitralone.com",
+   "fuzzer": "insertion",
    "first_seen": "2026-12-21T01:37:44+00:00",
    "score": 0,
    "level": "low",
-   "dns_mx": "mx156.hostedmxserver.com",
-   "dns_a": "162.4.84.236",
-   "whois_created": "2008-11-24",
+   "dns_mx": "mail.h-email.net",
+   "dns_a": "104.247.81.99",
+   "whois_created": "2008-06-22",
    "web_similarity": 0,
    "reasons": [
     "+10 resolves to a live web server",
     "+15 has a mail server, so it can send email as the brand",
-    "-25 parked or listed for sale (ParkLogic)"
+    "-25 parked or listed for sale (ParkingCrew)"
    ],
    "tags": [
     "parked"
@@ -15511,6 +15594,26 @@
    "web_similarity": 0,
    "reasons": [],
    "tags": []
+  },
+  {
+   "brand": "capitalone.com",
+   "domain": "capitwlone.com",
+   "fuzzer": "replacement",
+   "first_seen": "2026-12-21T01:37:44+00:00",
+   "score": 0,
+   "level": "low",
+   "dns_mx": "park-mx.above.com",
+   "dns_a": "103.224.182.252",
+   "whois_created": "2026-01-24",
+   "web_similarity": 0,
+   "reasons": [
+    "+10 resolves to a live web server",
+    "+15 has a mail server, so it can send email as the brand",
+    "-25 parked or listed for sale (Above)"
+   ],
+   "tags": [
+    "parked"
+   ]
   },
   {
    "brand": "capitalone.com",
@@ -15533,14 +15636,14 @@
   },
   {
    "brand": "capitalone.com",
-   "domain": "capiytalone.com",
+   "domain": "capiutalone.com",
    "fuzzer": "insertion",
    "first_seen": "2026-12-21T01:37:44+00:00",
    "score": 0,
    "level": "low",
    "dns_mx": "park-mx.above.com",
-   "dns_a": "103.224.182.239",
-   "whois_created": "2009-09-17",
+   "dns_a": "103.224.182.241",
+   "whois_created": "2021-04-10",
    "web_similarity": 0,
    "reasons": [
     "+10 resolves to a live web server",
@@ -15593,19 +15696,19 @@
   },
   {
    "brand": "capitalone.com",
-   "domain": "capoitalone.com",
-   "fuzzer": "insertion",
+   "domain": "cappitalone.com",
+   "fuzzer": "repetition",
    "first_seen": "2026-12-21T01:37:44+00:00",
    "score": 0,
    "level": "low",
-   "dns_mx": "park-mx.above.com",
-   "dns_a": "103.224.182.253",
-   "whois_created": "2008-01-05",
+   "dns_mx": "mx156.hostedmxserver.com",
+   "dns_a": "162.4.84.215",
+   "whois_created": "2000-07-21",
    "web_similarity": 0,
    "reasons": [
     "+10 resolves to a live web server",
     "+15 has a mail server, so it can send email as the brand",
-    "-25 parked or listed for sale (Above)"
+    "-25 parked or listed for sale (ParkLogic)"
    ],
    "tags": [
     "parked"
@@ -15631,46 +15734,6 @@
   },
   {
    "brand": "capitalone.com",
-   "domain": "caputalone.com",
-   "fuzzer": "replacement",
-   "first_seen": "2026-12-21T01:37:44+00:00",
-   "score": 0,
-   "level": "low",
-   "dns_mx": "park-mx.above.com",
-   "dns_a": "103.224.182.246",
-   "whois_created": "2004-10-09",
-   "web_similarity": 0,
-   "reasons": [
-    "+10 resolves to a live web server",
-    "+15 has a mail server, so it can send email as the brand",
-    "-25 parked or listed for sale (Above)"
-   ],
-   "tags": [
-    "parked"
-   ]
-  },
-  {
-   "brand": "capitalone.com",
-   "domain": "caspitalone.com",
-   "fuzzer": "insertion",
-   "first_seen": "2026-12-21T01:37:44+00:00",
-   "score": 0,
-   "level": "low",
-   "dns_mx": "park-mx.above.com",
-   "dns_a": "103.224.182.249",
-   "whois_created": "2026-09-16",
-   "web_similarity": 0,
-   "reasons": [
-    "+10 resolves to a live web server",
-    "+15 has a mail server, so it can send email as the brand",
-    "-25 parked or listed for sale (Above)"
-   ],
-   "tags": [
-    "parked"
-   ]
-  },
-  {
-   "brand": "capitalone.com",
    "domain": "cazpitalone.com",
    "fuzzer": "insertion",
    "first_seen": "2026-12-21T01:37:44+00:00",
@@ -15679,26 +15742,6 @@
    "dns_mx": "park-mx.above.com",
    "dns_a": "103.224.182.247",
    "whois_created": "2009-03-26",
-   "web_similarity": 0,
-   "reasons": [
-    "+10 resolves to a live web server",
-    "+15 has a mail server, so it can send email as the brand",
-    "-25 parked or listed for sale (Above)"
-   ],
-   "tags": [
-    "parked"
-   ]
-  },
-  {
-   "brand": "capitalone.com",
-   "domain": "ccapitalone.com",
-   "fuzzer": "repetition",
-   "first_seen": "2026-12-21T01:37:44+00:00",
-   "score": 0,
-   "level": "low",
-   "dns_mx": "park-mx.above.com",
-   "dns_a": "103.224.182.244",
-   "whois_created": "2000-07-21",
    "web_similarity": 0,
    "reasons": [
     "+10 resolves to a live web server",
@@ -15783,14 +15826,14 @@
   },
   {
    "brand": "capitalone.com",
-   "domain": "cspitalone.com",
-   "fuzzer": "replacement",
+   "domain": "cqpitalone.com",
+   "fuzzer": "bitsquatting",
    "first_seen": "2026-12-21T01:37:44+00:00",
    "score": 0,
    "level": "low",
    "dns_mx": "park-mx.above.com",
-   "dns_a": "103.224.182.253",
-   "whois_created": "2006-06-20",
+   "dns_a": "103.224.182.251",
+   "whois_created": "2009-02-15",
    "web_similarity": 0,
    "reasons": [
     "+10 resolves to a live web server",
@@ -15946,34 +15989,14 @@
   },
   {
    "brand": "capitalone.com",
-   "domain": "xapitalone.com",
-   "fuzzer": "replacement",
-   "first_seen": "2026-12-21T01:37:44+00:00",
-   "score": 0,
-   "level": "low",
-   "dns_mx": "mail.h-email.net",
-   "dns_a": "104.247.81.99",
-   "whois_created": "2006-06-20",
-   "web_similarity": 0,
-   "reasons": [
-    "+10 resolves to a live web server",
-    "+15 has a mail server, so it can send email as the brand",
-    "-25 parked or listed for sale (ParkingCrew)"
-   ],
-   "tags": [
-    "parked"
-   ]
-  },
-  {
-   "brand": "capitalone.com",
-   "domain": "xcapitalone.com",
+   "domain": "vcapitalone.com",
    "fuzzer": "insertion",
    "first_seen": "2026-12-21T01:37:44+00:00",
    "score": 0,
    "level": "low",
    "dns_mx": "park-mx.above.com",
-   "dns_a": "103.224.182.239",
-   "whois_created": "2009-03-30",
+   "dns_a": "103.224.182.241",
+   "whois_created": "2018-12-08",
    "web_similarity": 0,
    "reasons": [
     "+10 resolves to a live web server",
@@ -16030,7 +16053,7 @@
    "score": 0,
    "level": "low",
    "dns_mx": "",
-   "dns_a": "23.92.212.166",
+   "dns_a": "78.41.207.27",
    "whois_created": "2010-10-01",
    "web_similarity": 0,
    "reasons": [
@@ -16067,9 +16090,9 @@
    "score": 0,
    "level": "low",
    "dns_mx": "",
-   "dns_a": "23.92.212.166",
+   "dns_a": "23.92.212.163",
    "whois_created": "2003-04-04",
-   "web_similarity": 8,
+   "web_similarity": 0,
    "reasons": [
     "+10 resolves to a live web server",
     "-25 parked or listed for sale (Torres DNS)"
@@ -16086,9 +16109,9 @@
    "score": 0,
    "level": "low",
    "dns_mx": "",
-   "dns_a": "23.92.212.164",
+   "dns_a": "23.92.212.163",
    "whois_created": "2003-01-21",
-   "web_similarity": 6,
+   "web_similarity": 0,
    "reasons": [
     "+10 resolves to a live web server",
     "-25 parked or listed for sale (Torres DNS)"
@@ -16105,9 +16128,9 @@
    "score": 0,
    "level": "low",
    "dns_mx": "",
-   "dns_a": "78.41.207.18",
+   "dns_a": "78.41.207.26",
    "whois_created": "2002-07-22",
-   "web_similarity": 5,
+   "web_similarity": 0,
    "reasons": [
     "+10 resolves to a live web server",
     "-25 parked or listed for sale (Torres DNS)"
@@ -16129,6 +16152,26 @@
    "web_similarity": 0,
    "reasons": [],
    "tags": []
+  },
+  {
+   "brand": "chase.com",
+   "domain": "chasae.com",
+   "fuzzer": "insertion",
+   "first_seen": "2026-12-21T01:23:22+00:00",
+   "score": 0,
+   "level": "low",
+   "dns_mx": "park-mx.above.com",
+   "dns_a": "103.224.182.241",
+   "whois_created": "2004-10-12",
+   "web_similarity": 0,
+   "reasons": [
+    "+10 resolves to a live web server",
+    "+15 has a mail server, so it can send email as the brand",
+    "-25 parked or listed for sale (Above)"
+   ],
+   "tags": [
+    "parked"
+   ]
   },
   {
    "brand": "chase.com",
@@ -16228,6 +16271,26 @@
   },
   {
    "brand": "chase.com",
+   "domain": "chaseb.com",
+   "fuzzer": "addition",
+   "first_seen": "2026-12-21T01:23:22+00:00",
+   "score": 0,
+   "level": "low",
+   "dns_mx": "park-mx.above.com",
+   "dns_a": "103.224.182.239",
+   "whois_created": "2009-07-21",
+   "web_similarity": 31,
+   "reasons": [
+    "+10 resolves to a live web server",
+    "+15 has a mail server, so it can send email as the brand",
+    "-25 parked or listed for sale (Above)"
+   ],
+   "tags": [
+    "parked"
+   ]
+  },
+  {
+   "brand": "chase.com",
    "domain": "chaseg.com",
    "fuzzer": "addition",
    "first_seen": "2026-12-21T01:28:45+00:00",
@@ -16281,9 +16344,9 @@
    "score": 0,
    "level": "low",
    "dns_mx": "",
-   "dns_a": "23.92.212.166",
+   "dns_a": "78.41.207.20",
    "whois_created": "2002-05-13",
-   "web_similarity": 0,
+   "web_similarity": 3,
    "reasons": [
     "+10 resolves to a live web server",
     "-25 parked or listed for sale (Torres DNS)"
@@ -16398,6 +16461,46 @@
   },
   {
    "brand": "chase.com",
+   "domain": "chawse.com",
+   "fuzzer": "insertion",
+   "first_seen": "2026-12-21T01:23:22+00:00",
+   "score": 0,
+   "level": "low",
+   "dns_mx": "park-mx.above.com",
+   "dns_a": "103.224.182.240",
+   "whois_created": "2018-06-07",
+   "web_similarity": 0,
+   "reasons": [
+    "+10 resolves to a live web server",
+    "+15 has a mail server, so it can send email as the brand",
+    "-25 parked or listed for sale (Above)"
+   ],
+   "tags": [
+    "parked"
+   ]
+  },
+  {
+   "brand": "chase.com",
+   "domain": "chaxse.com",
+   "fuzzer": "insertion",
+   "first_seen": "2026-12-21T01:23:22+00:00",
+   "score": 0,
+   "level": "low",
+   "dns_mx": "park-mx.above.com",
+   "dns_a": "103.224.182.252",
+   "whois_created": "2025-12-19",
+   "web_similarity": 31,
+   "reasons": [
+    "+10 resolves to a live web server",
+    "+15 has a mail server, so it can send email as the brand",
+    "-25 parked or listed for sale (Above)"
+   ],
+   "tags": [
+    "parked"
+   ]
+  },
+  {
+   "brand": "chase.com",
    "domain": "chcse.com",
    "fuzzer": "bitsquatting",
    "first_seen": "2026-12-21T01:23:22+00:00",
@@ -16417,14 +16520,34 @@
   },
   {
    "brand": "chase.com",
-   "domain": "chjase.com",
-   "fuzzer": "insertion",
+   "domain": "chhase.com",
+   "fuzzer": "repetition",
    "first_seen": "2026-12-21T01:23:22+00:00",
    "score": 0,
    "level": "low",
    "dns_mx": "park-mx.above.com",
-   "dns_a": "103.224.182.239",
-   "whois_created": "2007-08-10",
+   "dns_a": "103.224.182.249",
+   "whois_created": "2004-04-30",
+   "web_similarity": 0,
+   "reasons": [
+    "+10 resolves to a live web server",
+    "+15 has a mail server, so it can send email as the brand",
+    "-25 parked or listed for sale (Above)"
+   ],
+   "tags": [
+    "parked"
+   ]
+  },
+  {
+   "brand": "chase.com",
+   "domain": "chqse.com",
+   "fuzzer": "bitsquatting",
+   "first_seen": "2026-12-21T01:23:22+00:00",
+   "score": 0,
+   "level": "low",
+   "dns_mx": "park-mx.above.com",
+   "dns_a": "103.224.182.252",
+   "whois_created": "2007-03-26",
    "web_similarity": 31,
    "reasons": [
     "+10 resolves to a live web server",
@@ -16449,6 +16572,26 @@
    "reasons": [
     "+10 resolves to a live web server",
     "-25 parked or listed for sale (Afternic)"
+   ],
+   "tags": [
+    "parked"
+   ]
+  },
+  {
+   "brand": "chase.com",
+   "domain": "chsse.com",
+   "fuzzer": "replacement",
+   "first_seen": "2026-12-21T01:23:22+00:00",
+   "score": 0,
+   "level": "low",
+   "dns_mx": "park-mx.above.com",
+   "dns_a": "103.224.182.249",
+   "whois_created": "2004-05-04",
+   "web_similarity": 31,
+   "reasons": [
+    "+10 resolves to a live web server",
+    "+15 has a mail server, so it can send email as the brand",
+    "-25 parked or listed for sale (Above)"
    ],
    "tags": [
     "parked"
@@ -16509,6 +16652,26 @@
   },
   {
    "brand": "chase.com",
+   "domain": "cnase.com",
+   "fuzzer": "replacement",
+   "first_seen": "2026-12-21T01:23:22+00:00",
+   "score": 0,
+   "level": "low",
+   "dns_mx": "mx156.hostedmxserver.com",
+   "dns_a": "162.4.84.215",
+   "whois_created": "2005-05-06",
+   "web_similarity": 0,
+   "reasons": [
+    "+10 resolves to a live web server",
+    "+15 has a mail server, so it can send email as the brand",
+    "-25 parked or listed for sale (ParkLogic)"
+   ],
+   "tags": [
+    "parked"
+   ]
+  },
+  {
+   "brand": "chase.com",
    "domain": "cuase.com",
    "fuzzer": "replacement",
    "first_seen": "2026-12-21T01:23:22+00:00",
@@ -16554,7 +16717,7 @@
    "score": 0,
    "level": "low",
    "dns_mx": "",
-   "dns_a": "78.41.207.25",
+   "dns_a": "78.41.207.37",
    "whois_created": "2008-02-01",
    "web_similarity": 0,
    "reasons": [
@@ -16626,6 +16789,26 @@
   },
   {
    "brand": "chase.com",
+   "domain": "fchase.com",
+   "fuzzer": "insertion",
+   "first_seen": "2026-12-21T01:23:22+00:00",
+   "score": 0,
+   "level": "low",
+   "dns_mx": "mx156.hostedmxserver.com",
+   "dns_a": "162.4.84.215",
+   "whois_created": "2009-03-06",
+   "web_similarity": 0,
+   "reasons": [
+    "+10 resolves to a live web server",
+    "+15 has a mail server, so it can send email as the brand",
+    "-25 parked or listed for sale (ParkLogic)"
+   ],
+   "tags": [
+    "parked"
+   ]
+  },
+  {
+   "brand": "chase.com",
    "domain": "ghase.com",
    "fuzzer": "bitsquatting",
    "first_seen": "2026-12-21T01:23:22+00:00",
@@ -16677,6 +16860,26 @@
    "reasons": [
     "+10 resolves to a live web server",
     "-25 parked or listed for sale (NameBright)"
+   ],
+   "tags": [
+    "parked"
+   ]
+  },
+  {
+   "brand": "chase.com",
+   "domain": "shase.com",
+   "fuzzer": "bitsquatting",
+   "first_seen": "2026-12-21T01:23:22+00:00",
+   "score": 0,
+   "level": "low",
+   "dns_mx": "park-mx.above.com",
+   "dns_a": "103.224.182.241",
+   "whois_created": "2002-09-19",
+   "web_similarity": 0,
+   "reasons": [
+    "+10 resolves to a live web server",
+    "+15 has a mail server, so it can send email as the brand",
+    "-25 parked or listed for sale (Above)"
    ],
    "tags": [
     "parked"
@@ -16787,6 +16990,26 @@
    "web_similarity": 0,
    "reasons": [],
    "tags": []
+  },
+  {
+   "brand": "citi.com",
+   "domain": "ciit.com",
+   "fuzzer": "transposition",
+   "first_seen": "2026-12-21T01:23:40+00:00",
+   "score": 0,
+   "level": "low",
+   "dns_mx": "mail.mailerhost.net",
+   "dns_a": "45.33.83.100;2600:3c03::f03c:95ff:fe00:29ca",
+   "whois_created": "2002-08-16",
+   "web_similarity": 0,
+   "reasons": [
+    "+10 resolves to a live web server",
+    "+15 has a mail server, so it can send email as the brand",
+    "-25 parked or listed for sale (GiantPanda)"
+   ],
+   "tags": [
+    "parked"
+   ]
   },
   {
    "brand": "citi.com",
@@ -17048,6 +17271,26 @@
   },
   {
    "brand": "citi.com",
+   "domain": "citil.com",
+   "fuzzer": "addition",
+   "first_seen": "2026-12-21T01:23:40+00:00",
+   "score": 0,
+   "level": "low",
+   "dns_mx": "mx156.hostedmxserver.com",
+   "dns_a": "162.4.84.215",
+   "whois_created": "2002-09-03",
+   "web_similarity": 0,
+   "reasons": [
+    "+10 resolves to a live web server",
+    "+15 has a mail server, so it can send email as the brand",
+    "-25 parked or listed for sale (ParkLogic)"
+   ],
+   "tags": [
+    "parked"
+   ]
+  },
+  {
+   "brand": "citi.com",
    "domain": "citin.com",
    "fuzzer": "addition",
    "first_seen": "2026-12-21T01:23:40+00:00",
@@ -17229,7 +17472,7 @@
    "score": 0,
    "level": "low",
    "dns_mx": "localhost",
-   "dns_a": "64.190.63.222",
+   "dns_a": "64.190.63.111",
    "whois_created": "2000-03-28",
    "web_similarity": 24,
    "reasons": [
@@ -17308,6 +17551,26 @@
   },
   {
    "brand": "citi.com",
+   "domain": "cizi.com",
+   "fuzzer": "replacement",
+   "first_seen": "2026-12-21T01:23:40+00:00",
+   "score": 0,
+   "level": "low",
+   "dns_mx": "mail.mailerhost.net",
+   "dns_a": "45.33.83.100;2600:3c03::f03c:95ff:fe00:29ca",
+   "whois_created": "2000-10-31",
+   "web_similarity": 0,
+   "reasons": [
+    "+10 resolves to a live web server",
+    "+15 has a mail server, so it can send email as the brand",
+    "-25 parked or listed for sale (GiantPanda)"
+   ],
+   "tags": [
+    "parked"
+   ]
+  },
+  {
+   "brand": "citi.com",
    "domain": "cmti.com",
    "fuzzer": "bitsquatting",
    "first_seen": "2026-12-21T01:23:40+00:00",
@@ -17357,26 +17620,6 @@
    "web_similarity": 0,
    "reasons": [],
    "tags": []
-  },
-  {
-   "brand": "citi.com",
-   "domain": "cxiti.com",
-   "fuzzer": "insertion",
-   "first_seen": "2026-12-21T01:23:40+00:00",
-   "score": 0,
-   "level": "low",
-   "dns_mx": "park-mx.above.com",
-   "dns_a": "103.224.182.252",
-   "whois_created": "2026-09-08",
-   "web_similarity": 0,
-   "reasons": [
-    "+10 resolves to a live web server",
-    "+15 has a mail server, so it can send email as the brand",
-    "-25 parked or listed for sale (Above)"
-   ],
-   "tags": [
-    "parked"
-   ]
   },
   {
    "brand": "citi.com",
@@ -17464,40 +17707,6 @@
    "web_similarity": 0,
    "reasons": [],
    "tags": []
-  },
-  {
-   "brand": "citi.com",
-   "domain": "kiti.com",
-   "fuzzer": "bitsquatting",
-   "first_seen": "2026-12-21T01:23:40+00:00",
-   "score": 0,
-   "level": "low",
-   "dns_mx": "",
-   "dns_a": "",
-   "whois_created": "2000-01-17",
-   "web_similarity": 0,
-   "reasons": [],
-   "tags": []
-  },
-  {
-   "brand": "citi.com",
-   "domain": "vciti.com",
-   "fuzzer": "insertion",
-   "first_seen": "2026-12-21T01:23:40+00:00",
-   "score": 0,
-   "level": "low",
-   "dns_mx": "park-mx.above.com",
-   "dns_a": "103.224.182.251",
-   "whois_created": "2016-09-09",
-   "web_similarity": 0,
-   "reasons": [
-    "+10 resolves to a live web server",
-    "+15 has a mail server, so it can send email as the brand",
-    "-25 parked or listed for sale (Above)"
-   ],
-   "tags": [
-    "parked"
-   ]
   },
   {
    "brand": "goldmansachs.com",
@@ -17677,25 +17886,6 @@
    ],
    "tags": [
     "defensive"
-   ]
-  },
-  {
-   "brand": "goldmansachs.com",
-   "domain": "goldmans.achs.com",
-   "fuzzer": "subdomain",
-   "first_seen": "2026-12-21T01:38:37+00:00",
-   "score": 0,
-   "level": "low",
-   "dns_mx": "",
-   "dns_a": "103.224.182.242",
-   "whois_created": "2003-07-11",
-   "web_similarity": 0,
-   "reasons": [
-    "+10 resolves to a live web server",
-    "-25 parked or listed for sale (Above)"
-   ],
-   "tags": [
-    "parked"
    ]
   },
   {
@@ -18083,6 +18273,26 @@
    "web_similarity": 0,
    "reasons": [],
    "tags": []
+  },
+  {
+   "brand": "morganstanley.com",
+   "domain": "m.organstanley.com",
+   "fuzzer": "subdomain",
+   "first_seen": "2026-12-21T01:40:52+00:00",
+   "score": 0,
+   "level": "low",
+   "dns_mx": "park-mx.above.com",
+   "dns_a": "103.224.182.252",
+   "whois_created": "2020-11-26",
+   "web_similarity": 0,
+   "reasons": [
+    "+10 resolves to a live web server",
+    "+15 has a mail server, so it can send email as the brand",
+    "-25 parked or listed for sale (Above)"
+   ],
+   "tags": [
+    "parked"
+   ]
   },
   {
    "brand": "morganstanley.com",
@@ -18613,7 +18823,7 @@
    "score": 0,
    "level": "low",
    "dns_mx": "",
-   "dns_a": "23.12.147.83",
+   "dns_a": "23.33.40.146",
    "whois_created": "2003-10-11",
    "web_similarity": 0,
    "reasons": [
@@ -18754,7 +18964,7 @@
    "web_similarity": 0,
    "reasons": [
     "+10 resolves to a live web server",
-    "+10 registered 61 days ago",
+    "+10 registered 62 days ago",
     "-25 parked or listed for sale (GiantPanda)"
    ],
    "tags": [
@@ -18942,7 +19152,7 @@
    "score": 0,
    "level": "low",
    "dns_mx": "",
-   "dns_a": "23.212.249.86",
+   "dns_a": "23.33.40.146",
    "whois_created": "2000-07-03",
    "web_similarity": 0,
    "reasons": [
@@ -19125,26 +19335,6 @@
   },
   {
    "brand": "morganstanley.com",
-   "domain": "morgansyanley.com",
-   "fuzzer": "replacement",
-   "first_seen": "2026-12-21T01:40:52+00:00",
-   "score": 0,
-   "level": "low",
-   "dns_mx": "park-mx.above.com",
-   "dns_a": "103.224.182.252",
-   "whois_created": "2019-05-16",
-   "web_similarity": 0,
-   "reasons": [
-    "+10 resolves to a live web server",
-    "+15 has a mail server, so it can send email as the brand",
-    "-25 parked or listed for sale (Above)"
-   ],
-   "tags": [
-    "parked"
-   ]
-  },
-  {
-   "brand": "morganstanley.com",
    "domain": "morgantanley.com",
    "fuzzer": "omission",
    "first_seen": "2026-12-21T01:40:52+00:00",
@@ -19277,7 +19467,7 @@
    "score": 0,
    "level": "low",
    "dns_mx": "mx1.morganstanley.com",
-   "dns_a": "23.212.249.86",
+   "dns_a": "23.43.161.138",
    "whois_created": "2000-09-28",
    "web_similarity": 0,
    "reasons": [
@@ -19394,26 +19584,6 @@
   },
   {
    "brand": "morganstanley.com",
-   "domain": "mroganstanley.com",
-   "fuzzer": "transposition",
-   "first_seen": "2026-12-21T01:40:52+00:00",
-   "score": 0,
-   "level": "low",
-   "dns_mx": "park-mx.above.com",
-   "dns_a": "103.224.182.239",
-   "whois_created": "2020-01-20",
-   "web_similarity": 0,
-   "reasons": [
-    "+10 resolves to a live web server",
-    "+15 has a mail server, so it can send email as the brand",
-    "-25 parked or listed for sale (Above)"
-   ],
-   "tags": [
-    "parked"
-   ]
-  },
-  {
-   "brand": "morganstanley.com",
    "domain": "murganstanley.com",
    "fuzzer": "vowel-swap",
    "first_seen": "2026-12-21T01:40:52+00:00",
@@ -19461,6 +19631,26 @@
    ],
    "tags": [
     "defensive"
+   ]
+  },
+  {
+   "brand": "morganstanley.com",
+   "domain": "organstanley.com",
+   "fuzzer": "omission",
+   "first_seen": "2026-12-21T01:40:52+00:00",
+   "score": 0,
+   "level": "low",
+   "dns_mx": "park-mx.above.com",
+   "dns_a": "103.224.182.252",
+   "whois_created": "2020-11-26",
+   "web_similarity": 0,
+   "reasons": [
+    "+10 resolves to a live web server",
+    "+15 has a mail server, so it can send email as the brand",
+    "-25 parked or listed for sale (Above)"
+   ],
+   "tags": [
+    "parked"
    ]
   },
   {
@@ -19600,6 +19790,26 @@
    "reasons": [
     "+10 resolves to a live web server",
     "-25 parked or listed for sale (Afternic)"
+   ],
+   "tags": [
+    "parked"
+   ]
+  },
+  {
+   "brand": "pnc.com",
+   "domain": "phc.com",
+   "fuzzer": "replacement",
+   "first_seen": "2026-12-21T01:39:09+00:00",
+   "score": 0,
+   "level": "low",
+   "dns_mx": "park-mx.above.com",
+   "dns_a": "103.224.182.247",
+   "whois_created": "1992-07-24",
+   "web_similarity": 0,
+   "reasons": [
+    "+10 resolves to a live web server",
+    "+15 has a mail server, so it can send email as the brand",
+    "-25 parked or listed for sale (Above)"
    ],
    "tags": [
     "parked"
@@ -20291,6 +20501,26 @@
    ],
    "tags": [
     "defensive"
+   ]
+  },
+  {
+   "brand": "truist.com",
+   "domain": "triust.com",
+   "fuzzer": "transposition",
+   "first_seen": "2026-12-21T01:39:32+00:00",
+   "score": 0,
+   "level": "low",
+   "dns_mx": "park-mx.above.com",
+   "dns_a": "103.224.182.244",
+   "whois_created": "2019-05-28",
+   "web_similarity": 0,
+   "reasons": [
+    "+10 resolves to a live web server",
+    "+15 has a mail server, so it can send email as the brand",
+    "-25 parked or listed for sale (Above)"
+   ],
+   "tags": [
+    "parked"
    ]
   },
   {
@@ -21253,26 +21483,6 @@
   },
   {
    "brand": "truist.com",
-   "domain": "truits.com",
-   "fuzzer": "transposition",
-   "first_seen": "2026-12-21T01:39:32+00:00",
-   "score": 0,
-   "level": "low",
-   "dns_mx": "mail.mailerhost.net",
-   "dns_a": "45.33.83.100;2600:3c03::f03c:95ff:fe00:29ca",
-   "whois_created": "2019-06-30",
-   "web_similarity": 0,
-   "reasons": [
-    "+10 resolves to a live web server",
-    "+15 has a mail server, so it can send email as the brand",
-    "-25 parked or listed for sale (GiantPanda)"
-   ],
-   "tags": [
-    "parked"
-   ]
-  },
-  {
-   "brand": "truist.com",
    "domain": "truiust.com",
    "fuzzer": "insertion",
    "first_seen": "2026-12-21T01:39:32+00:00",
@@ -21835,26 +22045,6 @@
   },
   {
    "brand": "usbank.com",
-   "domain": "udbank.com",
-   "fuzzer": "replacement",
-   "first_seen": "2026-12-21T01:37:06+00:00",
-   "score": 0,
-   "level": "low",
-   "dns_mx": "mail.h-email.net",
-   "dns_a": "104.247.81.99",
-   "whois_created": "2007-06-05",
-   "web_similarity": 0,
-   "reasons": [
-    "+10 resolves to a live web server",
-    "+15 has a mail server, so it can send email as the brand",
-    "-25 parked or listed for sale (ParkingCrew)"
-   ],
-   "tags": [
-    "parked"
-   ]
-  },
-  {
-   "brand": "usbank.com",
    "domain": "udsbank.com",
    "fuzzer": "insertion",
    "first_seen": "2026-12-21T01:37:06+00:00",
@@ -21951,46 +22141,6 @@
   },
   {
    "brand": "usbank.com",
-   "domain": "usbaank.com",
-   "fuzzer": "repetition",
-   "first_seen": "2026-12-21T01:37:06+00:00",
-   "score": 0,
-   "level": "low",
-   "dns_mx": "park-mx.above.com",
-   "dns_a": "103.224.182.246",
-   "whois_created": "2005-02-15",
-   "web_similarity": 0,
-   "reasons": [
-    "+10 resolves to a live web server",
-    "+15 has a mail server, so it can send email as the brand",
-    "-25 parked or listed for sale (Above)"
-   ],
-   "tags": [
-    "parked"
-   ]
-  },
-  {
-   "brand": "usbank.com",
-   "domain": "usbahk.com",
-   "fuzzer": "replacement",
-   "first_seen": "2026-12-21T01:37:06+00:00",
-   "score": 0,
-   "level": "low",
-   "dns_mx": "park-mx.above.com",
-   "dns_a": "103.224.182.247",
-   "whois_created": "2024-09-11",
-   "web_similarity": 0,
-   "reasons": [
-    "+10 resolves to a live web server",
-    "+15 has a mail server, so it can send email as the brand",
-    "-25 parked or listed for sale (Above)"
-   ],
-   "tags": [
-    "parked"
-   ]
-  },
-  {
-   "brand": "usbank.com",
    "domain": "usbak.com",
    "fuzzer": "omission",
    "first_seen": "2026-12-21T01:37:06+00:00",
@@ -22083,14 +22233,34 @@
   },
   {
    "brand": "usbank.com",
-   "domain": "usbankk.com",
+   "domain": "usbankd.com",
+   "fuzzer": "addition",
+   "first_seen": "2026-12-21T01:37:06+00:00",
+   "score": 0,
+   "level": "low",
+   "dns_mx": "mail.h-email.net",
+   "dns_a": "23.92.212.164",
+   "whois_created": "2013-11-08",
+   "web_similarity": 0,
+   "reasons": [
+    "+10 resolves to a live web server",
+    "+15 has a mail server, so it can send email as the brand",
+    "-25 parked or listed for sale (Torres DNS)"
+   ],
+   "tags": [
+    "parked"
+   ]
+  },
+  {
+   "brand": "usbank.com",
+   "domain": "usbanke.com",
    "fuzzer": "addition",
    "first_seen": "2026-12-21T01:37:06+00:00",
    "score": 0,
    "level": "low",
    "dns_mx": "park-mx.above.com",
-   "dns_a": "103.224.182.252",
-   "whois_created": "2007-03-29",
+   "dns_a": "103.224.182.243",
+   "whois_created": "2012-09-19",
    "web_similarity": 0,
    "reasons": [
     "+10 resolves to a live web server",
@@ -22114,6 +22284,26 @@
    "web_similarity": 0,
    "reasons": [],
    "tags": []
+  },
+  {
+   "brand": "usbank.com",
+   "domain": "usbaqnk.com",
+   "fuzzer": "insertion",
+   "first_seen": "2026-12-21T01:37:06+00:00",
+   "score": 0,
+   "level": "low",
+   "dns_mx": "mail.h-email.net",
+   "dns_a": "77.247.182.249",
+   "whois_created": "2020-02-21",
+   "web_similarity": 0,
+   "reasons": [
+    "+10 resolves to a live web server",
+    "+15 has a mail server, so it can send email as the brand",
+    "-25 parked or listed for sale (a parking mail catch-all)"
+   ],
+   "tags": [
+    "parked"
+   ]
   },
   {
    "brand": "usbank.com",
@@ -22194,18 +22384,57 @@
   },
   {
    "brand": "usbank.com",
+   "domain": "ushbank.com",
+   "fuzzer": "insertion",
+   "first_seen": "2026-12-21T01:37:06+00:00",
+   "score": 0,
+   "level": "low",
+   "dns_mx": "",
+   "dns_a": "13.223.25.84;2600:1f18:4ae:c605:dd5d:b838:5816:d7fb",
+   "whois_created": "2024-05-15",
+   "web_similarity": 0,
+   "reasons": [
+    "+10 resolves to a live web server",
+    "-25 parked or listed for sale (NameBright)"
+   ],
+   "tags": [
+    "parked"
+   ]
+  },
+  {
+   "brand": "usbank.com",
    "domain": "ussbank.com",
    "fuzzer": "repetition",
    "first_seen": "2026-12-21T01:37:06+00:00",
    "score": 0,
    "level": "low",
    "dns_mx": "",
-   "dns_a": "23.92.212.164",
+   "dns_a": "23.92.212.166",
    "whois_created": "2003-01-15",
    "web_similarity": 0,
    "reasons": [
     "+10 resolves to a live web server",
     "-25 parked or listed for sale (Torres DNS)"
+   ],
+   "tags": [
+    "parked"
+   ]
+  },
+  {
+   "brand": "usbank.com",
+   "domain": "usvank.com",
+   "fuzzer": "replacement",
+   "first_seen": "2026-12-21T01:37:06+00:00",
+   "score": 0,
+   "level": "low",
+   "dns_mx": "park-mx.above.com",
+   "dns_a": "103.224.182.244",
+   "whois_created": "2026-08-25",
+   "web_similarity": 0,
+   "reasons": [
+    "+10 resolves to a live web server",
+    "+15 has a mail server, so it can send email as the brand",
+    "-25 parked or listed for sale (Above)"
    ],
    "tags": [
     "parked"
@@ -22244,26 +22473,6 @@
    "reasons": [
     "+10 resolves to a live web server",
     "-25 parked or listed for sale (Dan.com)"
-   ],
-   "tags": [
-    "parked"
-   ]
-  },
-  {
-   "brand": "usbank.com",
-   "domain": "uusbank.com",
-   "fuzzer": "repetition",
-   "first_seen": "2026-12-21T01:37:06+00:00",
-   "score": 0,
-   "level": "low",
-   "dns_mx": "park-mx.above.com",
-   "dns_a": "103.224.182.246",
-   "whois_created": "2006-12-03",
-   "web_similarity": 0,
-   "reasons": [
-    "+10 resolves to a live web server",
-    "+15 has a mail server, so it can send email as the brand",
-    "-25 parked or listed for sale (Above)"
    ],
    "tags": [
     "parked"
@@ -22495,6 +22704,26 @@
   },
   {
    "brand": "wellsfargo.com",
+   "domain": "qellsfargo.com",
+   "fuzzer": "replacement",
+   "first_seen": "2026-12-21T01:23:54+00:00",
+   "score": 0,
+   "level": "low",
+   "dns_mx": "park-mx.above.com",
+   "dns_a": "103.224.182.252",
+   "whois_created": "2026-08-28",
+   "web_similarity": 0,
+   "reasons": [
+    "+10 resolves to a live web server",
+    "+15 has a mail server, so it can send email as the brand",
+    "-25 parked or listed for sale (Above)"
+   ],
+   "tags": [
+    "parked"
+   ]
+  },
+  {
+   "brand": "wellsfargo.com",
    "domain": "qwellsfargo.com",
    "fuzzer": "insertion",
    "first_seen": "2026-12-21T01:23:54+00:00",
@@ -22627,6 +22856,26 @@
   },
   {
    "brand": "wellsfargo.com",
+   "domain": "w3ellsfargo.com",
+   "fuzzer": "insertion",
+   "first_seen": "2026-12-21T01:23:54+00:00",
+   "score": 0,
+   "level": "low",
+   "dns_mx": "park-mx.above.com",
+   "dns_a": "103.224.182.239",
+   "whois_created": "2008-02-13",
+   "web_similarity": 0,
+   "reasons": [
+    "+10 resolves to a live web server",
+    "+15 has a mail server, so it can send email as the brand",
+    "-25 parked or listed for sale (Above)"
+   ],
+   "tags": [
+    "parked"
+   ]
+  },
+  {
+   "brand": "wellsfargo.com",
    "domain": "w3llsfargo.com",
    "fuzzer": "replacement",
    "first_seen": "2026-12-21T01:23:54+00:00",
@@ -22720,26 +22969,6 @@
    ],
    "tags": [
     "defensive"
-   ]
-  },
-  {
-   "brand": "wellsfargo.com",
-   "domain": "wedllsfargo.com",
-   "fuzzer": "insertion",
-   "first_seen": "2026-12-21T01:23:54+00:00",
-   "score": 0,
-   "level": "low",
-   "dns_mx": "park-mx.above.com",
-   "dns_a": "103.224.182.239",
-   "whois_created": "2009-10-08",
-   "web_similarity": 0,
-   "reasons": [
-    "+10 resolves to a live web server",
-    "+15 has a mail server, so it can send email as the brand",
-    "-25 parked or listed for sale (Above)"
-   ],
-   "tags": [
-    "parked"
    ]
   },
   {
@@ -22881,26 +23110,6 @@
   },
   {
    "brand": "wellsfargo.com",
-   "domain": "weklsfargo.com",
-   "fuzzer": "replacement",
-   "first_seen": "2026-12-21T01:23:54+00:00",
-   "score": 0,
-   "level": "low",
-   "dns_mx": "park-mx.above.com",
-   "dns_a": "103.224.182.241",
-   "whois_created": "2010-09-08",
-   "web_similarity": 0,
-   "reasons": [
-    "+10 resolves to a live web server",
-    "+15 has a mail server, so it can send email as the brand",
-    "-25 parked or listed for sale (Above)"
-   ],
-   "tags": [
-    "parked"
-   ]
-  },
-  {
-   "brand": "wellsfargo.com",
    "domain": "wel1sfargo.com",
    "fuzzer": "homoglyph",
    "first_seen": "2026-12-21T01:23:54+00:00",
@@ -22960,6 +23169,26 @@
   },
   {
    "brand": "wellsfargo.com",
+   "domain": "welklsfargo.com",
+   "fuzzer": "insertion",
+   "first_seen": "2026-12-21T01:23:54+00:00",
+   "score": 0,
+   "level": "low",
+   "dns_mx": "park-mx.above.com",
+   "dns_a": "103.224.182.239",
+   "whois_created": "2009-08-29",
+   "web_similarity": 0,
+   "reasons": [
+    "+10 resolves to a live web server",
+    "+15 has a mail server, so it can send email as the brand",
+    "-25 parked or listed for sale (Above)"
+   ],
+   "tags": [
+    "parked"
+   ]
+  },
+  {
+   "brand": "wellsfargo.com",
    "domain": "welksfargo.com",
    "fuzzer": "replacement",
    "first_seen": "2026-12-21T01:23:54+00:00",
@@ -22975,26 +23204,6 @@
    ],
    "tags": [
     "defensive"
-   ]
-  },
-  {
-   "brand": "wellsfargo.com",
-   "domain": "well.sfargo.com",
-   "fuzzer": "subdomain",
-   "first_seen": "2026-12-21T01:23:54+00:00",
-   "score": 0,
-   "level": "low",
-   "dns_mx": "park-mx.above.com",
-   "dns_a": "103.224.182.247",
-   "whois_created": "2003-03-12",
-   "web_similarity": 0,
-   "reasons": [
-    "+10 resolves to a live web server",
-    "+15 has a mail server, so it can send email as the brand",
-    "-25 parked or listed for sale (Above)"
-   ],
-   "tags": [
-    "parked"
    ]
   },
   {
@@ -23453,26 +23662,6 @@
   },
   {
    "brand": "wellsfargo.com",
-   "domain": "wellsfafgo.com",
-   "fuzzer": "replacement",
-   "first_seen": "2026-12-21T01:23:54+00:00",
-   "score": 0,
-   "level": "low",
-   "dns_mx": "park-mx.above.com",
-   "dns_a": "103.224.182.253",
-   "whois_created": "2005-11-27",
-   "web_similarity": 0,
-   "reasons": [
-    "+10 resolves to a live web server",
-    "+15 has a mail server, so it can send email as the brand",
-    "-25 parked or listed for sale (Above)"
-   ],
-   "tags": [
-    "parked"
-   ]
-  },
-  {
-   "brand": "wellsfargo.com",
    "domain": "wellsfafrgo.com",
    "fuzzer": "insertion",
    "first_seen": "2026-12-21T01:23:54+00:00",
@@ -23573,60 +23762,6 @@
    ],
    "tags": [
     "defensive"
-   ]
-  },
-  {
-   "brand": "wellsfargo.com",
-   "domain": "wellsfar5go.com",
-   "fuzzer": "insertion",
-   "first_seen": "2026-12-21T01:23:54+00:00",
-   "score": 0,
-   "level": "low",
-   "dns_mx": "mail.h-email.net",
-   "dns_a": "212.92.105.19",
-   "whois_created": "2023-01-31",
-   "web_similarity": 0,
-   "reasons": [
-    "+10 resolves to a live web server",
-    "+15 has a mail server, so it can send email as the brand",
-    "-25 parked or listed for sale (a parking mail catch-all)"
-   ],
-   "tags": [
-    "parked"
-   ]
-  },
-  {
-   "brand": "wellsfargo.com",
-   "domain": "wellsfarbo.com",
-   "fuzzer": "replacement",
-   "first_seen": "2026-12-21T01:23:54+00:00",
-   "score": 0,
-   "level": "low",
-   "dns_mx": "",
-   "dns_a": "",
-   "whois_created": "2006-07-22",
-   "web_similarity": 0,
-   "reasons": [],
-   "tags": []
-  },
-  {
-   "brand": "wellsfargo.com",
-   "domain": "wellsfarco.com",
-   "fuzzer": "bitsquatting",
-   "first_seen": "2026-12-21T01:23:54+00:00",
-   "score": 0,
-   "level": "low",
-   "dns_mx": "park-mx.above.com",
-   "dns_a": "103.224.182.238",
-   "whois_created": "2014-12-25",
-   "web_similarity": 0,
-   "reasons": [
-    "+10 resolves to a live web server",
-    "+15 has a mail server, so it can send email as the brand",
-    "-25 parked or listed for sale (Above)"
-   ],
-   "tags": [
-    "parked"
    ]
   },
   {
@@ -23842,26 +23977,6 @@
   },
   {
    "brand": "wellsfargo.com",
-   "domain": "wellsfargho.com",
-   "fuzzer": "insertion",
-   "first_seen": "2026-12-21T01:23:54+00:00",
-   "score": 0,
-   "level": "low",
-   "dns_mx": "park-mx.above.com",
-   "dns_a": "103.224.182.239",
-   "whois_created": "2009-03-02",
-   "web_similarity": 0,
-   "reasons": [
-    "+10 resolves to a live web server",
-    "+15 has a mail server, so it can send email as the brand",
-    "-25 parked or listed for sale (Above)"
-   ],
-   "tags": [
-    "parked"
-   ]
-  },
-  {
-   "brand": "wellsfargo.com",
    "domain": "wellsfargk.com",
    "fuzzer": "bitsquatting",
    "first_seen": "2026-12-21T01:23:54+00:00",
@@ -23974,26 +24089,6 @@
   },
   {
    "brand": "wellsfargo.com",
-   "domain": "wellsfargoa.com",
-   "fuzzer": "addition",
-   "first_seen": "2026-12-21T01:23:54+00:00",
-   "score": 0,
-   "level": "low",
-   "dns_mx": "park-mx.above.com",
-   "dns_a": "103.224.182.239",
-   "whois_created": "2009-03-29",
-   "web_similarity": 0,
-   "reasons": [
-    "+10 resolves to a live web server",
-    "+15 has a mail server, so it can send email as the brand",
-    "-25 parked or listed for sale (Above)"
-   ],
-   "tags": [
-    "parked"
-   ]
-  },
-  {
-   "brand": "wellsfargo.com",
    "domain": "wellsfargoc.com",
    "fuzzer": "addition",
    "first_seen": "2026-12-21T01:23:54+00:00",
@@ -24096,9 +24191,9 @@
    "score": 0,
    "level": "low",
    "dns_mx": "",
-   "dns_a": "78.41.207.11",
+   "dns_a": "78.41.207.12",
    "whois_created": "2005-11-09",
-   "web_similarity": 0,
+   "web_similarity": 1,
    "reasons": [
     "+10 resolves to a live web server",
     "-25 parked or listed for sale (Torres DNS)"
@@ -24172,7 +24267,7 @@
    "score": 0,
    "level": "low",
    "dns_mx": "",
-   "dns_a": "78.41.207.23",
+   "dns_a": "23.92.212.166",
    "whois_created": "2005-11-27",
    "web_similarity": 0,
    "reasons": [
@@ -24353,26 +24448,6 @@
    ],
    "tags": [
     "defensive"
-   ]
-  },
-  {
-   "brand": "wellsfargo.com",
-   "domain": "wellsfarsgo.com",
-   "fuzzer": "plural",
-   "first_seen": "2026-12-21T01:23:54+00:00",
-   "score": 0,
-   "level": "low",
-   "dns_mx": "park-mx.above.com",
-   "dns_a": "103.224.182.253",
-   "whois_created": "2022-04-30",
-   "web_similarity": 0,
-   "reasons": [
-    "+10 resolves to a live web server",
-    "+15 has a mail server, so it can send email as the brand",
-    "-25 parked or listed for sale (Above)"
-   ],
-   "tags": [
-    "parked"
    ]
   },
   {
@@ -24739,26 +24814,6 @@
   },
   {
    "brand": "wellsfargo.com",
-   "domain": "wellsfsargo.com",
-   "fuzzer": "insertion",
-   "first_seen": "2026-12-21T01:23:54+00:00",
-   "score": 0,
-   "level": "low",
-   "dns_mx": "mail.h-email.net",
-   "dns_a": "77.247.182.243",
-   "whois_created": "2008-11-22",
-   "web_similarity": 0,
-   "reasons": [
-    "+10 resolves to a live web server",
-    "+15 has a mail server, so it can send email as the brand",
-    "-25 parked or listed for sale (a parking mail catch-all)"
-   ],
-   "tags": [
-    "parked"
-   ]
-  },
-  {
-   "brand": "wellsfargo.com",
    "domain": "wellsfsrgo.com",
    "fuzzer": "replacement",
    "first_seen": "2026-12-21T01:23:54+00:00",
@@ -24774,26 +24829,6 @@
    ],
    "tags": [
     "defensive"
-   ]
-  },
-  {
-   "brand": "wellsfargo.com",
-   "domain": "wellsfzrgo.com",
-   "fuzzer": "replacement",
-   "first_seen": "2026-12-21T01:23:54+00:00",
-   "score": 0,
-   "level": "low",
-   "dns_mx": "park-mx.above.com",
-   "dns_a": "103.224.182.244",
-   "whois_created": "2016-12-24",
-   "web_similarity": 0,
-   "reasons": [
-    "+10 resolves to a live web server",
-    "+15 has a mail server, so it can send email as the brand",
-    "-25 parked or listed for sale (Above)"
-   ],
-   "tags": [
-    "parked"
    ]
   },
   {
@@ -24851,6 +24886,26 @@
    ],
    "tags": [
     "defensive"
+   ]
+  },
+  {
+   "brand": "wellsfargo.com",
+   "domain": "wellsrargo.com",
+   "fuzzer": "replacement",
+   "first_seen": "2026-12-21T01:23:54+00:00",
+   "score": 0,
+   "level": "low",
+   "dns_mx": "mail.mailerhost.net",
+   "dns_a": "45.33.83.100;2600:3c03::f03c:95ff:fe00:29ca",
+   "whois_created": "2005-11-19",
+   "web_similarity": 0,
+   "reasons": [
+    "+10 resolves to a live web server",
+    "+15 has a mail server, so it can send email as the brand",
+    "-25 parked or listed for sale (GiantPanda)"
+   ],
+   "tags": [
+    "parked"
    ]
   },
   {
@@ -24931,6 +24986,26 @@
   },
   {
    "brand": "wellsfargo.com",
+   "domain": "wellswfargo.com",
+   "fuzzer": "insertion",
+   "first_seen": "2026-12-21T01:23:54+00:00",
+   "score": 0,
+   "level": "low",
+   "dns_mx": "mail.h-email.net",
+   "dns_a": "23.92.212.230",
+   "whois_created": "2010-01-25",
+   "web_similarity": 0,
+   "reasons": [
+    "+10 resolves to a live web server",
+    "+15 has a mail server, so it can send email as the brand",
+    "-25 parked or listed for sale (a parking mail catch-all)"
+   ],
+   "tags": [
+    "parked"
+   ]
+  },
+  {
+   "brand": "wellsfargo.com",
    "domain": "wellwfargo.com",
    "fuzzer": "bitsquatting",
    "first_seen": "2026-12-21T01:23:54+00:00",
@@ -24946,26 +25021,6 @@
    ],
    "tags": [
     "defensive"
-   ]
-  },
-  {
-   "brand": "wellsfargo.com",
-   "domain": "wellwsfargo.com",
-   "fuzzer": "insertion",
-   "first_seen": "2026-12-21T01:23:54+00:00",
-   "score": 0,
-   "level": "low",
-   "dns_mx": "park-mx.above.com",
-   "dns_a": "103.224.182.239",
-   "whois_created": "2009-07-22",
-   "web_similarity": 0,
-   "reasons": [
-    "+10 resolves to a live web server",
-    "+15 has a mail server, so it can send email as the brand",
-    "-25 parked or listed for sale (Above)"
-   ],
-   "tags": [
-    "parked"
    ]
   },
   {
@@ -25352,26 +25407,6 @@
     "+10 resolves to a live web server",
     "+15 has a mail server, so it can send email as the brand",
     "-25 parked or listed for sale (ParkLogic)"
-   ],
-   "tags": [
-    "parked"
-   ]
-  },
-  {
-   "brand": "wellsfargo.com",
-   "domain": "wrellsfargo.com",
-   "fuzzer": "insertion",
-   "first_seen": "2026-12-21T01:23:54+00:00",
-   "score": 0,
-   "level": "low",
-   "dns_mx": "mail.h-email.net",
-   "dns_a": "212.92.105.227",
-   "whois_created": "2005-02-19",
-   "web_similarity": 0,
-   "reasons": [
-    "+10 resolves to a live web server",
-    "+15 has a mail server, so it can send email as the brand",
-    "-25 parked or listed for sale (a parking mail catch-all)"
    ],
    "tags": [
     "parked"
